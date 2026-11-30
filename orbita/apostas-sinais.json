@@ -1,0 +1,184 @@
+{
+ "arquivos": {
+  ".github/workflows/dados.yml": {
+   "sha": "3b38594f1df3fc487dc7a9c31e842fa67393ede4",
+   "linhas": []
+  },
+  ".github/workflows/even3.yml": {
+   "sha": "9d76141bbccdacb2d64ea4e7873c85fb15cc1511",
+   "linhas": []
+  },
+  ".github/workflows/evolucao.yml": {
+   "sha": "fef3e0b969d18cb6f49e8d22d59ff6475e404716",
+   "linhas": []
+  },
+  ".github/workflows/ideias.yml": {
+   "sha": "19c9ff5b2d037461f1db3fbacb20c24f8f342d4e",
+   "linhas": []
+  },
+  ".github/workflows/intervalo.yml": {
+   "sha": "4c07be6c3efbec8fc14863011bcad47c3fe6d856",
+   "linhas": []
+  },
+  ".github/workflows/llama.yml": {
+   "sha": "eae39ceebe07fd799d7ffdfeb7a151f733327724",
+   "linhas": []
+  },
+  ".github/workflows/memes.yml": {
+   "sha": "423fea1046dec646c7de21e8099384d23578cefd",
+   "linhas": []
+  },
+  ".github/workflows/mercado.yml": {
+   "sha": "4f6ac41d419c8af90e345f00944645d054c52b10",
+   "linhas": []
+  },
+  ".github/workflows/papel.yml": {
+   "sha": "c679679d27d16c072f4a4a58e51792510b092a63",
+   "linhas": []
+  },
+  ".github/workflows/sonda.yml": {
+   "sha": "6a3399128858498dbe5aefbd61be01d6ff35d3fd",
+   "linhas": []
+  },
+  ".github/workflows/sonda_gamma.yml": {
+   "sha": "a0fe78006da1a6d566391f571eabe090528a6d92",
+   "linhas": []
+  },
+  ".github/workflows/whisper.yml": {
+   "sha": "ff20c95a9c78d376a7c0a399ed44e174866a1ccf",
+   "linhas": []
+  },
+  "CLAUDE.md": {
+   "sha": "a5b8895af1a078c7f5b9ee449104460d5e25120c",
+   "linhas": []
+  },
+  "README.md": {
+   "sha": "8da15999b0b9d1de33e22acdfd710d6528f17a68",
+   "linhas": []
+  },
+  "config/bdm/2026-11-20.json": {
+   "sha": "694df46ab7767cda95fd73054c8905d94f40d9f3",
+   "linhas": []
+  },
+  "config/bdm/2026-11-21.json": {
+   "sha": "35017b741cd7956881b49cae833b1bd96aef7421",
+   "linhas": []
+  },
+  "config/bdm/2026-11-22.json": {
+   "sha": "ce887735d3f06aa160dbd996b7cf8e5eaf1753e9",
+   "linhas": []
+  },
+  "config/bdm/2026-11-23.json": {
+   "sha": "3766314ee2ea71dda86a2477c3cdbb0e5455c3ba",
+   "linhas": []
+  },
+  "config/bdm/2026-11-24.json": {
+   "sha": "22581c88c6e208a467d2f74a5c585d0c43a828d3",
+   "linhas": []
+  },
+  "config/bdm/2026-11-25.json": {
+   "sha": "81e69ba59faa0c9d54e24a6b86495b2b13de3ba5",
+   "linhas": []
+  },
+  "config/bdm/2026-11-26.json": {
+   "sha": "f287a3c8974c5401f98e22f08101e7378bdc6d59",
+   "linhas": []
+  },
+  "config/bdm/2026-11-27.json": {
+   "sha": "4fab083a84a6864d7827c62ba62027497981d0cf",
+   "linhas": []
+  },
+  "config/bdm/2026-11-28.json": {
+   "sha": "50bbf68cccf0ba98be3aad93907a6133b22df889",
+   "linhas": []
+  },
+  "config/bdm/2026-11-29.json": {
+   "sha": "71c0f6929e2aafa981ac1f3575e549c693f85069",
+   "linhas": []
+  },
+  "config/bdm/2026-11-30.json": {
+   "sha": "b799eed2429926142c40710e225c084584189219",
+   "linhas": []
+  },
+  "config/cofres-fixos.json": {
+   "sha": "09a6cd6aec61501cbeb2328931c8ea67562badf7",
+   "linhas": []
+  },
+  "config/ideias-canais.json": {
+   "sha": "3b393460973ffee55338f72600c8a8356b1d0dd5",
+   "linhas": []
+  },
+  "docs/plano-testes-mercado-2.md": {
+   "sha": "5f3412f179931f98150e6aa6acc9c860d42def02",
+   "linhas": [
+    "arriscadas de ganhar com cripto. **Primeiro, só no papel**: saldo fictício, sem conta real, sem dinheiro, sem chave de"
+   ]
+  },
+  "docs/plano-testes-mercado.md": {
+   "sha": "3829236c8b8f6378d223c1368285bb4989fc010e",
+   "linhas": []
+  },
+  "tools/papel/af.py": {
+   "sha": "be3b3582f930bb01b46f0d91e3b26a56830e4ec7",
+   "linhas": []
+  },
+  "tools/papel/apostas.py": {
+   "sha": "5b5e55d9ed8e1b4608bdb633362e1fe85fd4b822",
+   "linhas": [
+    "\"\"\"Apostas de valor no futebol, NO PAPEL (formato: tools/papel/FORMATO.md). Nenhuma aposta de verdade, nenhuma conta em",
+    "SEM_PINNACLE_PAUSA = 6       # jogos seguidos sem a Pinnacle: pausa o ao vivo 3 dias (formato inesperado?)",
+    "if V[\"seguidos\"] >= SEM_PINNACLE_PAUSA:",
+    "msg = (f\"{SEM_PINNACLE_PAUSA} jogos seguidos sem odds da Pinnacle que o papel entenda; o ao vivo \""
+   ]
+  },
+  "tools/papel/apostas_evolucao.py": {
+   "sha": "c02799af5c747239223bb0eae49706e4076dd037",
+   "linhas": []
+  },
+  "tools/papel/cartoes.py": {
+   "sha": "6737891d49e3c5d4a3f884eb64aa0e66d7af834a",
+   "linhas": []
+  },
+  "tools/papel/concurso.py": {
+   "sha": "2f3d7b0b18816f2f2c690bc4f8e321fbd61695ea",
+   "linhas": []
+  },
+  "tools/papel/falso_apostas.py": {
+   "sha": "81ddd530e41178a9252fab4a8ee7de3e7a0388cd",
+   "linhas": [
+    "do Brasil (betano.bet.br) vem VAZIA por padrão (`betano_br_vazia`), como enquanto as apostas estão suspensas;",
+    "if c == \"betano.bet.br\" and self.betano_br_vazia:",
+    "self.betano_br_vazia = True"
+   ]
+  },
+  "tools/papel/intervalo.py": {
+   "sha": "ab89f49e07cfbf1974ba23484a293d526be6fd1f",
+   "linhas": [
+    "palpites do Theo (até 40 min antes do início). Só leitura: nenhuma aposta de verdade, nenhuma conta."
+   ]
+  },
+  "tools/papel/odds.py": {
+   "sha": "dad7e854464ffa285087abf960663e4196cf477f",
+   "linhas": []
+  },
+  "tools/papel/sonda_odds.py": {
+   "sha": "21635152302309c3b725ca87c92af6d45fe44f0d",
+   "linhas": []
+  },
+  "tools/papel/sonda_theodds.py": {
+   "sha": "e3dde2bb30b4ffc4975bfa7b93edb6be032a5275",
+   "linhas": []
+  },
+  "tools/papel/theodds.py": {
+   "sha": "6a88e956484ca071da367e56ccba71151af89158",
+   "linhas": [
+    "PREFERIDAS = [\"pinnacle\", \"leovegas\", \"betano_uk\", \"marathonbet\", \"coolbet\", \"ladbrokes_uk\", \"coral\", \"williamhill\"]"
+   ]
+  },
+  "tools/papel/vigia.py": {
+   "sha": "cb63c7ee2b23ec90ebb2cfbc33d00bad2f1f76ed",
+   "linhas": []
+  }
+ },
+ "ultimaMsg": "Apostas: palpites do Theo de 30/11"
+}
