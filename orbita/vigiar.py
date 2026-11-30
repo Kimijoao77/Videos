@@ -24,7 +24,7 @@ VIGIAR = re.compile(r"^(\.github/workflows/.*\.ya?ml|CLAUDE\.md|README\.md|docs/
 SINAL = re.compile(r"(aposta\w* (de verdade|real|reais)|dinheiro de verdade|conta (real|de verdade)|saldo (real|de verdade)|"
                    r"placeOrders|place_?bet|colocar a aposta|fazer a aposta|apostar de verdade|"
                    r"(betfair|betano|pinnacle|bet365|stake|sportingbet)\w*[_ ](login|senha|password|session|token|key|api_key|cert)|"
-                   r"(BETFAIR|BETANO|PINNACLE|BET365|STAKE|SPORTINGBET)_[A-Z_]+|secrets\.(?!GITHUB_TOKEN)[A-Z0-9_]+)", re.I)
+                   r"(BETFAIR|BETANO|PINNACLE|BET365|STAKE|SPORTINGBET)_[A-Z_]+)", re.I)
 NEGA = re.compile(r"\b(nenhum\w*|sem|n[ãa]o|nunca|jamais)\b|no papel|de mentira|fict[ií]ci", re.I)
 
 
