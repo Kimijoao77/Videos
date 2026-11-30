@@ -1,0 +1,35 @@
+# Vigia do repositório do Órbita, o app do amigo do João (30/11/2026, pedido do João: "caso ele coloque mais coisas no
+# GitHub, eu quero que você me avise e adicione também no aplicativo"). De hora em hora lista tudo o que existe em
+# Alediov/orbita-testes (público): ramos, arquivos e fluxos (orbita/vigiar.py). O app Testes 2 do Nexus mostra tudo
+# na aba "Tudo" e avisa em "Precisa de você" quando aparece coisa nova (orbita/novidades.json).
+name: "Órbita: vigiar o repositório do amigo"
+
+on:
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: orbita-vigia
+  cancel-in-progress: false
+
+jobs:
+  vigiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Listar tudo e comparar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 orbita/vigiar.py
+      - name: Guardar
+        run: |
+          git add orbita/manifesto.json orbita/novidades.json
+          git diff --cached --quiet && { echo "nada mudou"; exit 0; }
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Órbita: o que existe no repositório do amigo"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i*3)); done
+          exit 1
