@@ -52,6 +52,22 @@ def montar():
     return {"v": 1, "repo": REPO, "agora": int(time.time() * 1000), "ramos": ramos, "fluxos": fluxos}
 
 
+CODIGO = (".py", ".yml", ".yaml", ".js", ".mjs", ".sh", ".java", ".kt", ".lua", ".html", ".css")
+
+
+def importante(ramo, caminho, pastas_velhas):
+    """Novidade que merece aviso: código novo, um resultado novo na raiz de um ramo de saída (um teste novo), um
+    documento novo no main ou uma pasta que não existia. Dados do dia a dia (um JSON por dia, um por vídeo) não."""
+    pasta = caminho.rsplit("/", 1)[0] if "/" in caminho else ""
+    if caminho.endswith(CODIGO):
+        return True
+    if ramo != "main" and not pasta:
+        return True
+    if ramo == "main" and caminho.endswith(".md"):
+        return True
+    return pasta not in pastas_velhas
+
+
 def comparar(velho, novo):
     if not velho:
         return []
@@ -60,22 +76,24 @@ def comparar(velho, novo):
     nr = {r["nome"]: r for r in novo["ramos"]}
     for n, r in nr.items():
         if n not in vr:
-            ev.append({"em": agora, "tipo": "ramo_novo", "ramo": n, "texto": f"Ramo novo \"{n}\" com {len(r['arquivos'])} arquivos"})
+            ev.append({"em": agora, "tipo": "ramo_novo", "ramo": n, "importante": True, "texto": f"Ramo novo \"{n}\" com {len(r['arquivos'])} arquivos"})
             continue
         va = {a["p"] for a in vr[n]["arquivos"]}
+        pastas = {p.rsplit("/", 1)[0] if "/" in p else "" for p in va}
         for a in r["arquivos"]:
             if a["p"] not in va:
-                ev.append({"em": agora, "tipo": "arquivo_novo", "ramo": n, "caminho": a["p"], "texto": f"Arquivo novo em {n}: {a['p']}"})
+                ev.append({"em": agora, "tipo": "arquivo_novo", "ramo": n, "caminho": a["p"], "importante": importante(n, a["p"], pastas),
+                           "texto": f"Arquivo novo em {n}: {a['p']}"})
         na = {a["p"] for a in r["arquivos"]}
         for p in sorted(va - na):
-            ev.append({"em": agora, "tipo": "arquivo_saiu", "ramo": n, "caminho": p, "texto": f"Saiu de {n}: {p}"})
+            ev.append({"em": agora, "tipo": "arquivo_saiu", "ramo": n, "caminho": p, "importante": False, "texto": f"Saiu de {n}: {p}"})
     for n in vr:
         if n not in nr:
-            ev.append({"em": agora, "tipo": "ramo_saiu", "ramo": n, "texto": f"O ramo \"{n}\" foi apagado"})
+            ev.append({"em": agora, "tipo": "ramo_saiu", "ramo": n, "importante": True, "texto": f"O ramo \"{n}\" foi apagado"})
     vf = {f["arquivo"] for f in velho.get("fluxos", [])}
     for f in novo["fluxos"]:
         if f["arquivo"] not in vf:
-            ev.append({"em": agora, "tipo": "fluxo_novo", "caminho": f["arquivo"], "texto": f"Fluxo novo: {f['nome']}"})
+            ev.append({"em": agora, "tipo": "fluxo_novo", "caminho": f["arquivo"], "importante": True, "texto": f"Fluxo novo: {f['nome']}"})
     return ev
 
 
