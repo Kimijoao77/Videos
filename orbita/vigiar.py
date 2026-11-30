@@ -7,13 +7,68 @@ todos os arquivos na aba "Tudo" (e abrir qualquer um). Comparando com a rodada a
 o que apareceu de novo (ramo, arquivo ou fluxo) e o que sumiu; o Nexus avisa em "Precisa de você" e marca como novo.
 Só leitura de um repositório público, com o GITHUB_TOKEN deste fluxo.
 """
-import json, os, subprocess, sys, time
+import json, os, re, subprocess, sys, time, urllib.request
 from datetime import datetime, timezone
 
 REPO = "Alediov/orbita-testes"
 AQUI = os.path.dirname(os.path.abspath(__file__))
 MAN = os.path.join(AQUI, "manifesto.json")
 NOV = os.path.join(AQUI, "novidades.json")
+SIN = os.path.join(AQUI, "apostas-sinais.json")
+
+# 30/11/2026, pedido do João: "caso ele começar a fazer aposta de verdade, você me avisa". Hoje o Órbita só aposta no
+# papel. A cada rodada, os arquivos do main ligados a apostas (e os fluxos, o CLAUDE.md e o README) que mudaram são
+# lidos de novo, e cada linha que fala em aposta com dinheiro de verdade, conta ou chave de casa de apostas vira um
+# "sinal". Uma linha de sinal que não existia antes vira novidade importante (o Nexus avisa em "Precisa de você").
+VIGIAR = re.compile(r"^(\.github/workflows/.*\.ya?ml|CLAUDE\.md|README\.md|docs/.*|tools/papel/(apostas|intervalo|cartoes|concurso|odds|theodds|af|sonda|vigia|falso_apostas)[^/]*\.py|config/.*\.json)$")
+SINAL = re.compile(r"(aposta\w* (de verdade|real|reais)|dinheiro de verdade|conta (real|de verdade)|saldo (real|de verdade)|"
+                   r"placeOrders|place_?bet|colocar a aposta|fazer a aposta|apostar de verdade|"
+                   r"(betfair|betano|pinnacle|bet365|stake|sportingbet)\w*[_ ](login|senha|password|session|token|key|api_key|cert)|"
+                   r"(BETFAIR|BETANO|PINNACLE|BET365|STAKE|SPORTINGBET)_[A-Z_]+|secrets\.(?!GITHUB_TOKEN)[A-Z0-9_]+)", re.I)
+NEGA = re.compile(r"\b(nenhum\w*|sem|n[ãa]o|nunca|jamais)\b|no papel|de mentira|fict[ií]ci", re.I)
+
+
+def ler_raw(ramo, caminho):
+    url = f"https://raw.githubusercontent.com/{REPO}/{ramo}/{urllib.request.quote(caminho)}"
+    with urllib.request.urlopen(url, timeout=30) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def sinais(novo, velho):
+    """Linhas novas que falam em aposta de verdade (ou em chave/conta de casa de apostas) nos arquivos do main."""
+    guardado = json.load(open(SIN)) if os.path.exists(SIN) else {"arquivos": {}}
+    primeira = not guardado["arquivos"]
+    vmain = {a["p"]: a["sha"] for r in (velho or {}).get("ramos", []) if r["nome"] == "main" for a in r["arquivos"]}
+    main = next((r for r in novo["ramos"] if r["nome"] == "main"), None)
+    ev = []
+    if not main:
+        return ev
+    for a in main["arquivos"]:
+        if not VIGIAR.match(a["p"]):
+            continue
+        g = guardado["arquivos"].get(a["p"])
+        if g and g.get("sha") == a["sha"]:
+            continue
+        try:
+            texto = ler_raw("main", a["p"])
+        except Exception as e:
+            print(f"não li {a['p']}: {e}")
+            continue
+        linhas = sorted({l.strip()[:300] for l in texto.splitlines() if SINAL.search(l)})
+        antes = set((g or {}).get("linhas", []))
+        if not primeira and a["p"] in {x["p"] for x in main["arquivos"]}:
+            for l in linhas:
+                if l not in antes and not NEGA.search(l):
+                    ev.append({"em": novo["agora"], "tipo": "aposta_de_verdade", "ramo": "main", "caminho": a["p"], "importante": True,
+                               "texto": f"⚠️ Possível aposta de verdade em {a['p']}: {l[:200]}"})
+        guardado["arquivos"][a["p"]] = {"sha": a["sha"], "linhas": linhas}
+    msg = main.get("msg", "")
+    if not primeira and re.search(r"aposta", msg, re.I) and re.search(r"verdade|\breal\b|dinheiro", msg, re.I) and not NEGA.search(msg) \
+            and msg != guardado.get("ultimaMsg"):
+        ev.append({"em": novo["agora"], "tipo": "aposta_de_verdade", "ramo": "main", "importante": True, "texto": f"⚠️ Commit do Órbita fala em aposta de verdade: {msg}"})
+    guardado["ultimaMsg"] = msg
+    json.dump(guardado, open(SIN, "w"), ensure_ascii=False, indent=1)
+    return ev
 
 
 def api(caminho):
@@ -100,7 +155,7 @@ def comparar(velho, novo):
 def main():
     velho = json.load(open(MAN)) if os.path.exists(MAN) else None
     novo = montar()
-    ev = comparar(velho, novo)
+    ev = comparar(velho, novo) + sinais(novo, velho)
     nov = json.load(open(NOV)) if os.path.exists(NOV) else {"v": 1, "eventos": []}
     if ev:
         nov["eventos"] = (ev + nov["eventos"])[:300]
