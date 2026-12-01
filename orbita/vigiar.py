@@ -34,6 +34,46 @@ def ler_raw(ramo, caminho):
         return r.read().decode("utf-8", "replace")
 
 
+def versoes():
+    """1/12/2026: um teste novo pode entrar como versão nova dentro de um arquivo que já existe (ex.: um robô a mais
+    em robos.json). Lista as versões de cada teste do ramo papel para avisar quando aparece ou some uma."""
+    out = {}
+    try:
+        ind = json.loads(ler_raw("papel", "indice.json"))
+    except Exception as e:
+        print(f"não li o indice.json: {e}")
+        return None
+    for fid, f in (ind.get("formas") or {}).items():
+        try:
+            d = json.loads(ler_raw("papel", f.get("arquivo") or f"{fid}.json"))
+            out[fid] = {"nome": d.get("nome") or f.get("nome") or fid,
+                        "versoes": {v["id"]: v.get("nome", v["id"]) for v in d.get("versoes", []) if isinstance(v, dict) and v.get("id")}}
+        except Exception as e:
+            print(f"não li {fid}: {e}")
+    return out
+
+
+def comparar_versoes(velho, novo, agora):
+    ev = []
+    if not velho or not novo:
+        return ev
+    for fid, f in novo.items():
+        if fid not in velho:
+            ev.append({"em": agora, "tipo": "teste_novo", "ramo": "papel", "caminho": f"{fid}.json", "importante": True,
+                       "texto": f"Teste novo no Órbita: {f['nome']} ({len(f['versoes'])} versões)"})
+            continue
+        antes = velho[fid]["versoes"]
+        for vid, nome in f["versoes"].items():
+            if vid not in antes:
+                ev.append({"em": agora, "tipo": "versao_nova", "ramo": "papel", "caminho": f"{fid}.json", "importante": True,
+                           "texto": f"Versão nova em {f['nome']}: {nome}"})
+        saiu = [antes[v] for v in antes if v not in f["versoes"]]
+        if saiu:
+            ev.append({"em": agora, "tipo": "versao_saiu", "ramo": "papel", "caminho": f"{fid}.json", "importante": False,
+                       "texto": f"Saíram de {f['nome']}: {', '.join(saiu[:8])}"})
+    return ev
+
+
 def sinais(novo, velho):
     """Linhas novas que falam em aposta de verdade (ou em chave/conta de casa de apostas) nos arquivos do main."""
     guardado = json.load(open(SIN)) if os.path.exists(SIN) else {"arquivos": {}}
@@ -170,7 +210,10 @@ def comparar(velho, novo):
 def main():
     velho = json.load(open(MAN)) if os.path.exists(MAN) else None
     novo = montar()
-    ev = comparar(velho, novo) + sinais(novo, velho)
+    novo["testes"] = versoes()
+    if novo["testes"] is None and velho:
+        novo["testes"] = velho.get("testes")
+    ev = comparar(velho, novo) + sinais(novo, velho) + comparar_versoes((velho or {}).get("testes"), novo["testes"], novo["agora"])
     nov = json.load(open(NOV)) if os.path.exists(NOV) else {"v": 1, "eventos": []}
     if ev:
         nov["eventos"] = (ev + nov["eventos"])[:300]
@@ -179,6 +222,7 @@ def main():
     json.dump(nov, open(NOV, "w"), ensure_ascii=False, indent=1)
     n = sum(len(r["arquivos"]) for r in novo["ramos"])
     print(f"{len(novo['ramos'])} ramos, {n} arquivos, {len(novo['fluxos'])} fluxos; {len(ev)} novidade(s)")
+    print("testes: " + ", ".join(f"{k} {len(v['versoes'])}" for k, v in (novo.get("testes") or {}).items()))
     for r in novo.get("repos") or []:
         print(f"repo {r['nome']} | {r['linguagem']} | criado {r['criado'][:10]} | último push {r['atualizado'][:16]} | {r['descricao'][:80]}")
     for e in ev[:40]:
