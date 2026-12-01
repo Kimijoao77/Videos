@@ -104,10 +104,19 @@ def montar():
     fluxos = [{"nome": w["name"], "arquivo": w["path"], "estado": w["state"]} for w in paginado(f"repos/{REPO}/actions/workflows")]
     ordem = {"main": 0, "papel": 1, "mercado": 2, "intervalo": 3}
     ramos.sort(key=lambda r: (ordem.get(r["nome"], 9), r["nome"]))
-    return {"v": 1, "repo": REPO, "agora": int(time.time() * 1000), "ramos": ramos, "fluxos": fluxos}
+    # 30/11/2026: os outros repositórios públicos do amigo (ele disse que ia passar o app para Rust; um repositório
+    # novo aparece aqui e vira novidade)
+    dono = REPO.split("/")[0]
+    try:
+        repos = [{"nome": r["name"], "linguagem": r.get("language"), "descricao": r.get("description") or "", "criado": r["created_at"],
+                  "atualizado": r["pushed_at"], "url": r["html_url"], "fork": r.get("fork", False)} for r in paginado(f"users/{dono}/repos?sort=pushed")]
+    except Exception as e:
+        print(f"não listei os repositórios de {dono}: {e}")
+        repos = None
+    return {"v": 1, "repo": REPO, "agora": int(time.time() * 1000), "ramos": ramos, "fluxos": fluxos, "repos": repos}
 
 
-CODIGO = (".py", ".yml", ".yaml", ".js", ".mjs", ".sh", ".java", ".kt", ".lua", ".html", ".css")
+CODIGO = (".py", ".yml", ".yaml", ".js", ".mjs", ".sh", ".java", ".kt", ".lua", ".html", ".css", ".rs", ".toml", ".ts", ".go")
 
 
 def importante(ramo, caminho, pastas_velhas):
@@ -145,6 +154,12 @@ def comparar(velho, novo):
     for n in vr:
         if n not in nr:
             ev.append({"em": agora, "tipo": "ramo_saiu", "ramo": n, "importante": True, "texto": f"O ramo \"{n}\" foi apagado"})
+    if novo.get("repos") is not None and velho.get("repos") is not None:
+        vrep = {r["nome"] for r in velho["repos"]}
+        for r in novo["repos"]:
+            if r["nome"] not in vrep:
+                ev.append({"em": agora, "tipo": "repo_novo", "importante": True, "caminho": r["url"],
+                           "texto": f"Repositório novo do {REPO.split('/')[0]}: {r['nome']}" + (f" ({r['linguagem']})" if r.get("linguagem") else "") + (f": {r['descricao']}" if r.get("descricao") else "")})
     vf = {f["arquivo"] for f in velho.get("fluxos", [])}
     for f in novo["fluxos"]:
         if f["arquivo"] not in vf:
@@ -164,6 +179,8 @@ def main():
     json.dump(nov, open(NOV, "w"), ensure_ascii=False, indent=1)
     n = sum(len(r["arquivos"]) for r in novo["ramos"])
     print(f"{len(novo['ramos'])} ramos, {n} arquivos, {len(novo['fluxos'])} fluxos; {len(ev)} novidade(s)")
+    for r in novo.get("repos") or []:
+        print(f"repo {r['nome']} | {r['linguagem']} | criado {r['criado'][:10]} | último push {r['atualizado'][:16]} | {r['descricao'][:80]}")
     for e in ev[:40]:
         print(" -", e["texto"])
 
