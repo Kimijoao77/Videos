@@ -182,7 +182,11 @@
   "config/bdm/2026-12-01.json": {
    "sha": "d410215058f2df192d34fe6cb2a19a3f81bc4116",
    "linhas": []
+  },
+  "config/bdm/2026-12-02.json": {
+   "sha": "dcadf27258274c85a1477aab9895cf571c27b486",
+   "linhas": []
   }
  },
- "ultimaMsg": "Apostas: palpites do Theo de 01/12"
+ "ultimaMsg": "Apostas: palpites do Theo de 02/12"
 }
