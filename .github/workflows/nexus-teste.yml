@@ -4,6 +4,8 @@
 # app-liberado do Engfy, de onde o celular baixa as atualizações (js/atualizacao.js, desde a 1.44.0). Não passou: a
 # versão não chega ao celular, e o resultado (com os erros) fica em progresso/app-teste.json do Engfy. As fotos de
 # todas as telas ficam nos artefatos da execução por 7 dias. Roda aqui porque o repositório é público (minutos livres).
+# Desde a 1.46.1 (2/12) também confere as contas (app/testes/contas.mjs) e abre o app COM dados, tocando em cada botão
+# (app/testes/cheio.mjs); as fotos e os detalhes desse teste têm dados pessoais e não saem do GitHub Actions.
 name: "Nexus: testar app"
 
 on:
@@ -30,14 +32,22 @@ env:
 jobs:
   testar:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     steps:
       - name: Código do app (repositório Engfy)
         uses: actions/checkout@v4
         with:
           repository: ${{ env.APP_REPO }}
           token: ${{ secrets.ENGFY_TOKEN }}
-          sparse-checkout: app
+          # app + o que o teste com dados lê (lições, trilhas, pacotes, análise do currículo, correções, progresso)
+          sparse-checkout: |
+            app
+            licoes
+            trilhas
+            config
+            curriculo
+            resumos
+            progresso
 
       - name: Precisa testar?
         id: precisa
@@ -70,6 +80,17 @@ jobs:
         continue-on-error: true
         run: node app/testes/fumaca.mjs fotos
 
+      # 1.46.1 (2/12): o app como no celular, com dados (o GitHub é a cópia local do Engfy; nada é enviado) e um toque
+      # em cada botão de cada tela. As fotos e os detalhes têm dados pessoais: NÃO viram artefato (este repositório é
+      # público) e o log só mostra contagens; o resultado completo vai para o progresso/app-teste.json do Engfy.
+      - name: Tocar em tudo, com dados
+        id: teste2
+        if: steps.precisa.outputs.fazer == '1'
+        continue-on-error: true
+        run: |
+          node app/testes/contas.mjs        # média da Unioeste e datas (sem dados)
+          node app/testes/cheio.mjs "$RUNNER_TEMP/cheio" "$GITHUB_WORKSPACE"
+
       - name: Fotos das telas
         if: steps.precisa.outputs.fazer == '1'
         uses: actions/upload-artifact@v4
@@ -83,7 +104,12 @@ jobs:
         run: |
           jq --arg a "${{ steps.precisa.outputs.arvore }}" --arg c "$(git rev-parse HEAD)" --arg u "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
             '. + {arvore: $a, commit: $c, execucao: $u}' fotos/resultado.json > resultado.json
-          cat resultado.json
+          if [ -f "$RUNNER_TEMP/cheio/resultado.json" ]; then
+            jq --slurpfile d "$RUNNER_TEMP/cheio/resultado.json" '. + {com_dados: ($d[0] | del(.medidas))} | .ok = (.ok and .com_dados.ok)' resultado.json > r2.json && mv r2.json resultado.json
+          else
+            jq '. + {com_dados: {ok: false, erros: [{onde: "teste com dados", erro: "não rodou até o fim"}]}} | .ok = false' resultado.json > r2.json && mv r2.json resultado.json
+          fi
+          jq -c '{versao, ok, telas, erros: (.erros | length), com_dados: (.com_dados | {ok, telas, toques, erros: (.erros | length), abertura_ms, memoria_mb})}' resultado.json
           sha=$(gh api "repos/$APP_REPO/contents/progresso/app-teste.json" --jq .sha 2>/dev/null || true)
           ok=$(jq -r .ok resultado.json); v=$(jq -r .versao resultado.json)
           msg="Teste automático do Nexus $v: $([ "$ok" = true ] && echo passou || echo NÃO passou)"
@@ -92,13 +118,13 @@ jobs:
           gh api "${args[@]}" --jq .commit.sha || echo "não consegui gravar o resultado"
 
       - name: Liberar para o celular (branch app-liberado)
-        if: steps.precisa.outputs.fazer == '1' && steps.teste.outcome == 'success'
+        if: steps.precisa.outputs.fazer == '1' && steps.teste.outcome == 'success' && steps.teste2.outcome == 'success'
         run: |
           git push --force origin "HEAD:refs/heads/app-liberado"
           echo "Versão liberada: $(git rev-parse --short HEAD)"
 
       - name: Não passou
-        if: steps.precisa.outputs.fazer == '1' && steps.teste.outcome != 'success'
+        if: steps.precisa.outputs.fazer == '1' && (steps.teste.outcome != 'success' || steps.teste2.outcome != 'success')
         run: |
           echo "::error::O teste do app achou erros; esta versão não vai para o celular. Veja progresso/app-teste.json."
           exit 1
