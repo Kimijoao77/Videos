@@ -178,7 +178,11 @@
   "tools/papel/vigia.py": {
    "sha": "cb63c7ee2b23ec90ebb2cfbc33d00bad2f1f76ed",
    "linhas": []
+  },
+  "config/bdm/2026-12-01.json": {
+   "sha": "d410215058f2df192d34fe6cb2a19a3f81bc4116",
+   "linhas": []
   }
  },
- "ultimaMsg": "Apostas: palpites do Theo de 30/11"
+ "ultimaMsg": "Apostas: palpites do Theo de 01/12"
 }

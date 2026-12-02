@@ -2,6 +2,54 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1796170801030,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "config/bdm/2026-12-01.json",
+   "importante": false,
+   "texto": "Arquivo novo em main: config/bdm/2026-12-01.json"
+  },
+  {
+   "em": 1796170801030,
+   "tipo": "arquivo_novo",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-02.json",
+   "importante": false,
+   "texto": "Arquivo novo em eventos: even3/2026-12-02.json"
+  },
+  {
+   "em": 1796170801030,
+   "tipo": "arquivo_saiu",
+   "ramo": "eventos",
+   "caminho": "even3/2026-11-16.json",
+   "importante": false,
+   "texto": "Saiu de eventos: even3/2026-11-16.json"
+  },
+  {
+   "em": 1796170801030,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/g2Tp8HUGZlk.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/g2Tp8HUGZlk.json"
+  },
+  {
+   "em": 1796170801030,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r275b569cd7.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r275b569cd7.json"
+  },
+  {
+   "em": 1796170801030,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/rcdceb78790.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/rcdceb78790.json"
+  },
+  {
    "em": 1796084075182,
    "tipo": "arquivo_novo",
    "ramo": "eventos",
@@ -74,5 +122,5 @@
    "texto": "Arquivo novo em ideias: videos/rX_dW1tFknA.json"
   }
  ],
- "agora": 1796120537363
+ "agora": 1796170801030
 }
