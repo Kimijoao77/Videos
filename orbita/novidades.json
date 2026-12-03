@@ -2,6 +2,163 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1796334518062,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": ".github/workflows/app.yml",
+   "importante": true,
+   "texto": "Arquivo novo em main: .github/workflows/app.yml"
+  },
+  {
+   "em": 1796334518062,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "config/bdm/2026-12-03.json",
+   "importante": false,
+   "texto": "Arquivo novo em main: config/bdm/2026-12-03.json"
+  },
+  {
+   "em": 1796334518062,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "tools/papel/app.py",
+   "importante": true,
+   "texto": "Arquivo novo em main: tools/papel/app.py"
+  },
+  {
+   "em": 1796334518062,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "tools/papel/teste_app.py",
+   "importante": true,
+   "texto": "Arquivo novo em main: tools/papel/teste_app.py"
+  },
+  {
+   "em": 1796334518062,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "tools/papel/teste_app/entrada/papel/cofres.json",
+   "importante": true,
+   "texto": "Arquivo novo em main: tools/papel/teste_app/entrada/papel/cofres.json"
+  },
+  {
+   "em": 1796334518062,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "tools/papel/teste_app/entrada/papel/evolucao.json",
+   "importante": true,
+   "texto": "Arquivo novo em main: tools/papel/teste_app/entrada/papel/evolucao.json"
+  },
+  {
+   "em": 1796334518062,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "tools/papel/teste_app/entrada/papel/indice.json",
+   "importante": true,
+   "texto": "Arquivo novo em main: tools/papel/teste_app/entrada/papel/indice.json"
+  },
+  {
+   "em": 1796334518062,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "tools/papel/teste_app/entrada/papel/looping.json",
+   "importante": true,
+   "texto": "Arquivo novo em main: tools/papel/teste_app/entrada/papel/looping.json"
+  },
+  {
+   "em": 1796334518062,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "tools/papel/teste_app/entrada/papel/robos.json",
+   "importante": true,
+   "texto": "Arquivo novo em main: tools/papel/teste_app/entrada/papel/robos.json"
+  },
+  {
+   "em": 1796334518062,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "tools/papel/teste_app/entrada/resumo.json",
+   "importante": true,
+   "texto": "Arquivo novo em main: tools/papel/teste_app/entrada/resumo.json"
+  },
+  {
+   "em": 1796334518062,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "tools/papel/teste_app/esperado.json",
+   "importante": true,
+   "texto": "Arquivo novo em main: tools/papel/teste_app/esperado.json"
+  },
+  {
+   "em": 1796334518062,
+   "tipo": "ramo_novo",
+   "ramo": "app",
+   "importante": true,
+   "texto": "Ramo novo \"app\" com 1 arquivos"
+  },
+  {
+   "em": 1796334518062,
+   "tipo": "arquivo_novo",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-04.json",
+   "importante": false,
+   "texto": "Arquivo novo em eventos: even3/2026-12-04.json"
+  },
+  {
+   "em": 1796334518062,
+   "tipo": "arquivo_saiu",
+   "ramo": "eventos",
+   "caminho": "even3/2026-11-18.json",
+   "importante": false,
+   "texto": "Saiu de eventos: even3/2026-11-18.json"
+  },
+  {
+   "em": 1796334518062,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/F4CnBEkeqf0.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/F4CnBEkeqf0.json"
+  },
+  {
+   "em": 1796334518062,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/cs0GuhOnPjM.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/cs0GuhOnPjM.json"
+  },
+  {
+   "em": 1796334518062,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/jR47F637eg4.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/jR47F637eg4.json"
+  },
+  {
+   "em": 1796334518062,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/w5ByoFfe_8s.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/w5ByoFfe_8s.json"
+  },
+  {
+   "em": 1796334518062,
+   "tipo": "ramo_novo",
+   "ramo": "resumo-app",
+   "importante": true,
+   "texto": "Ramo novo \"resumo-app\" com 174 arquivos"
+  },
+  {
+   "em": 1796334518062,
+   "tipo": "fluxo_novo",
+   "caminho": ".github/workflows/app.yml",
+   "importante": true,
+   "texto": "Fluxo novo: Testes de mercado (resumo para o app)"
+  },
+  {
    "em": 1796248833652,
    "tipo": "arquivo_novo",
    "ramo": "main",
@@ -242,5 +399,5 @@
    "texto": "Arquivo novo em ideias: videos/rX_dW1tFknA.json"
   }
  ],
- "agora": 1796248833652
+ "agora": 1796334518062
 }

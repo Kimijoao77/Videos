@@ -33,7 +33,7 @@
    "linhas": []
   },
   ".github/workflows/papel.yml": {
-   "sha": "c679679d27d16c072f4a4a58e51792510b092a63",
+   "sha": "2191c68945a585bcd9ca08de73d00e7224b0bd06",
    "linhas": []
   },
   ".github/workflows/sonda.yml": {
@@ -49,7 +49,7 @@
    "linhas": []
   },
   "CLAUDE.md": {
-   "sha": "a5b8895af1a078c7f5b9ee449104460d5e25120c",
+   "sha": "a307ac3ee6501f333d59ccf36d7e5e5df3050acd",
    "linhas": []
   },
   "README.md": {
@@ -186,7 +186,15 @@
   "config/bdm/2026-12-02.json": {
    "sha": "dcadf27258274c85a1477aab9895cf571c27b486",
    "linhas": []
+  },
+  ".github/workflows/app.yml": {
+   "sha": "7bd096b69ffd05868b0f9654db291c4476a75804",
+   "linhas": []
+  },
+  "config/bdm/2026-12-03.json": {
+   "sha": "a52a4fa811eeee719e1053b05279a61046b5e2ef",
+   "linhas": []
   }
  },
- "ultimaMsg": "Apostas: palpites do Theo de 02/12"
+ "ultimaMsg": "Merge pull request #1 from Alediov/resumo-app"
 }
