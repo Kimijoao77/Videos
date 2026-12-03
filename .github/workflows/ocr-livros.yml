@@ -1,0 +1,70 @@
+# OCR dos livros em PDF do plano de estudos (3/12/2026, pedido do João: "pode fazer mesmo que demore e gaste").
+# O Claude (Sonnet 5.5, pela API de lotes, metade do preço) lê a imagem de cada página dos Fundamentos de Matemática
+# Elementar e dos manuais de soluções e devolve o texto com as fórmulas em LaTeX. Usa o crédito da API que vence em
+# 8/12, com a trava de gasto de agente/gasto/ (teto geral US$ 95, deixando US$ 10 para o Lince e o buscador).
+# O resultado vai para o repositório PRIVADO Engfy (estudos/livros/<id>/ocr/); aqui ficam só o código e o gasto, e o
+# log mostra só contagens e custo.
+name: "OCR dos livros"
+
+on:
+  workflow_dispatch:
+    inputs:
+      enviar: { description: "Enviar páginas novas (além de buscar os lotes prontos)", type: boolean, default: true }
+      teto: { description: "Gasto máximo desta rodada em US$", default: "40" }
+      so: { description: "Só estes livros (ex.: fme-1,fme-1-solucoes); vazio = todos", default: "" }
+      max: { description: "Máximo de páginas a enviar", default: "5000" }
+  schedule:
+    - cron: "17 */2 * * *"   # busca os lotes que terminaram (o envio é só pelo botão)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ocr-livros
+  cancel-in-progress: false
+
+jobs:
+  ocr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - name: Repositório dos livros (privado)
+        uses: actions/checkout@v4
+        with:
+          repository: Kimijoao77/Engfy
+          token: ${{ secrets.ENGFY_TOKEN }}
+          path: engfy
+          sparse-checkout: estudos
+      - name: Ferramentas
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils > /dev/null
+          pip install -q pillow
+      - name: Enviar páginas
+        if: github.event_name == 'workflow_dispatch' && inputs.enviar
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          args="--teto ${{ inputs.teto }} --max ${{ inputs.max }}"
+          [ -n "${{ inputs.so }}" ] && args="$args --so ${{ inputs.so }}"
+          python3 agente/ocr/ocr.py enviar engfy $args
+          cd engfy && git add estudos/ocr-lotes.json && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "OCR dos livros: lotes enviados" || true
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*4)); done
+      - name: Buscar os lotes prontos (até 5 h)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          guardar() {
+            (cd engfy && git add estudos && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "OCR dos livros: páginas novas" && \
+              for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*4)); done) || true
+            (git add agente/gasto && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Gasto da API: OCR dos livros" && \
+              for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*4)); done) || true
+          }
+          fim=$((SECONDS + 300*60))
+          while [ $SECONDS -lt $fim ]; do
+            saida=$(python3 agente/ocr/ocr.py buscar engfy)
+            echo "$saida"
+            guardar
+            echo "$saida" | grep -q "lotes em andamento: 0" && break
+            sleep 300
+          done
