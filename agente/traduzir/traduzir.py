@@ -194,6 +194,62 @@ def enviar(engfy, teto, so=None):
     resumo(engfy, estado)
 
 
+EN = {"the", "and", "of", "is", "are", "which", "with", "this", "that", "you", "be", "will", "for", "what", "how", "to", "in", "an"}
+
+
+def linhas_em_ingles(txt):
+    """Linhas de texto que ficaram em inglês numa seção traduzida (fora código e figuras)."""
+    out = []
+    for l in txt.splitlines():
+        s = l.lstrip("> ")
+        if l.startswith("    ") or l.startswith(">     ") or s.startswith("[figura") or len(s) < 50:
+            continue
+        w = re.findall(r"[A-Za-zÀ-ú']+", s)
+        if len(w) >= 8 and sum(1 for x in w if x.lower() in EN) / len(w) > 0.12:
+            out.append(l)
+    return out
+
+
+REVISAR = """Algumas linhas deste trecho de livro didático ficaram em inglês numa tradução para o português do Brasil. \
+Traduza cada linha do JSON abaixo, na mesma ordem, com as mesmas regras: mantenha no começo da linha os marcadores que \
+houver ("> ", "- ", "EXERCÍCIO: ", "RESPOSTA: ", "(a) ", "| …"), mantenha fórmulas, números, unidades e símbolos, e \
+deixe igual o que não deve ser traduzido (referência bibliográfica, título de obra ou de artigo, nome próprio, link). \
+Responda só com um JSON: uma lista de textos, um por linha, sem acrescentar nem tirar linhas.
+
+"""
+
+
+def revisar(engfy, teto, so=None):
+    """Manda de novo, linha por linha, o que ficou em inglês nas seções já traduzidas (Sonnet)."""
+    estado = estado_de(engfy)
+    pin, pout = PRECO["claude-sonnet-5-5"]
+    pedidos, linhas, total = [], {}, 0.0
+    for lid in PLANO + EXTRAS:
+        if so and lid not in so:
+            continue
+        for pt in sorted((engfy / "estudos" / "livros" / lid / "pt").glob("*.md")):
+            ls = linhas_em_ingles(pt.read_text(encoding="utf-8"))
+            if not ls:
+                continue
+            cid = f"{lid}__{pt.stem}__rev"
+            corpo = json.dumps(ls, ensure_ascii=False)
+            c = ((len(corpo) / 3.6 + 300) * pin + (len(corpo) / 3.2) * pout) / 1e6
+            if total + c > teto:
+                break
+            total += c
+            linhas[cid] = ls
+            pedidos.append({"custom_id": cid, "params": {"model": "claude-sonnet-5-5", "max_tokens": 32000,
+                                                         "messages": [{"role": "user", "content": REVISAR + corpo}]}})
+    print(f"revisão: {len(pedidos)} seções com linhas em inglês ({sum(len(v) for v in linhas.values())} linhas), estimativa US$ {total:.2f}")
+    if not pedidos:
+        return
+    r = json.loads(api(API, {"requests": pedidos}))
+    estado["lotes"].append({"id": r["id"], "criado": r.get("created_at"), "situacao": "enviado", "tipo": "revisao",
+                            "pedidos": [p["custom_id"] for p in pedidos], "linhas": linhas})
+    salvar_estado(engfy, estado)
+    resumo(engfy, estado)
+
+
 def juntar(engfy, lid):
     """Seção com todos os pedaços prontos vira pt/<NN-MM>.md."""
     tmp = engfy / "estudos" / "livros" / lid / "pt" / "_partes"
@@ -301,6 +357,23 @@ def buscar(engfy):
                 continue
             texto = "".join(b.get("text", "") for b in msg.get("content", []) if b.get("type") == "text").strip()
             pasta = engfy / "estudos" / "livros" / lid / "pt"
+            if cid.endswith("__rev"):
+                _, nome, _ = cid.split("__")
+                m = re.search(r"\[.*\]", texto, re.S)
+                try:
+                    novas = json.loads(m.group(0))
+                    velhas = lote["linhas"][cid]
+                    assert len(novas) == len(velhas)
+                except Exception:  # noqa: BLE001
+                    falhas.append(cid)
+                    erros += 1
+                    continue
+                arq = pasta / f"{nome}.md"
+                txt = arq.read_text(encoding="utf-8").split("\n")
+                troca = dict(zip(velhas, novas))
+                arq.write_text("\n".join(troca.get(l, l) for l in txt), encoding="utf-8")
+                gravados += 1
+                continue
             if cid.endswith("__titulos"):
                 m = re.search(r"\{.*\}", texto, re.S)
                 try:
@@ -341,6 +414,10 @@ if __name__ == "__main__":
         enviar(engfy, teto, so)
     elif a[0] == "buscar":
         buscar(engfy)
+    elif a[0] == "revisar":
+        teto = float(a[a.index("--teto") + 1]) if "--teto" in a else 15.0
+        so = a[a.index("--so") + 1].split(",") if "--so" in a else None
+        revisar(engfy, teto, so)
     elif a[0] == "resumo":
         print(resumo(engfy))
     elif a[0] == "estimar":
