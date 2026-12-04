@@ -209,7 +209,7 @@ def juntar(engfy, lid):
 
 
 def resumo(engfy):
-    out = {}
+    out, geral = {}, {}
     for lid in PLANO + EXTRAS:
         pasta = engfy / "estudos" / "livros" / lid
         if not (pasta / "indice.json").exists():
@@ -224,6 +224,10 @@ def resumo(engfy):
             ind["pt"] = pt
             (pasta / "indice.json").write_text(json.dumps(ind, ensure_ascii=False, indent=1), encoding="utf-8")
         out[lid] = f"{feitas}/{total}"
+        geral[lid] = {"secoes": feitas, "total": total}
+    # resumo para o app Livros (aba Progresso e o idioma de cada livro na Estante)
+    (engfy / "estudos" / "traducao-resumo.json").write_text(json.dumps({"atualizado": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                                                                        "livros": geral}, ensure_ascii=False, indent=1) + "\n")
     return out
 
 
@@ -297,6 +301,8 @@ if __name__ == "__main__":
         enviar(engfy, teto, so)
     elif a[0] == "buscar":
         buscar(engfy)
+    elif a[0] == "resumo":
+        print(resumo(engfy))
     elif a[0] == "estimar":
         tot = {}
         for lid, cid, texto, tit in pendentes(engfy):

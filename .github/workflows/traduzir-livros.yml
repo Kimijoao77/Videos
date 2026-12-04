@@ -41,6 +41,7 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /estudos/traducao-lotes.json
+            /estudos/traducao-resumo.json
             /estudos/livros/*/indice.json
             /estudos/livros/*/secoes/
             /estudos/livros/*/pt/
