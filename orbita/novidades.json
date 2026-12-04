@@ -2,6 +2,85 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1796382951797,
+   "tipo": "ramo_novo",
+   "ramo": "app-arquivos",
+   "importante": true,
+   "texto": "Ramo novo \"app-arquivos\" com 174 arquivos"
+  },
+  {
+   "em": 1796382951797,
+   "tipo": "arquivo_novo",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-05.json",
+   "importante": false,
+   "texto": "Arquivo novo em eventos: even3/2026-12-05.json"
+  },
+  {
+   "em": 1796382951797,
+   "tipo": "arquivo_saiu",
+   "ramo": "eventos",
+   "caminho": "even3/2026-11-19.json",
+   "importante": false,
+   "texto": "Saiu de eventos: even3/2026-11-19.json"
+  },
+  {
+   "em": 1796382951797,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/ByrVBDqJlsQ.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/ByrVBDqJlsQ.json"
+  },
+  {
+   "em": 1796382951797,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/ChyXvl49QFw.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/ChyXvl49QFw.json"
+  },
+  {
+   "em": 1796382951797,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/HaIrhtp0510.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/HaIrhtp0510.json"
+  },
+  {
+   "em": 1796382951797,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/ohst8_zXv_k.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/ohst8_zXv_k.json"
+  },
+  {
+   "em": 1796382951797,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/qOes0vXIEKI.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/qOes0vXIEKI.json"
+  },
+  {
+   "em": 1796382951797,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/re23273994b.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/re23273994b.json"
+  },
+  {
+   "em": 1796382951797,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/xFoy-OewEjU.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/xFoy-OewEjU.json"
+  },
+  {
    "em": 1796334518062,
    "tipo": "arquivo_novo",
    "ramo": "main",
@@ -399,5 +478,5 @@
    "texto": "Arquivo novo em ideias: videos/rX_dW1tFknA.json"
   }
  ],
- "agora": 1796334518062
+ "agora": 1796382951797
 }
