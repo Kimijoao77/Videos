@@ -181,7 +181,7 @@ def enviar(engfy, teto, so=None):
             if titulos:
                 msg = ("Traduza para o português do Brasil os valores deste JSON (título do livro, de cada capítulo e de cada "
                        "seção), mantendo as chaves. Responda só com o JSON.\n\n" + texto)
-                params = {"model": MODELO[lid], "max_tokens": 8000, "messages": [{"role": "user", "content": msg}]}
+                params = {"model": MODELO[lid], "max_tokens": 32000, "messages": [{"role": "user", "content": msg}]}
             else:
                 params = {"model": MODELO[lid], "max_tokens": 32000, "system": SISTEMA, "messages": [{"role": "user", "content": texto}]}
             pedidos.append({"custom_id": cid, "params": params})
@@ -189,6 +189,7 @@ def enviar(engfy, teto, so=None):
         estado["lotes"].append({"id": r["id"], "criado": r.get("created_at"), "situacao": "enviado", "pedidos": [p["custom_id"] for p in pedidos]})
         salvar_estado(engfy, estado)
         print(f"lote {len(estado['lotes'])}: {len(pedidos)} pedidos enviados")
+    resumo(engfy, estado)
 
 
 def juntar(engfy, lid):
@@ -211,7 +212,23 @@ def juntar(engfy, lid):
         tmp.rmdir()
 
 
-def resumo(engfy):
+def custo_traducao():
+    t = 0.0
+    for f in GASTO.glob("*traduzir.json"):
+        for linha in f.read_text().splitlines():
+            try:
+                t += float(json.loads(linha).get("usd", 0)) if linha.strip() else 0
+            except Exception:  # noqa: BLE001
+                pass
+    return round(t, 2)
+
+
+def resumo(engfy, estado=None):
+    """Resumo para o app Livros (aba Traduções, o idioma de cada livro na Estante e o Progresso)."""
+    estado = estado or estado_de(engfy)
+    arq = engfy / "estudos" / "traducao-resumo.json"
+    antes = json.loads(arq.read_text()).get("livros", {}) if arq.exists() else {}
+    agora = datetime.now(timezone.utc).isoformat(timespec="seconds")
     out, geral = {}, {}
     for lid in PLANO + EXTRAS:
         pasta = engfy / "estudos" / "livros" / lid
@@ -227,10 +244,18 @@ def resumo(engfy):
             ind["pt"] = pt
             (pasta / "indice.json").write_text(json.dumps(ind, ensure_ascii=False, indent=1), encoding="utf-8")
         out[lid] = f"{feitas}/{total}"
-        geral[lid] = {"secoes": feitas, "total": total}
-    # resumo para o app Livros (aba Progresso e o idioma de cada livro na Estante)
-    (engfy / "estudos" / "traducao-resumo.json").write_text(json.dumps({"atualizado": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-                                                                        "livros": geral}, ensure_ascii=False, indent=1) + "\n")
+        lotes = [l for l in estado["lotes"] if any(c.startswith(lid + "__") for c in l["pedidos"])]
+        a = antes.get(lid, {})
+        g = {"secoes": feitas, "total": total, "titulo": ind.get("titulo", lid), "modelo": MODELO[lid], "palavras": ind.get("palavras"),
+             "comecou": a.get("comecou") or min((l.get("criado") or "" for l in lotes), default=None) or None}
+        if lotes:   # quanto do lote deste livro a API já devolveu (só as contagens do lote todo)
+            g["pedidos"] = sum(1 for l in lotes for c in l["pedidos"] if c.startswith(lid + "__"))
+        if feitas >= total and total:
+            g["terminou"] = a.get("terminou") or max((l.get("gravado") or agora for l in lotes), default=agora)
+        geral[lid] = g
+    lotes = [{"criado": l.get("criado"), "situacao": l["situacao"], "pedidos": len(l["pedidos"]), "prontos": l.get("prontos", len(l["pedidos"]) if l["situacao"] == "gravado" else 0),
+              "falhas": len(l.get("falhas", [])), "verificado": l.get("verificado"), "gravado": l.get("gravado")} for l in estado["lotes"]]
+    arq.write_text(json.dumps({"atualizado": agora, "custo_usd": custo_traducao(), "lotes": lotes, "livros": geral}, ensure_ascii=False, indent=1) + "\n")
     return out
 
 
@@ -247,6 +272,8 @@ def buscar(engfy):
         if info.get("processing_status") != "ended":
             c = info.get("request_counts", {})
             print(f"lote {lote['id'][-6:]}: processando ({c.get('succeeded', 0)} prontos, {c.get('processing', 0)} na fila)")
+            lote["prontos"], lote["fila"] = c.get("succeeded", 0) + c.get("errored", 0), c.get("processing", 0)
+            lote["verificado"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
             continue
         falhas = []
         ja_pago = lote["id"] in pagos
@@ -288,6 +315,7 @@ def buscar(engfy):
                 (pasta / "_partes" / f"{nome}.{k}.md").write_text(texto + "\n", encoding="utf-8")
             gravados += 1
         lote["situacao"], lote["gravado"], lote["falhas"] = "gravado", datetime.now(timezone.utc).isoformat(timespec="seconds"), falhas
+        lote["prontos"], lote["fila"] = len(lote["pedidos"]) - len(falhas), 0
     for lid in PLANO + EXTRAS:
         juntar(engfy, lid)
     salvar_estado(engfy, estado)
@@ -295,7 +323,7 @@ def buscar(engfy):
         registrar(custo, "ok" if not (erros or cortados) else f"{erros} falharam, {cortados} cortados", {"pedidos": gravados})
     if novos_pagos - pagos:
         PAGOS.write_text(json.dumps(sorted(pagos | novos_pagos), indent=1) + "\n")
-    feitos = resumo(engfy)
+    feitos = resumo(engfy, estado)
     andando = sum(1 for l in estado["lotes"] if l["situacao"] != "gravado")
     print(f"gravados agora: {gravados}; falhas: {erros}; cortados: {cortados}; custo: US$ {custo:.2f}; lotes em andamento: {andando}")
     print("seções traduzidas: " + ", ".join(f"{k} {v}" for k, v in feitos.items()))

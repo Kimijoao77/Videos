@@ -57,7 +57,7 @@ jobs:
           args="--teto ${{ inputs.teto }}"
           [ -n "${{ inputs.so }}" ] && args="$args --so ${{ inputs.so }}"
           python3 agente/traduzir/traduzir.py enviar engfy $args
-          cd engfy && git add estudos/traducao-lotes.json && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Tradução dos livros: lotes enviados" || true
+          cd engfy && git add -A estudos && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Tradução dos livros: lotes enviados" || true
           for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*4)); done
       - name: Buscar os lotes prontos (até 5 h)
         if: github.event_name != 'schedule' || steps.ha.outputs.ok == 'sim'
