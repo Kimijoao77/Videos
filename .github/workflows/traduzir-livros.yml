@@ -11,6 +11,7 @@ on:
       enviar: { description: "Enviar seções novas (além de buscar os lotes prontos)", type: boolean, default: true }
       teto: { description: "Gasto máximo desta rodada em US$", default: "60" }
       so: { description: "Só estes livros (ex.: fisica,quimica); vazio = todos", default: "" }
+      modelo: { description: "Modelo para esta rodada (vazio = Sonnet no plano, Haiku na Estante extra)", default: "" }
   schedule:
     - cron: "41 */2 * * *"   # busca os lotes que terminaram (o envio é só pelo botão)
 
@@ -53,6 +54,7 @@ jobs:
         if: github.event_name == 'workflow_dispatch' && inputs.enviar
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TRAD_MODELO: ${{ inputs.modelo }}
         run: |
           args="--teto ${{ inputs.teto }}"
           [ -n "${{ inputs.so }}" ] && args="$args --so ${{ inputs.so }}"

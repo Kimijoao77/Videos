@@ -33,6 +33,8 @@ EXTRAS = ["astronomia", "fisica-universitaria-1", "fisica-universitaria-2", "fis
           "estatistica-introdutoria", "estatistica-negocios", "estatistica-escolar",
           "economia", "contabilidade", "ciencia-dados", "python", "marketing"]   # 4/12: os 5 pedidos depois
 MODELO = {**{l: "claude-sonnet-5-5" for l in PLANO}, **{l: "claude-haiku-5-5" for l in EXTRAS}}
+if os.environ.get("TRAD_MODELO"):   # refazer seções com outro modelo (ex.: as que o Haiku traduziu mal)
+    MODELO = {l: os.environ["TRAD_MODELO"] for l in MODELO}
 PEDACO = 28000        # caracteres por pedido (seção grande vai em pedaços, cortada nos subtítulos)
 POR_LOTE = 2000
 
@@ -290,7 +292,7 @@ def buscar(engfy):
             msg = res["message"]
             u = msg.get("usage", {})
             lid = cid.split("__")[0]
-            pin, pout = PRECO[msg.get("model", MODELO[lid])] if msg.get("model") in PRECO else PRECO[MODELO[lid]]
+            pin, pout = next((v for k, v in PRECO.items() if str(msg.get("model", "")).startswith(k)), PRECO[MODELO[lid]])
             if not ja_pago:
                 custo += (u.get("input_tokens", 0) * pin + u.get("output_tokens", 0) * pout) / 1e6
             if msg.get("stop_reason") == "max_tokens":
