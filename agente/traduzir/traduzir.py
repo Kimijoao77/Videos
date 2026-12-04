@@ -1,0 +1,306 @@
+#!/usr/bin/env python3
+"""Tradução para o português dos livros abertos da OpenStax/OpenIntro do plano de estudos do João (4/12/2026, pedido
+dele: "todos esses livros que a gente adicionou da OpenStax eu quero poder ler no aplicativo … traduzir tudo para
+português"). As licenças desses livros (CC BY e CC BY-NC-SA) permitem a tradução para uso próprio, com o crédito.
+
+Usa a API de lotes (Message Batches: metade do preço, resposta em até 24 h) e o crédito da API que vence em 8/12, com a
+trava de gasto de agente/gasto/ (teto geral US$ 95). Livros do rodízio do plano: Sonnet 5.5 (melhor tradução); Estante
+extra: Haiku 5.5 (bem mais barato).
+
+Os livros e a tradução ficam no repositório PRIVADO Engfy (estudos/livros/<id>/secoes/*.md -> pt/*.md). Este
+repositório é público: aqui só ficam o código e o gasto, e o log mostra só contagens e custo, nunca o texto.
+
+  python3 agente/traduzir/traduzir.py enviar <pasta do Engfy> [--teto 60] [--so fisica,quimica]
+  python3 agente/traduzir/traduzir.py buscar <pasta do Engfy>
+"""
+import json
+import os
+import re
+import sys
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+
+API = "https://api.anthropic.com/v1/messages/batches"
+PRECO = {"claude-sonnet-5-5": (1.0, 5.0), "claude-opus-5-5": (2.0, 10.0), "claude-haiku-5-5": (0.05, 0.25)}   # lote, US$/milhão
+VIDEOS = Path(__file__).resolve().parents[2]
+GASTO = VIDEOS / "agente" / "gasto"
+TETO_GERAL = float(os.environ.get("TETO_USD", 95))
+PLANO = ["fisica", "quimica", "biologia", "estatistica", "financas", "calculo-1", "calculo-2", "calculo-3"]
+EXTRAS = ["astronomia", "fisica-universitaria-1", "fisica-universitaria-2", "fisica-universitaria-3", "fisica-ap", "fisica-escolar",
+          "quimica-atomos", "quimica-organica", "biologia-conceitos", "biologia-ap", "microbiologia", "anatomia",
+          "estatistica-introdutoria", "estatistica-negocios", "estatistica-escolar"]
+MODELO = {**{l: "claude-sonnet-5-5" for l in PLANO}, **{l: "claude-haiku-5-5" for l in EXTRAS}}
+PEDACO = 28000        # caracteres por pedido (seção grande vai em pedaços, cortada nos subtítulos)
+POR_LOTE = 2000
+
+SISTEMA = """Você é tradutor técnico de livros didáticos universitários, do inglês para o português do Brasil.
+
+Traduza o trecho de livro (Markdown) que o usuário mandar. Regras:
+- Tradução completa e fiel: não resuma, não pule nada, não acrescente explicações nem comentários.
+- Português do Brasil natural, com a terminologia usada nos livros didáticos brasileiros da área (ex.: "velocidade", \
+"aceleração", "quantidade de matéria", "desvio padrão", "derivada", "célula", "taxa de juros").
+- Mantenha toda a estrutura Markdown: títulos (##, ###), listas, negrito/itálico (**…**, _…_), citações (>), tabelas \
+(| … |) e linhas que começam com 4 espaços (fórmulas).
+- Linhas de figura "[figura: URL | legenda]": deixe "[figura: " e a URL exatamente iguais e traduza só a legenda depois \
+do "|". Créditos de imagem ("credit: …") viram "crédito: …" com os nomes como estão.
+- Fórmulas, números, unidades, símbolos, nomes de variáveis e de funções ficam como estão (use vírgula decimal só no \
+texto corrido, não nas fórmulas).
+- Os marcadores "EXERCÍCIO:" e "RESPOSTA:" no começo da linha ficam exatamente assim. "### Objetivos" e \
+"### Exercícios do livro" ficam assim.
+- Nomes de pessoas, de lugares e títulos de obras ficam no original (pode explicar entre parênteses só se for \
+indispensável).
+- Responda só com o Markdown traduzido."""
+
+
+def chave():
+    k = os.environ.get("ANTHROPIC_API_KEY", "")
+    if not k:
+        sys.exit("falta ANTHROPIC_API_KEY")
+    return k
+
+
+def api(url, dados=None):
+    req = urllib.request.Request(url, data=json.dumps(dados).encode() if dados is not None else None, method="POST" if dados is not None else "GET",
+                                 headers={"x-api-key": chave(), "anthropic-version": "2023-06-01", "content-type": "application/json"})
+    with urllib.request.urlopen(req, timeout=900) as r:
+        return r.read()
+
+
+def gasto_total():
+    t = 0.0
+    for f in GASTO.glob("*.json"):
+        for linha in f.read_text().splitlines():
+            try:
+                t += float(json.loads(linha).get("usd", 0)) if linha.strip() else 0
+            except Exception:  # noqa: BLE001
+                pass
+    return t
+
+
+def registrar(usd, resultado, extra=None):
+    agora = datetime.now(timezone.utc)
+    nome = agora.strftime("%Y-%m-%dT%H-%M-%S-") + f"{agora.microsecond // 1000:03d}Z-traduzir.json"
+    (GASTO / nome).write_text(json.dumps({"quando": agora.isoformat(timespec="milliseconds").replace("+00:00", "Z"), "tarefa": "traduzir-livros",
+                                          "modelo": "sonnet/haiku", "usd": round(usd, 4), "resultado": resultado, **(extra or {})}) + "\n")
+
+
+def pedacos(txt):
+    """Corta uma seção grande nos subtítulos (###); bloco ainda grande é cortado entre parágrafos."""
+    if len(txt) <= PEDACO:
+        return [txt]
+    blocos = re.split(r"(?m)^(?=### )", txt)
+    finos = []
+    for b in blocos:
+        if len(b) <= PEDACO:
+            finos.append(b)
+            continue
+        atual = ""
+        for p in re.split(r"(?<=\n\n)", b):
+            if atual and len(atual) + len(p) > PEDACO:
+                finos.append(atual)
+                atual = ""
+            atual += p
+        if atual:
+            finos.append(atual)
+    out, atual = [], ""
+    for b in finos:
+        if atual and len(atual) + len(b) > PEDACO:
+            out.append(atual)
+            atual = ""
+        atual += b
+    if atual:
+        out.append(atual)
+    return out
+
+
+def estado_de(engfy):
+    f = engfy / "estudos" / "traducao-lotes.json"
+    return json.loads(f.read_text()) if f.exists() else {"lotes": []}
+
+
+def salvar_estado(engfy, estado):
+    (engfy / "estudos" / "traducao-lotes.json").write_text(json.dumps(estado, ensure_ascii=False, indent=1) + "\n")
+
+
+def pendentes(engfy, so=None):
+    estado = estado_de(engfy)
+    em_lote = {cid for l in estado["lotes"] if l["situacao"] != "gravado" for cid in l["pedidos"]}
+    for lid in PLANO + EXTRAS:
+        if so and lid not in so:
+            continue
+        pasta = engfy / "estudos" / "livros" / lid
+        if not (pasta / "indice.json").exists():
+            continue
+        ind = json.loads((pasta / "indice.json").read_text())
+        if not (pasta / "pt" / "titulos.json").exists() and f"{lid}__titulos" not in em_lote:
+            caps = {str(c["n"]): c["titulo"] for c in ind.get("capitulos", [])}
+            secs = {s["n"]: s["titulo"] for c in ind.get("capitulos", []) for s in c["secoes"]}
+            yield lid, f"{lid}__titulos", json.dumps({"titulo": ind.get("titulo", ""), "capitulos": caps, "secoes": secs}, ensure_ascii=False), True
+        for c in ind.get("capitulos", []):
+            for s in c["secoes"]:
+                nome = Path(s["arquivo"]).stem
+                if (pasta / "pt" / f"{nome}.md").exists():
+                    continue
+                txt = (pasta / s["arquivo"]).read_text(encoding="utf-8")
+                partes = pedacos(txt)
+                for k, p in enumerate(partes, 1):
+                    cid = f"{lid}__{nome}__{k}of{len(partes)}"
+                    if cid not in em_lote and not (pasta / "pt" / "_partes" / f"{nome}.{k}of{len(partes)}.md").exists():
+                        yield lid, cid, p, False
+
+
+def custo_estimado(lid, texto, titulos):
+    pin, pout = PRECO[MODELO[lid]]
+    tin = len(texto) / 3.6 + (500 if titulos else 450)
+    tout = len(texto) / 3.2
+    return (tin * pin + tout * pout) / 1e6
+
+
+def enviar(engfy, teto, so=None):
+    ja = gasto_total()
+    livre = max(0.0, min(teto, TETO_GERAL - 8 - ja))   # deixa US$ 8 para o Lince e o buscador
+    lista, total = [], 0.0
+    todos = list(pendentes(engfy, so))
+    for item in todos:
+        c = custo_estimado(item[0], item[2], item[3])
+        if total + c > livre:
+            break
+        lista.append(item)
+        total += c
+    print(f"gasto até agora: US$ {ja:.2f}; pedidos pendentes: {len(todos)}; vão agora: {len(lista)} (estimativa US$ {total:.2f})")
+    if not lista:
+        return
+    estado = estado_de(engfy)
+    for i in range(0, len(lista), POR_LOTE):
+        grupo, pedidos = lista[i:i + POR_LOTE], []
+        for lid, cid, texto, titulos in grupo:
+            if titulos:
+                msg = ("Traduza para o português do Brasil os valores deste JSON (título do livro, de cada capítulo e de cada "
+                       "seção), mantendo as chaves. Responda só com o JSON.\n\n" + texto)
+                params = {"model": MODELO[lid], "max_tokens": 8000, "messages": [{"role": "user", "content": msg}]}
+            else:
+                params = {"model": MODELO[lid], "max_tokens": 32000, "system": SISTEMA, "messages": [{"role": "user", "content": texto}]}
+            pedidos.append({"custom_id": cid, "params": params})
+        r = json.loads(api(API, {"requests": pedidos}))
+        estado["lotes"].append({"id": r["id"], "criado": r.get("created_at"), "situacao": "enviado", "pedidos": [p["custom_id"] for p in pedidos]})
+        salvar_estado(engfy, estado)
+        print(f"lote {len(estado['lotes'])}: {len(pedidos)} pedidos enviados")
+
+
+def juntar(engfy, lid):
+    """Seção com todos os pedaços prontos vira pt/<NN-MM>.md."""
+    tmp = engfy / "estudos" / "livros" / lid / "pt" / "_partes"
+    if not tmp.exists():
+        return
+    por = {}
+    for f in tmp.glob("*.md"):
+        nome, k = f.stem.rsplit(".", 1)
+        n, de = k.split("of")
+        por.setdefault((nome, int(de)), {})[int(n)] = f
+    for (nome, de), fs in por.items():
+        if len(fs) == de:
+            txt = "\n\n".join(fs[i].read_text(encoding="utf-8").strip() for i in range(1, de + 1))
+            (tmp.parent / f"{nome}.md").write_text(txt + "\n", encoding="utf-8")
+            for f in fs.values():
+                f.unlink()
+    if not any(tmp.iterdir()):
+        tmp.rmdir()
+
+
+def resumo(engfy):
+    out = {}
+    for lid in PLANO + EXTRAS:
+        pasta = engfy / "estudos" / "livros" / lid
+        if not (pasta / "indice.json").exists():
+            continue
+        ind = json.loads((pasta / "indice.json").read_text())
+        total = sum(len(c["secoes"]) for c in ind.get("capitulos", []))
+        feitas = len(list((pasta / "pt").glob("*.md"))) if (pasta / "pt").exists() else 0
+        pt = {"secoes": feitas, "total": total, "modelo": MODELO[lid]}
+        if (pasta / "pt" / "titulos.json").exists():
+            pt["titulos"] = "pt/titulos.json"
+        if ind.get("pt") != pt:
+            ind["pt"] = pt
+            (pasta / "indice.json").write_text(json.dumps(ind, ensure_ascii=False, indent=1), encoding="utf-8")
+        out[lid] = f"{feitas}/{total}"
+    return out
+
+
+def buscar(engfy):
+    estado = estado_de(engfy)
+    gravados = erros = cortados = 0
+    custo = 0.0
+    for lote in estado["lotes"]:
+        if lote["situacao"] == "gravado":
+            continue
+        info = json.loads(api(f"{API}/{lote['id']}"))
+        if info.get("processing_status") != "ended":
+            c = info.get("request_counts", {})
+            print(f"lote {lote['id'][-6:]}: processando ({c.get('succeeded', 0)} prontos, {c.get('processing', 0)} na fila)")
+            continue
+        falhas = []
+        for linha in api(info["results_url"]).decode().splitlines():
+            if not linha.strip():
+                continue
+            r = json.loads(linha)
+            cid, res = r["custom_id"], r["result"]
+            if res.get("type") != "succeeded":
+                falhas.append(cid)
+                erros += 1
+                continue
+            msg = res["message"]
+            u = msg.get("usage", {})
+            lid = cid.split("__")[0]
+            pin, pout = PRECO[msg.get("model", MODELO[lid])] if msg.get("model") in PRECO else PRECO[MODELO[lid]]
+            custo += (u.get("input_tokens", 0) * pin + u.get("output_tokens", 0) * pout) / 1e6
+            if msg.get("stop_reason") == "max_tokens":
+                falhas.append(cid)
+                cortados += 1
+                continue
+            texto = "".join(b.get("text", "") for b in msg.get("content", []) if b.get("type") == "text").strip()
+            pasta = engfy / "estudos" / "livros" / lid / "pt"
+            if cid.endswith("__titulos"):
+                m = re.search(r"\{.*\}", texto, re.S)
+                try:
+                    json.loads(m.group(0))
+                except Exception:  # noqa: BLE001
+                    falhas.append(cid)
+                    erros += 1
+                    continue
+                pasta.mkdir(parents=True, exist_ok=True)
+                (pasta / "titulos.json").write_text(m.group(0) + "\n", encoding="utf-8")
+            else:
+                _, nome, k = cid.split("__")
+                (pasta / "_partes").mkdir(parents=True, exist_ok=True)
+                (pasta / "_partes" / f"{nome}.{k}.md").write_text(texto + "\n", encoding="utf-8")
+            gravados += 1
+        lote["situacao"], lote["gravado"], lote["falhas"] = "gravado", datetime.now(timezone.utc).isoformat(timespec="seconds"), falhas
+    for lid in PLANO + EXTRAS:
+        juntar(engfy, lid)
+    salvar_estado(engfy, estado)
+    if gravados or erros or cortados:
+        registrar(custo, "ok" if not (erros or cortados) else f"{erros} falharam, {cortados} cortados", {"pedidos": gravados})
+    feitos = resumo(engfy)
+    andando = sum(1 for l in estado["lotes"] if l["situacao"] != "gravado")
+    print(f"gravados agora: {gravados}; falhas: {erros}; cortados: {cortados}; custo: US$ {custo:.2f}; lotes em andamento: {andando}")
+    print("seções traduzidas: " + ", ".join(f"{k} {v}" for k, v in feitos.items()))
+    return andando
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    engfy = Path(a[1]).resolve()
+    if a[0] == "enviar":
+        teto = float(a[a.index("--teto") + 1]) if "--teto" in a else 60.0
+        so = a[a.index("--so") + 1].split(",") if "--so" in a else None
+        enviar(engfy, teto, so)
+    elif a[0] == "buscar":
+        buscar(engfy)
+    elif a[0] == "estimar":
+        tot = {}
+        for lid, cid, texto, tit in pendentes(engfy):
+            m = MODELO[lid]
+            n, c = tot.get(m, (0, 0.0))
+            tot[m] = (n + 1, c + custo_estimado(lid, texto, tit))
+        print({m: (n, round(c, 2)) for m, (n, c) in tot.items()}, "gasto até agora", round(gasto_total(), 2))

@@ -1,0 +1,76 @@
+# Tradução dos livros abertos (OpenStax/OpenIntro) do plano de estudos para o português (4/12/2026, pedido do João:
+# "traduzir tudo para português"). Pela API de lotes (metade do preço), com o crédito da API que vence em 8/12 e a
+# trava de gasto de agente/gasto/ (teto geral US$ 95). Livros do rodízio: Sonnet 5.5; Estante extra: Haiku 5.5.
+# A tradução vai para o repositório PRIVADO Engfy (estudos/livros/<id>/pt/); aqui ficam só o código e o gasto, e o log
+# mostra só contagens e custo.
+name: "Traduzir os livros"
+
+on:
+  workflow_dispatch:
+    inputs:
+      enviar: { description: "Enviar seções novas (além de buscar os lotes prontos)", type: boolean, default: true }
+      teto: { description: "Gasto máximo desta rodada em US$", default: "60" }
+      so: { description: "Só estes livros (ex.: fisica,quimica); vazio = todos", default: "" }
+  schedule:
+    - cron: "41 */2 * * *"   # busca os lotes que terminaram (o envio é só pelo botão)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: traduzir-livros
+  cancel-in-progress: false
+
+jobs:
+  traduzir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - name: Há lotes em andamento?
+        id: ha
+        if: github.event_name == 'schedule'
+        run: echo "ok=$(test -f agente/traduzir/andando && echo sim || echo nao)" >> "$GITHUB_OUTPUT"
+      - name: Repositório dos livros (privado)
+        if: github.event_name != 'schedule' || steps.ha.outputs.ok == 'sim'
+        uses: actions/checkout@v4
+        with:
+          repository: Kimijoao77/Engfy
+          token: ${{ secrets.ENGFY_TOKEN }}
+          path: engfy
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /estudos/traducao-lotes.json
+            /estudos/livros/*/indice.json
+            /estudos/livros/*/secoes/
+            /estudos/livros/*/pt/
+      - name: Enviar seções
+        if: github.event_name == 'workflow_dispatch' && inputs.enviar
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          args="--teto ${{ inputs.teto }}"
+          [ -n "${{ inputs.so }}" ] && args="$args --so ${{ inputs.so }}"
+          python3 agente/traduzir/traduzir.py enviar engfy $args
+          cd engfy && git add estudos/traducao-lotes.json && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Tradução dos livros: lotes enviados" || true
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*4)); done
+      - name: Buscar os lotes prontos (até 5 h)
+        if: github.event_name != 'schedule' || steps.ha.outputs.ok == 'sim'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          guardar() {
+            (cd engfy && git add -A estudos && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Tradução dos livros: seções novas" && \
+              for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*4)); done) || true
+            (git add -A agente/gasto agente/traduzir/andando && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Gasto da API: tradução dos livros" && \
+              for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*4)); done) || true
+          }
+          fim=$((SECONDS + 300*60))
+          while [ $SECONDS -lt $fim ]; do
+            saida=$(python3 agente/traduzir/traduzir.py buscar engfy)
+            echo "$saida"
+            if echo "$saida" | grep -q "lotes em andamento: 0"; then rm -f agente/traduzir/andando; guardar; break; fi
+            date -u +%FT%TZ > agente/traduzir/andando
+            guardar
+            sleep 600
+          done
