@@ -25,11 +25,13 @@ API = "https://api.anthropic.com/v1/messages/batches"
 PRECO = {"claude-sonnet-5-5": (1.0, 5.0), "claude-opus-5-5": (2.0, 10.0), "claude-haiku-5-5": (0.05, 0.25)}   # lote, US$/milhão
 VIDEOS = Path(__file__).resolve().parents[2]
 GASTO = VIDEOS / "agente" / "gasto"
+PAGOS = VIDEOS / "agente" / "traduzir" / "pagos.json"   # lotes cujo custo já está em agente/gasto (para não contar duas vezes)
 TETO_GERAL = float(os.environ.get("TETO_USD", 95))
 PLANO = ["fisica", "quimica", "biologia", "estatistica", "financas", "calculo-1", "calculo-2", "calculo-3"]
 EXTRAS = ["astronomia", "fisica-universitaria-1", "fisica-universitaria-2", "fisica-universitaria-3", "fisica-ap", "fisica-escolar",
           "quimica-atomos", "quimica-organica", "biologia-conceitos", "biologia-ap", "microbiologia", "anatomia",
-          "estatistica-introdutoria", "estatistica-negocios", "estatistica-escolar"]
+          "estatistica-introdutoria", "estatistica-negocios", "estatistica-escolar",
+          "economia", "contabilidade", "ciencia-dados", "python", "marketing"]   # 4/12: os 5 pedidos depois
 MODELO = {**{l: "claude-sonnet-5-5" for l in PLANO}, **{l: "claude-haiku-5-5" for l in EXTRAS}}
 PEDACO = 28000        # caracteres por pedido (seção grande vai em pedaços, cortada nos subtítulos)
 POR_LOTE = 2000
@@ -46,6 +48,7 @@ Traduza o trecho de livro (Markdown) que o usuário mandar. Regras:
 do "|". Créditos de imagem ("credit: …") viram "crédito: …" com os nomes como estão.
 - Fórmulas, números, unidades, símbolos, nomes de variáveis e de funções ficam como estão (use vírgula decimal só no \
 texto corrido, não nas fórmulas).
+- Código de programa (linhas que começam com 4 espaços, em Python, SQL etc.) fica exatamente igual; só os comentários depois de "#" podem ser traduzidos. Nomes de funções, bibliotecas e comandos ficam no original.
 - Os marcadores "EXERCÍCIO:" e "RESPOSTA:" no começo da linha ficam exatamente assim. "### Objetivos" e \
 "### Exercícios do livro" ficam assim.
 - Nomes de pessoas, de lugares e títulos de obras ficam no original (pode explicar entre parênteses só se for \
@@ -233,6 +236,8 @@ def resumo(engfy):
 
 def buscar(engfy):
     estado = estado_de(engfy)
+    pagos = set(json.loads(PAGOS.read_text())) if PAGOS.exists() else set()
+    novos_pagos = set()
     gravados = erros = cortados = 0
     custo = 0.0
     for lote in estado["lotes"]:
@@ -244,6 +249,8 @@ def buscar(engfy):
             print(f"lote {lote['id'][-6:]}: processando ({c.get('succeeded', 0)} prontos, {c.get('processing', 0)} na fila)")
             continue
         falhas = []
+        ja_pago = lote["id"] in pagos
+        novos_pagos.add(lote["id"])
         for linha in api(info["results_url"]).decode().splitlines():
             if not linha.strip():
                 continue
@@ -257,7 +264,8 @@ def buscar(engfy):
             u = msg.get("usage", {})
             lid = cid.split("__")[0]
             pin, pout = PRECO[msg.get("model", MODELO[lid])] if msg.get("model") in PRECO else PRECO[MODELO[lid]]
-            custo += (u.get("input_tokens", 0) * pin + u.get("output_tokens", 0) * pout) / 1e6
+            if not ja_pago:
+                custo += (u.get("input_tokens", 0) * pin + u.get("output_tokens", 0) * pout) / 1e6
             if msg.get("stop_reason") == "max_tokens":
                 falhas.append(cid)
                 cortados += 1
@@ -283,8 +291,10 @@ def buscar(engfy):
     for lid in PLANO + EXTRAS:
         juntar(engfy, lid)
     salvar_estado(engfy, estado)
-    if gravados or erros or cortados:
+    if custo > 0:
         registrar(custo, "ok" if not (erros or cortados) else f"{erros} falharam, {cortados} cortados", {"pedidos": gravados})
+    if novos_pagos - pagos:
+        PAGOS.write_text(json.dumps(sorted(pagos | novos_pagos), indent=1) + "\n")
     feitos = resumo(engfy)
     andando = sum(1 for l in estado["lotes"] if l["situacao"] != "gravado")
     print(f"gravados agora: {gravados}; falhas: {erros}; cortados: {cortados}; custo: US$ {custo:.2f}; lotes em andamento: {andando}")

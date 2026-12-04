@@ -45,6 +45,10 @@ jobs:
             /estudos/livros/*/indice.json
             /estudos/livros/*/secoes/
             /estudos/livros/*/pt/
+      - name: Identidade do git (o rebase também precisa)
+        if: github.event_name != 'schedule' || steps.ha.outputs.ok == 'sim'
+        run: |
+          for d in . engfy; do git -C $d config user.name "github-actions[bot]"; git -C $d config user.email "41898282+github-actions[bot]@users.noreply.github.com"; done
       - name: Enviar seções
         if: github.event_name == 'workflow_dispatch' && inputs.enviar
         env:
@@ -62,9 +66,9 @@ jobs:
         run: |
           guardar() {
             (cd engfy && git add -A estudos && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Tradução dos livros: seções novas" && \
-              for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*4)); done) || true
-            (git add -A agente/gasto agente/traduzir/andando && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Gasto da API: tradução dos livros" && \
-              for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*4)); done) || true
+              for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; git rebase --abort 2>/dev/null; sleep $((i*4)); done) || true
+            (git add -A agente/gasto agente/traduzir && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Gasto da API: tradução dos livros" && \
+              for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; git rebase --abort 2>/dev/null; sleep $((i*4)); done) || true
           }
           fim=$((SECONDS + 300*60))
           while [ $SECONDS -lt $fim ]; do
