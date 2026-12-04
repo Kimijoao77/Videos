@@ -194,7 +194,11 @@
   "config/bdm/2026-12-03.json": {
    "sha": "a52a4fa811eeee719e1053b05279a61046b5e2ef",
    "linhas": []
+  },
+  "config/bdm/2026-12-04.json": {
+   "sha": "dac2fc0da306a0ad0f28809c69a2182f71557652",
+   "linhas": []
   }
  },
- "ultimaMsg": "Merge pull request #2 from Alediov/app-arquivos"
+ "ultimaMsg": "Apostas: palpites do Theo de 04/12"
 }
