@@ -2,6 +2,46 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1796498979513,
+   "tipo": "arquivo_novo",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-06.json",
+   "importante": false,
+   "texto": "Arquivo novo em eventos: even3/2026-12-06.json"
+  },
+  {
+   "em": 1796498979513,
+   "tipo": "arquivo_saiu",
+   "ramo": "eventos",
+   "caminho": "even3/2026-11-20.json",
+   "importante": false,
+   "texto": "Saiu de eventos: even3/2026-11-20.json"
+  },
+  {
+   "em": 1796498979513,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/dr43SfKEXtw.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/dr43SfKEXtw.json"
+  },
+  {
+   "em": 1796498979513,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/hL7s0pL5NzY.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/hL7s0pL5NzY.json"
+  },
+  {
+   "em": 1796498979513,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/xYpEBodXpzY.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/xYpEBodXpzY.json"
+  },
+  {
    "em": 1796438405987,
    "tipo": "arquivo_novo",
    "ramo": "ideias",
@@ -526,5 +566,5 @@
    "texto": "Arquivo novo em ideias: videos/rX_dW1tFknA.json"
   }
  ],
- "agora": 1796469128244
+ "agora": 1796498979513
 }
