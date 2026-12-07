@@ -250,6 +250,93 @@ def revisar(engfy, teto, so=None):
     resumo(engfy, estado)
 
 
+QUIZ = """Você escreve perguntas de revisão para um estudante brasileiro de Engenharia Agrícola que acabou de ler a seção \
+de livro abaixo (já em português). Faça 5 perguntas sobre o conteúdo DESTA seção (ideias, definições, fórmulas e \
+exemplos dela), do fácil ao mais exigente: 3 de múltipla escolha e 2 de verdadeiro ou falso.
+
+Regras:
+- Múltipla escolha: "opcoes" com 4 alternativas de tamanho parecido, uma só correta ("correta" é o índice 0 a 3), \
+distratores plausíveis (erros comuns), sem "todas as anteriores".
+- Verdadeiro ou falso: "afirmacao" clara, sem pegadinha de uma palavra; "correta" true ou false (misture os dois).
+- "explicacao": 1 a 3 frases dizendo por que a resposta certa está certa, com base no texto.
+- Não pergunte sobre figuras, números de exercícios, nomes de seções ou créditos. Contas simples podem entrar, \
+conferidas.
+- Responda só com JSON: {"questoes": [{"tipo": "multipla", "enunciado": "...", "opcoes": ["...","...","...","..."], \
+"correta": 0, "explicacao": "...", "dificuldade": 1}, {"tipo": "vf", "afirmacao": "...", "correta": true, \
+"explicacao": "...", "dificuldade": 2}, ...]}
+
+SEÇÃO:
+"""
+
+
+def quiz(engfy, teto, sonnet_ate=8.0, so=None):
+    """Perguntas de revisão de cada seção traduzida (pt/NN-MM.md -> quiz/NN-MM.json). As primeiras seções de cada
+    livro do plano vão pelo Sonnet até sonnet_ate dólares; o resto (e a Estante extra) pelo Haiku."""
+    estado = estado_de(engfy)
+    em_lote = {c for l in estado["lotes"] if l["situacao"] != "gravado" for c in l["pedidos"]}
+    filas = {}
+    for lid in PLANO + EXTRAS:
+        if so and lid not in so:
+            continue
+        pasta = engfy / "estudos" / "livros" / lid
+        if not (pasta / "pt").exists():
+            continue
+        itens = []
+        for pt in sorted((pasta / "pt").glob("*.md")):
+            cid = f"{lid}__{pt.stem}__quiz"
+            if (pasta / "quiz" / f"{pt.stem}.json").exists() or cid in em_lote:
+                continue
+            txt = pt.read_text(encoding="utf-8")
+            if len(txt) < 400:
+                continue
+            itens.append((cid, txt[:24000]))
+        filas[lid] = itens
+    # intercala os livros do plano (1ª seção de cada, depois a 2ª…), para o Sonnet cobrir o começo de todos
+    ordem = []
+    plano = [l for l in PLANO if filas.get(l)]
+    k = 0
+    while any(k < len(filas[l]) for l in plano):
+        for l in plano:
+            if k < len(filas[l]):
+                ordem.append((l, *filas[l][k]))
+        k += 1
+    for l in EXTRAS:
+        ordem += [(l, *x) for x in filas.get(l, [])]
+    pedidos, total, gasto_sonnet = [], 0.0, 0.0
+    for lid, cid, txt in ordem:
+        tin, tout = (len(txt) + len(QUIZ)) / 3.4, 1500
+        cs = (tin * PRECO["claude-sonnet-5-5"][0] + tout * PRECO["claude-sonnet-5-5"][1]) / 1e6
+        ch = (tin * PRECO["claude-haiku-5-5"][0] + tout * PRECO["claude-haiku-5-5"][1]) / 1e6
+        modelo = "claude-sonnet-5-5" if lid in PLANO and gasto_sonnet + cs <= sonnet_ate else "claude-haiku-5-5"
+        c = cs if modelo == "claude-sonnet-5-5" else ch
+        if total + c > teto:
+            break
+        if modelo == "claude-sonnet-5-5":
+            gasto_sonnet += cs
+        total += c
+        pedidos.append({"custom_id": cid, "params": {"model": modelo, "max_tokens": 6000, "messages": [{"role": "user", "content": QUIZ + txt}]}})
+    print(f"perguntas: {len(pedidos)} seções (Sonnet ~US$ {gasto_sonnet:.2f}), estimativa total US$ {total:.2f}")
+    for i in range(0, len(pedidos), POR_LOTE):
+        grupo = pedidos[i:i + POR_LOTE]
+        r = json.loads(api(API, {"requests": grupo}))
+        estado["lotes"].append({"id": r["id"], "criado": r.get("created_at"), "situacao": "enviado", "tipo": "quiz", "pedidos": [p["custom_id"] for p in grupo]})
+        salvar_estado(engfy, estado)
+        print(f"lote de perguntas: {len(grupo)} pedidos")
+
+
+def validar_quiz(texto):
+    m = re.search(r"\{.*\}", texto, re.S)
+    qs = json.loads(m.group(0)).get("questoes", [])
+    boas = []
+    for q in qs:
+        if q.get("tipo") == "multipla" and isinstance(q.get("enunciado"), str) and isinstance(q.get("opcoes"), list) and len(q["opcoes"]) == 4 \
+                and all(isinstance(o, str) and o.strip() for o in q["opcoes"]) and isinstance(q.get("correta"), int) and 0 <= q["correta"] <= 3:
+            boas.append({k: q[k] for k in ("tipo", "enunciado", "opcoes", "correta", "explicacao", "dificuldade") if k in q})
+        elif q.get("tipo") == "vf" and isinstance(q.get("afirmacao"), str) and isinstance(q.get("correta"), bool):
+            boas.append({k: q[k] for k in ("tipo", "afirmacao", "correta", "explicacao", "dificuldade") if k in q})
+    return boas
+
+
 def juntar(engfy, lid):
     """Seção com todos os pedaços prontos vira pt/<NN-MM>.md."""
     tmp = engfy / "estudos" / "livros" / lid / "pt" / "_partes"
@@ -357,6 +444,23 @@ def buscar(engfy):
                 continue
             texto = "".join(b.get("text", "") for b in msg.get("content", []) if b.get("type") == "text").strip()
             pasta = engfy / "estudos" / "livros" / lid / "pt"
+            if cid.endswith("__quiz"):
+                _, nome, _ = cid.split("__")
+                try:
+                    boas = validar_quiz(texto)
+                    assert len(boas) >= 2
+                except Exception:  # noqa: BLE001
+                    falhas.append(cid)
+                    erros += 1
+                    continue
+                for k, q in enumerate(boas, 1):
+                    q["id"] = f"rv-{lid}-{nome}-{k}"
+                destino = engfy / "estudos" / "livros" / lid / "quiz"
+                destino.mkdir(parents=True, exist_ok=True)
+                (destino / f"{nome}.json").write_text(json.dumps({"secao": nome, "modelo": msg.get("model", ""), "questoes": boas},
+                                                                 ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+                gravados += 1
+                continue
             if cid.endswith("__rev"):
                 _, nome, _ = cid.split("__")
                 m = re.search(r"\[.*\]", texto, re.S)
@@ -414,6 +518,11 @@ if __name__ == "__main__":
         enviar(engfy, teto, so)
     elif a[0] == "buscar":
         buscar(engfy)
+    elif a[0] == "quiz":
+        teto = float(a[a.index("--teto") + 1]) if "--teto" in a else 10.0
+        sa = float(a[a.index("--sonnet") + 1]) if "--sonnet" in a else 8.0
+        so = a[a.index("--so") + 1].split(",") if "--so" in a else None
+        quiz(engfy, teto, sa, so)
     elif a[0] == "revisar":
         teto = float(a[a.index("--teto") + 1]) if "--teto" in a else 15.0
         so = a[a.index("--so") + 1].split(",") if "--so" in a else None

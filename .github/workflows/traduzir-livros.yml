@@ -11,6 +11,8 @@ on:
       enviar: { description: "Enviar seções novas (além de buscar os lotes prontos)", type: boolean, default: true }
       teto: { description: "Gasto máximo desta rodada em US$", default: "60" }
       so: { description: "Só estes livros (ex.: fisica,quimica); vazio = todos", default: "" }
+      quiz: { description: "Fazer as perguntas de revisão das seções (Sonnet no começo dos livros do plano, Haiku no resto)", type: boolean, default: false }
+      sonnet: { description: "Quanto do teto vai para o Sonnet nas perguntas (US$)", default: "8" }
       revisar: { description: "Mandar de novo as linhas que ficaram em inglês (Sonnet)", type: boolean, default: false }
       modelo: { description: "Modelo para esta rodada (vazio = Sonnet no plano, Haiku na Estante extra)", default: "" }
   schedule:
@@ -47,6 +49,7 @@ jobs:
             /estudos/livros/*/indice.json
             /estudos/livros/*/secoes/
             /estudos/livros/*/pt/
+            /estudos/livros/*/quiz/
       - name: Identidade do git (o rebase também precisa)
         if: github.event_name != 'schedule' || steps.ha.outputs.ok == 'sim'
         run: |
@@ -62,6 +65,16 @@ jobs:
           python3 agente/traduzir/traduzir.py enviar engfy $args
           cd engfy && git add -A estudos && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Tradução dos livros: lotes enviados" || true
           for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*4)); done
+      - name: Perguntas de revisão
+        if: github.event_name == 'workflow_dispatch' && inputs.quiz
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          args="--teto ${{ inputs.teto }} --sonnet ${{ inputs.sonnet }}"
+          [ -n "${{ inputs.so }}" ] && args="$args --so ${{ inputs.so }}"
+          python3 agente/traduzir/traduzir.py quiz engfy $args
+          cd engfy && git add -A estudos && git commit -qm "Livros: perguntas de revisão enviadas" || true
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; git rebase --abort 2>/dev/null; sleep $((i*4)); done
       - name: Revisar linhas em inglês
         if: github.event_name == 'workflow_dispatch' && inputs.revisar
         env:
