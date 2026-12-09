@@ -49,7 +49,7 @@
    "linhas": []
   },
   "CLAUDE.md": {
-   "sha": "a307ac3ee6501f333d59ccf36d7e5e5df3050acd",
+   "sha": "094823f656b828f683be088fe3e116b39d54d024",
    "linhas": []
   },
   "README.md": {
@@ -198,7 +198,15 @@
   "config/bdm/2026-12-04.json": {
    "sha": "dac2fc0da306a0ad0f28809c69a2182f71557652",
    "linhas": []
+  },
+  "config/bdm/2026-12-07.json": {
+   "sha": "da2270e58a708da497c0b35c9943d86e79e81f7e",
+   "linhas": []
+  },
+  "config/bdm/2026-12-08.json": {
+   "sha": "17595f4a217105f7b5de893eb2fa61ef5fef4ebd",
+   "linhas": []
   }
  },
- "ultimaMsg": "Apostas: palpites do Theo de 04/12"
+ "ultimaMsg": "BDM: palpites de 07/12"
 }
