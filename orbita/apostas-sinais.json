@@ -13,7 +13,7 @@
    "linhas": []
   },
   ".github/workflows/ideias.yml": {
-   "sha": "19c9ff5b2d037461f1db3fbacb20c24f8f342d4e",
+   "sha": "b3a98faafd13caa443306e573380dfec78357623",
    "linhas": []
   },
   ".github/workflows/intervalo.yml": {
@@ -49,7 +49,7 @@
    "linhas": []
   },
   "CLAUDE.md": {
-   "sha": "094823f656b828f683be088fe3e116b39d54d024",
+   "sha": "5f131fa88f6bf54d5dc60c025633fd441e91c8cc",
    "linhas": []
   },
   "README.md": {
@@ -176,7 +176,7 @@
    ]
   },
   "tools/papel/vigia.py": {
-   "sha": "cb63c7ee2b23ec90ebb2cfbc33d00bad2f1f76ed",
+   "sha": "ce64ee7ce28a9c99403980bf57ca5c0d38cb2054",
    "linhas": []
   },
   "config/bdm/2026-12-01.json": {
@@ -188,7 +188,7 @@
    "linhas": []
   },
   ".github/workflows/app.yml": {
-   "sha": "7bd096b69ffd05868b0f9654db291c4476a75804",
+   "sha": "b3dafbf492e269a5ee66712a8e9424203cd1e611",
    "linhas": []
   },
   "config/bdm/2026-12-03.json": {
@@ -210,7 +210,11 @@
   "config/bdm/2026-12-09.json": {
    "sha": "bef2591a15af96abb5225b3dad2c6e4926d040d3",
    "linhas": []
+  },
+  "config/bdm/2026-12-10.json": {
+   "sha": "ff7c5d009e9dccf2a9cbb67c1f29d65269b97617",
+   "linhas": []
   }
  },
- "ultimaMsg": "Apostas: palpites do Theo de 09/12"
+ "ultimaMsg": "Apostas: palpites do Theo de 10/12"
 }
