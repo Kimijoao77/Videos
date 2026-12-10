@@ -2,6 +2,86 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1796877703808,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "config/bdm/2026-12-09.json",
+   "importante": false,
+   "texto": "Arquivo novo em main: config/bdm/2026-12-09.json"
+  },
+  {
+   "em": 1796877703808,
+   "tipo": "arquivo_novo",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-10.json",
+   "importante": false,
+   "texto": "Arquivo novo em eventos: even3/2026-12-10.json"
+  },
+  {
+   "em": 1796877703808,
+   "tipo": "arquivo_saiu",
+   "ramo": "eventos",
+   "caminho": "even3/2026-11-24.json",
+   "importante": false,
+   "texto": "Saiu de eventos: even3/2026-11-24.json"
+  },
+  {
+   "em": 1796877703808,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/Q1VaYTkg7Lo.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/Q1VaYTkg7Lo.json"
+  },
+  {
+   "em": 1796877703808,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/QLJTqhVR2AY.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/QLJTqhVR2AY.json"
+  },
+  {
+   "em": 1796877703808,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/TvaI9WWzm9I.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/TvaI9WWzm9I.json"
+  },
+  {
+   "em": 1796877703808,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/aX1WlGdBn3A.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/aX1WlGdBn3A.json"
+  },
+  {
+   "em": 1796877703808,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/lGVfUBT3lqU.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/lGVfUBT3lqU.json"
+  },
+  {
+   "em": 1796877703808,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/oXqlV4Ae2w8.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/oXqlV4Ae2w8.json"
+  },
+  {
+   "em": 1796877703808,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r98fac44c01.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r98fac44c01.json"
+  },
+  {
    "em": 1796823648911,
    "tipo": "arquivo_novo",
    "ramo": "ideias",
@@ -901,5 +981,5 @@
    "texto": "Arquivo novo em ideias: videos/rX_dW1tFknA.json"
   }
  ],
- "agora": 1796823648911
+ "agora": 1796877703808
 }
