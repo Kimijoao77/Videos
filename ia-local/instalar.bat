@@ -38,7 +38,7 @@ echo [5/5] Agendando para toda noite as 22:50...
 schtasks /create /tn "Nexus IA local" /tr "\"%BASE%\Engfy\ia-local\rodar.bat\"" /sc daily /st 22:50 /f
 echo.
 echo ===== Pronto! Primeira rodada de teste agora... =====
-call "%BASE%\Engfy\ia-local\rodar.bat"
+call "%BASE%\Engfy\ia-local\rodar.bat" teste
 type "%BASE%\log.txt"
 echo.
 echo Tudo certo. Pode fechar esta janela.
