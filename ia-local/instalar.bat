@@ -22,8 +22,12 @@ if not exist "%BASE%\node\node.exe" (
   move node-v22.12.0-win-x64 node >nul
   del node.zip
 ) else echo [2/5] Node ja instalado.
-if not exist "%BASE%\Engfy\.git" (
+if exist "%BASE%\Engfy" if not exist "%BASE%\Engfy\.git\index" rmdir /s /q "%BASE%\Engfy"
+if not exist "%BASE%\Engfy\.git\index" (
   echo [3/5] Baixando os livros do Nexus. Se abrir uma janela do GitHub, clique em autorizar.
+  rem login do GitHub pelo navegador (Git Credential Manager), sem digitar senha no terminal
+  git config --global credential.helper manager
+  git config --global credential.https://github.com.provider github
   git clone --filter=blob:none --no-checkout https://github.com/Kimijoao77/Engfy.git Engfy || goto erro
   cd Engfy
   git sparse-checkout set --no-cone /estudos/plano.json /estudos/progresso.json /estudos/livros/*/indice.json /estudos/livros/*/pt/ /estudos/livros/*/secoes/ /estudos/livros/*/quiz/ /estudos/livros/*/paginas/ /licoes/ /progresso/ /trilhas/ /ferramentas/ /ia-local/ /app/www/js/formula.js /automacao/gerador/conferir_senhas.py
