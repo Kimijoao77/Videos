@@ -2,6 +2,118 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1797049907524,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "config/bdm/2026-12-11.json",
+   "importante": false,
+   "texto": "Arquivo novo em main: config/bdm/2026-12-11.json"
+  },
+  {
+   "em": 1797049907524,
+   "tipo": "arquivo_novo",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-12.json",
+   "importante": false,
+   "texto": "Arquivo novo em eventos: even3/2026-12-12.json"
+  },
+  {
+   "em": 1797049907524,
+   "tipo": "arquivo_saiu",
+   "ramo": "eventos",
+   "caminho": "even3/2026-11-26.json",
+   "importante": false,
+   "texto": "Saiu de eventos: even3/2026-11-26.json"
+  },
+  {
+   "em": 1797049907524,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/9d3tpudNHmo.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/9d3tpudNHmo.json"
+  },
+  {
+   "em": 1797049907524,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/LCThnpvO-90.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/LCThnpvO-90.json"
+  },
+  {
+   "em": 1797049907524,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/cj9Mgd6bGug.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/cj9Mgd6bGug.json"
+  },
+  {
+   "em": 1797049907524,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/eOADxp-T2DI.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/eOADxp-T2DI.json"
+  },
+  {
+   "em": 1797049907524,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/k5jp07PEkak.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/k5jp07PEkak.json"
+  },
+  {
+   "em": 1797049907524,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r10dee0d3ce.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r10dee0d3ce.json"
+  },
+  {
+   "em": 1797049907524,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r7dd2881149.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r7dd2881149.json"
+  },
+  {
+   "em": 1797049907524,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/ra4df9a25ea.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/ra4df9a25ea.json"
+  },
+  {
+   "em": 1797049907524,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/rd7cc334177.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/rd7cc334177.json"
+  },
+  {
+   "em": 1797049907524,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/ygGwDtFpumo.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/ygGwDtFpumo.json"
+  },
+  {
+   "em": 1797049907524,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/zAfIKy8Ebbo.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/zAfIKy8Ebbo.json"
+  },
+  {
    "em": 1796987455855,
    "tipo": "arquivo_novo",
    "ramo": "eventos",
@@ -1114,5 +1226,5 @@
    "texto": "Arquivo novo em ideias: videos/rX_dW1tFknA.json"
   }
  ],
- "agora": 1796987455855
+ "agora": 1797049907524
 }
