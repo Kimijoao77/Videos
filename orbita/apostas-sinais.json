@@ -105,7 +105,7 @@
    "linhas": []
   },
   "config/ideias-canais.json": {
-   "sha": "3b393460973ffee55338f72600c8a8356b1d0dd5",
+   "sha": "a52a9b232182488d0c8f5f0ef6e97a5d9f819ce0",
    "linhas": []
   },
   "docs/plano-testes-mercado-2.md": {
@@ -230,7 +230,11 @@
   "config/bdm/2026-12-14.json": {
    "sha": "f779c20239c0a103fce01d7f30560e11d4666edc",
    "linhas": []
+  },
+  "config/bdm/2026-12-15.json": {
+   "sha": "a55b8e625c755f039db435ce15b24f3d120701a5",
+   "linhas": []
   }
  },
- "ultimaMsg": "Apostas: palpites do Theo de 14/12"
+ "ultimaMsg": "Apostas: palpites do Theo de 15/12"
 }
