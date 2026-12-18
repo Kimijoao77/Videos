@@ -2,6 +2,38 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1797561959933,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/DD-wkoV4IBY.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/DD-wkoV4IBY.json"
+  },
+  {
+   "em": 1797561959933,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/Plex9RD7uI0.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/Plex9RD7uI0.json"
+  },
+  {
+   "em": 1797561959933,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/WHfOQ7RncsU.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/WHfOQ7RncsU.json"
+  },
+  {
+   "em": 1797561959933,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/hQwRHj6Ze4s.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/hQwRHj6Ze4s.json"
+  },
+  {
    "em": 1797535255360,
    "tipo": "arquivo_novo",
    "ramo": "eventos",
@@ -1625,5 +1657,5 @@
    "texto": "Arquivo novo em ideias: videos/rX_dW1tFknA.json"
   }
  ],
- "agora": 1797548703942
+ "agora": 1797561959933
 }
