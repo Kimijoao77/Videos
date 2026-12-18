@@ -2,6 +2,22 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1797626928877,
+   "tipo": "arquivo_saiu",
+   "ramo": "papel",
+   "caminho": "evolucao.json",
+   "importante": false,
+   "texto": "Saiu de papel: evolucao.json"
+  },
+  {
+   "em": 1797626928877,
+   "tipo": "arquivo_saiu",
+   "ramo": "papel",
+   "caminho": "memes.json",
+   "importante": false,
+   "texto": "Saiu de papel: memes.json"
+  },
+  {
    "em": 1797611405487,
    "tipo": "arquivo_novo",
    "ramo": "main",
@@ -1697,5 +1713,5 @@
    "texto": "Arquivo novo em ideias: videos/rX_dW1tFknA.json"
   }
  ],
- "agora": 1797611405487
+ "agora": 1797626928877
 }
