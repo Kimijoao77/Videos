@@ -5,19 +5,19 @@
    "linhas": []
   },
   ".github/workflows/even3.yml": {
-   "sha": "9d76141bbccdacb2d64ea4e7873c85fb15cc1511",
+   "sha": "d9337a8792f5e79768b11d28ad0ed66bd540b06e",
    "linhas": []
   },
   ".github/workflows/evolucao.yml": {
-   "sha": "fef3e0b969d18cb6f49e8d22d59ff6475e404716",
+   "sha": "752f44753d21d899dfa40f979cc226d41ccc6e4c",
    "linhas": []
   },
   ".github/workflows/ideias.yml": {
-   "sha": "b3a98faafd13caa443306e573380dfec78357623",
+   "sha": "995bd1bcf9bc5a6f64dca043c3c10cbddb73931e",
    "linhas": []
   },
   ".github/workflows/intervalo.yml": {
-   "sha": "4c07be6c3efbec8fc14863011bcad47c3fe6d856",
+   "sha": "bde637c7b14d3fc143553b19acc654011c764cfe",
    "linhas": []
   },
   ".github/workflows/llama.yml": {
@@ -25,15 +25,15 @@
    "linhas": []
   },
   ".github/workflows/memes.yml": {
-   "sha": "423fea1046dec646c7de21e8099384d23578cefd",
+   "sha": "65c01ae328632c09f482119be4b64bada4116d9e",
    "linhas": []
   },
   ".github/workflows/mercado.yml": {
-   "sha": "4f6ac41d419c8af90e345f00944645d054c52b10",
+   "sha": "65a2131d3542b2f8d1eb9847dc43f3a411467ae4",
    "linhas": []
   },
   ".github/workflows/papel.yml": {
-   "sha": "2191c68945a585bcd9ca08de73d00e7224b0bd06",
+   "sha": "1f04fbed8e21efee09ff23de8a8af169d3391aaa",
    "linhas": []
   },
   ".github/workflows/sonda.yml": {
@@ -49,7 +49,7 @@
    "linhas": []
   },
   "CLAUDE.md": {
-   "sha": "5f131fa88f6bf54d5dc60c025633fd441e91c8cc",
+   "sha": "47920ef4dcabd281aca03f85a122e9c2575f2f7e",
    "linhas": []
   },
   "README.md": {
@@ -250,7 +250,11 @@
   "config/bdm/2026-12-20.json": {
    "sha": "d44130ef083daee9d81640ab58ec6c65de08271f",
    "linhas": []
+  },
+  "config/bdm/2026-12-21.json": {
+   "sha": "b219f3bfd28386baa29cbcc32b2bb78874e06894",
+   "linhas": []
   }
  },
- "ultimaMsg": "Apostas: palpites do Theo de 20/12"
+ "ultimaMsg": "Apostas: palpites do Theo de 21/12"
 }

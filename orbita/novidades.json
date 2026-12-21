@@ -2,6 +2,91 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1797883073130,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "config/bdm/2026-12-21.json",
+   "importante": false,
+   "texto": "Arquivo novo em main: config/bdm/2026-12-21.json"
+  },
+  {
+   "em": 1797883073130,
+   "tipo": "ramo_novo",
+   "ramo": "claude/estado-sem-reset",
+   "importante": true,
+   "texto": "Ramo novo \"claude/estado-sem-reset\" com 192 arquivos"
+  },
+  {
+   "em": 1797883073130,
+   "tipo": "arquivo_novo",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-22.json",
+   "importante": false,
+   "texto": "Arquivo novo em eventos: even3/2026-12-22.json"
+  },
+  {
+   "em": 1797883073130,
+   "tipo": "arquivo_saiu",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-06.json",
+   "importante": false,
+   "texto": "Saiu de eventos: even3/2026-12-06.json"
+  },
+  {
+   "em": 1797883073130,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/iaWqOooXT6Q.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/iaWqOooXT6Q.json"
+  },
+  {
+   "em": 1797883073130,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r294cc60e93.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r294cc60e93.json"
+  },
+  {
+   "em": 1797883073130,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r325e59ce77.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r325e59ce77.json"
+  },
+  {
+   "em": 1797883073130,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r4d966da01f.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r4d966da01f.json"
+  },
+  {
+   "em": 1797883073130,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/rdecf6f67ba.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/rdecf6f67ba.json"
+  },
+  {
+   "em": 1797883073130,
+   "tipo": "ramo_novo",
+   "ramo": "papel-reset-18-12",
+   "importante": true,
+   "texto": "Ramo novo \"papel-reset-18-12\" com 14 arquivos"
+  },
+  {
+   "em": 1797883073130,
+   "tipo": "ramo_novo",
+   "ramo": "papel-restaurado",
+   "importante": true,
+   "texto": "Ramo novo \"papel-restaurado\" com 14 arquivos"
+  },
+  {
    "em": 1797820883682,
    "tipo": "arquivo_novo",
    "ramo": "ideias",
@@ -1919,5 +2004,5 @@
    "texto": "Arquivo novo em ideias: videos/rX_dW1tFknA.json"
   }
  ],
- "agora": 1797846371693
+ "agora": 1797883073130
 }
