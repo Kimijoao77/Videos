@@ -17,7 +17,7 @@
    "linhas": []
   },
   ".github/workflows/intervalo.yml": {
-   "sha": "bde637c7b14d3fc143553b19acc654011c764cfe",
+   "sha": "18e39aa7af4dc5dcdaf105260cbf421493c42a19",
    "linhas": []
   },
   ".github/workflows/llama.yml": {
@@ -25,7 +25,7 @@
    "linhas": []
   },
   ".github/workflows/memes.yml": {
-   "sha": "65c01ae328632c09f482119be4b64bada4116d9e",
+   "sha": "7ea091212fd8fcaa04cb4c38572b0a3894f48ce0",
    "linhas": []
   },
   ".github/workflows/mercado.yml": {
@@ -33,11 +33,11 @@
    "linhas": []
   },
   ".github/workflows/papel.yml": {
-   "sha": "1f04fbed8e21efee09ff23de8a8af169d3391aaa",
+   "sha": "c4fad23723420da358c1dcdae4ca2e3d9fcd4a9d",
    "linhas": []
   },
   ".github/workflows/sonda.yml": {
-   "sha": "6a3399128858498dbe5aefbd61be01d6ff35d3fd",
+   "sha": "852fb7489319868e129e3c31808963c88d8a64d2",
    "linhas": []
   },
   ".github/workflows/sonda_gamma.yml": {
@@ -49,7 +49,7 @@
    "linhas": []
   },
   "CLAUDE.md": {
-   "sha": "128ee6bb48ef580c169213b029bff776d2226884",
+   "sha": "b2ab7cadafa8d80474950e0f46873bdc77b973bf",
    "linhas": []
   },
   "README.md": {
@@ -123,7 +123,7 @@
    "linhas": []
   },
   "tools/papel/apostas.py": {
-   "sha": "5b5e55d9ed8e1b4608bdb633362e1fe85fd4b822",
+   "sha": "6015f2da45b432d61fd84c330bc9193a358b86d4",
    "linhas": [
     "\"\"\"Apostas de valor no futebol, NO PAPEL (formato: tools/papel/FORMATO.md). Nenhuma aposta de verdade, nenhuma conta em",
     "SEM_PINNACLE_PAUSA = 6       # jogos seguidos sem a Pinnacle: pausa o ao vivo 3 dias (formato inesperado?)",
@@ -132,11 +132,11 @@
    ]
   },
   "tools/papel/apostas_evolucao.py": {
-   "sha": "c02799af5c747239223bb0eae49706e4076dd037",
+   "sha": "70c3853ad382ba3e293b1da2281f5650ccd3b6cc",
    "linhas": []
   },
   "tools/papel/cartoes.py": {
-   "sha": "6737891d49e3c5d4a3f884eb64aa0e66d7af834a",
+   "sha": "dee5e5a3d851ba54aa7d313d697e08089721d1f1",
    "linhas": []
   },
   "tools/papel/concurso.py": {
@@ -144,7 +144,7 @@
    "linhas": []
   },
   "tools/papel/falso_apostas.py": {
-   "sha": "81ddd530e41178a9252fab4a8ee7de3e7a0388cd",
+   "sha": "1dd3107aaf90e565960325ad7a6a4ea3c5826758",
    "linhas": [
     "do Brasil (betano.bet.br) vem VAZIA por padrão (`betano_br_vazia`), como enquanto as apostas estão suspensas;",
     "if c == \"betano.bet.br\" and self.betano_br_vazia:",
@@ -152,9 +152,9 @@
    ]
   },
   "tools/papel/intervalo.py": {
-   "sha": "ab89f49e07cfbf1974ba23484a293d526be6fd1f",
+   "sha": "a48c13dd2262a872801dadb80d95d6644595c3ab",
    "linhas": [
-    "palpites do Theo (até 40 min antes do início). Só leitura: nenhuma aposta de verdade, nenhuma conta."
+    "API-Football suspendeu a conta grátis). Só leitura: nenhuma aposta de verdade, nenhuma conta."
    ]
   },
   "tools/papel/odds.py": {
@@ -166,17 +166,17 @@
    "linhas": []
   },
   "tools/papel/sonda_theodds.py": {
-   "sha": "e3dde2bb30b4ffc4975bfa7b93edb6be032a5275",
+   "sha": "5f256aaaa316528377b10555016598ecb43bc8b9",
    "linhas": []
   },
   "tools/papel/theodds.py": {
-   "sha": "6a88e956484ca071da367e56ccba71151af89158",
+   "sha": "c0bab7bef763784e2753df7d678b3b0aee82b20f",
    "linhas": [
     "PREFERIDAS = [\"pinnacle\", \"leovegas\", \"betano_uk\", \"marathonbet\", \"coolbet\", \"ladbrokes_uk\", \"coral\", \"williamhill\"]"
    ]
   },
   "tools/papel/vigia.py": {
-   "sha": "ce64ee7ce28a9c99403980bf57ca5c0d38cb2054",
+   "sha": "2e70628ed1cf3efe48ab7510129085c7eca872d6",
    "linhas": []
   },
   "config/bdm/2026-12-01.json": {
@@ -256,13 +256,17 @@
    "linhas": []
   },
   ".github/workflows/rust.yml": {
-   "sha": "4affa4980aeb14d5a30da10cd932c4a4c5a8b362",
+   "sha": "939937315229eb31bb49b03d4ee89631911f92df",
    "linhas": []
   },
   "docs/plano-rust.md": {
-   "sha": "f1852274ced8adfc4905f5683b1b0543ff017d6f",
+   "sha": "ef6e081c70145a9819adc634520d1d2a449d0771",
+   "linhas": []
+  },
+  "config/bdm/2026-12-22.json": {
+   "sha": "d0eadb6936502bdb795e4c0118400b98ba842e76",
    "linhas": []
   }
  },
- "ultimaMsg": "Looping e Opções em Rust, com os defeitos do Python corrigidos nos dois (#17)"
+ "ultimaMsg": "Rust, bloco 9: as rodadas inteiras (papel, mercado e intervalo) (#24)"
 }
