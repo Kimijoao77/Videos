@@ -49,7 +49,7 @@
    "linhas": []
   },
   "CLAUDE.md": {
-   "sha": "47920ef4dcabd281aca03f85a122e9c2575f2f7e",
+   "sha": "128ee6bb48ef580c169213b029bff776d2226884",
    "linhas": []
   },
   "README.md": {
@@ -254,7 +254,15 @@
   "config/bdm/2026-12-21.json": {
    "sha": "b219f3bfd28386baa29cbcc32b2bb78874e06894",
    "linhas": []
+  },
+  ".github/workflows/rust.yml": {
+   "sha": "4affa4980aeb14d5a30da10cd932c4a4c5a8b362",
+   "linhas": []
+  },
+  "docs/plano-rust.md": {
+   "sha": "f1852274ced8adfc4905f5683b1b0543ff017d6f",
+   "linhas": []
   }
  },
- "ultimaMsg": "Apostas: palpites do Theo de 21/12"
+ "ultimaMsg": "Looping e Opções em Rust, com os defeitos do Python corrigidos nos dois (#17)"
 }

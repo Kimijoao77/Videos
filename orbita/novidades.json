@@ -2,6 +2,1019 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": ".github/workflows/rust.yml",
+   "importante": true,
+   "texto": "Arquivo novo em main: .github/workflows/rust.yml"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "docs/plano-rust.md",
+   "importante": true,
+   "texto": "Arquivo novo em main: docs/plano-rust.md"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/.gitignore",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/.gitignore"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/Cargo.lock",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/Cargo.lock"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/Cargo.toml",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/Cargo.toml"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/rustfmt.toml",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/rustfmt.toml"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/aave.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/aave.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/bin/conferir.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/bin/conferir.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/bin/forma.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/bin/forma.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/cofres/carteira.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/cofres/carteira.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/cofres/dados.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/cofres/dados.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/cofres/escolha.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/cofres/escolha.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/cofres/especie.json",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/cofres/especie.json"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/cofres/estado.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/cofres/estado.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/cofres/evolucao.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/cofres/evolucao.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/cofres/lider.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/cofres/lider.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/cofres/mod.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/cofres/mod.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/cofres/passado.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/cofres/passado.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/cofres/regra.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/cofres/regra.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/cofres/rodada.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/cofres/rodada.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/cofres/saida.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/cofres/saida.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/cofres/simulacao.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/cofres/simulacao.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/comparar.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/comparar.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/conta.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/conta.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/evolucao_series.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/evolucao_series.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/fita.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/fita.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/fonte.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/fonte.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/formas.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/formas.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/funding/dados.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/funding/dados.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/funding/entre.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/funding/entre.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/funding/especie.json",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/funding/especie.json"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/funding/evolucao.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/funding/evolucao.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/funding/leitura.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/funding/leitura.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/funding/mod.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/funding/mod.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/funding/passado.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/funding/passado.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/funding/posicao.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/funding/posicao.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/funding/textos.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/funding/textos.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/funding/versao.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/funding/versao.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/genetica.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/genetica.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/hl.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/hl.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/janelas.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/janelas.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/lib.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/lib.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/liga.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/liga.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/linhagem.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/linhagem.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/looping/conta.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/looping/conta.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/looping/especies.json",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/looping/especies.json"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/looping/estresse.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/looping/estresse.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/looping/evolucao.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/looping/evolucao.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/looping/garantia.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/looping/garantia.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/looping/leitura.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/looping/leitura.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/looping/mod.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/looping/mod.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/looping/taxas.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/looping/taxas.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/looping/textos.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/looping/textos.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/mercado/agregadas.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/mercado/agregadas.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/mercado/consenso.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/mercado/consenso.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/mercado/contrario.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/mercado/contrario.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/mercado/dados.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/mercado/dados.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/mercado/escolha.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/mercado/escolha.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/mercado/especie.json",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/mercado/especie.json"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/mercado/estado.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/mercado/estado.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/mercado/evolucao.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/mercado/evolucao.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/mercado/filtros.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/mercado/filtros.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/mercado/imitador.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/mercado/imitador.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/mercado/jeitos.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/mercado/jeitos.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/mercado/medidas.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/mercado/medidas.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/mercado/mod.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/mercado/mod.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/mercado/passado.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/mercado/passado.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/mercado/perfil.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/mercado/perfil.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/mercado/risco.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/mercado/risco.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/mercado/rodada.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/mercado/rodada.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/mercado/saida.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/mercado/saida.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/mercado/vivo.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/mercado/vivo.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/num.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/num.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/opcoes/conta.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/opcoes/conta.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/opcoes/especie.json",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/opcoes/especie.json"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/opcoes/estresse.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/opcoes/estresse.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/opcoes/evolucao.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/opcoes/evolucao.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/opcoes/formula.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/opcoes/formula.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/opcoes/mercado.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/opcoes/mercado.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/opcoes/mod.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/opcoes/mod.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/opcoes/sorriso.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/opcoes/sorriso.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/opcoes/textos.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/opcoes/textos.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/robos/conta.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/robos/conta.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/robos/dca.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/robos/dca.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/robos/evolucao/especies.json",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/robos/evolucao/especies.json"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/robos/evolucao/especies.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/robos/evolucao/especies.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/robos/evolucao/laboratorio.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/robos/evolucao/laboratorio.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/robos/evolucao/liga.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/robos/evolucao/liga.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/robos/evolucao/mod.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/robos/evolucao/mod.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/robos/evolucao/saida.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/robos/evolucao/saida.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/robos/grade.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/robos/grade.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/robos/horas.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/robos/horas.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/robos/indicadores.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/robos/indicadores.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/robos/mercado.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/robos/mercado.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/robos/mod.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/robos/mod.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/robos/regras.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/robos/regras.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/robos/sinal.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/robos/sinal.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/robos/textos.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/robos/textos.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/robos/vela.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/robos/vela.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/sim.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/sim.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/sorte.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/sorte.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/tempo.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/tempo.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/texto.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/texto.rs"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "tools/mercado/gravar_fitas.py",
+   "importante": true,
+   "texto": "Arquivo novo em main: tools/mercado/gravar_fitas.py"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "tools/mercado/gravar_reais.py",
+   "importante": true,
+   "texto": "Arquivo novo em main: tools/mercado/gravar_reais.py"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "tools/papel/conferir_cliente.py",
+   "importante": true,
+   "texto": "Arquivo novo em main: tools/papel/conferir_cliente.py"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "tools/papel/conferir_volta.py",
+   "importante": true,
+   "texto": "Arquivo novo em main: tools/papel/conferir_volta.py"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "tools/papel/fita.py",
+   "importante": true,
+   "texto": "Arquivo novo em main: tools/papel/fita.py"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "tools/papel/gravar_fitas.py",
+   "importante": true,
+   "texto": "Arquivo novo em main: tools/papel/gravar_fitas.py"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "tools/papel/gravar_reais.py",
+   "importante": true,
+   "texto": "Arquivo novo em main: tools/papel/gravar_reais.py"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "tools/papel/teste_rust.py",
+   "importante": true,
+   "texto": "Arquivo novo em main: tools/papel/teste_rust.py"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "ramo_novo",
+   "ramo": "claude/previsao-historico-v2",
+   "importante": true,
+   "texto": "Ramo novo \"claude/previsao-historico-v2\" com 193 arquivos"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "ramo_novo",
+   "ramo": "claude/rust-apostas",
+   "importante": true,
+   "texto": "Ramo novo \"claude/rust-apostas\" com 333 arquivos"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "ramo_novo",
+   "ramo": "claude/rust-bloco-1",
+   "importante": true,
+   "texto": "Ramo novo \"claude/rust-bloco-1\" com 228 arquivos"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "ramo_novo",
+   "ramo": "claude/rust-bloco-2",
+   "importante": true,
+   "texto": "Ramo novo \"claude/rust-bloco-2\" com 234 arquivos"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "ramo_novo",
+   "ramo": "claude/rust-bloco-3",
+   "importante": true,
+   "texto": "Ramo novo \"claude/rust-bloco-3\" com 244 arquivos"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "ramo_novo",
+   "ramo": "claude/rust-bloco-3-evolucao",
+   "importante": true,
+   "texto": "Ramo novo \"claude/rust-bloco-3-evolucao\" com 265 arquivos"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "ramo_novo",
+   "ramo": "claude/rust-bloco-3-robos",
+   "importante": true,
+   "texto": "Ramo novo \"claude/rust-bloco-3-robos\" com 257 arquivos"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "ramo_novo",
+   "ramo": "claude/rust-bloco-4",
+   "importante": true,
+   "texto": "Ramo novo \"claude/rust-bloco-4\" com 286 arquivos"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "ramo_novo",
+   "ramo": "claude/rust-bloco-5",
+   "importante": true,
+   "texto": "Ramo novo \"claude/rust-bloco-5\" com 304 arquivos"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "ramo_novo",
+   "ramo": "claude/rust-pools",
+   "importante": true,
+   "texto": "Ramo novo \"claude/rust-pools\" com 314 arquivos"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/-jR62v3NpcI.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/-jR62v3NpcI.json"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/7mtLECCK3_4.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/7mtLECCK3_4.json"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/HC5Mk6Y5DAA.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/HC5Mk6Y5DAA.json"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/gBE-uxaoOFs.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/gBE-uxaoOFs.json"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/sSAwy1PEsNU.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/sSAwy1PEsNU.json"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/tfWWdxkJSCE.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/tfWWdxkJSCE.json"
+  },
+  {
+   "em": 1797932104280,
+   "tipo": "fluxo_novo",
+   "caminho": ".github/workflows/rust.yml",
+   "importante": true,
+   "texto": "Fluxo novo: Conferir o Rust com o Python (dados reais)"
+  },
+  {
    "em": 1797883073130,
    "tipo": "arquivo_novo",
    "ramo": "main",
@@ -1366,643 +2379,7 @@
    "caminho": "videos/-GTQOIiManI.json",
    "importante": false,
    "texto": "Arquivo novo em ideias: videos/-GTQOIiManI.json"
-  },
-  {
-   "em": 1796633808760,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/QOXCCrllMTY.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/QOXCCrllMTY.json"
-  },
-  {
-   "em": 1796580820340,
-   "tipo": "arquivo_novo",
-   "ramo": "eventos",
-   "caminho": "even3/2026-12-07.json",
-   "importante": false,
-   "texto": "Arquivo novo em eventos: even3/2026-12-07.json"
-  },
-  {
-   "em": 1796580820340,
-   "tipo": "arquivo_saiu",
-   "ramo": "eventos",
-   "caminho": "even3/2026-11-21.json",
-   "importante": false,
-   "texto": "Saiu de eventos: even3/2026-11-21.json"
-  },
-  {
-   "em": 1796580820340,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/_F0ADuJ7-R8.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/_F0ADuJ7-R8.json"
-  },
-  {
-   "em": 1796549287934,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/-ILLyuFSThE.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/-ILLyuFSThE.json"
-  },
-  {
-   "em": 1796549287934,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/ITNVs2f1jKs.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/ITNVs2f1jKs.json"
-  },
-  {
-   "em": 1796549287934,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/JUH_H1pXmdc.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/JUH_H1pXmdc.json"
-  },
-  {
-   "em": 1796549287934,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/V76Lb6vD-Dk.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/V76Lb6vD-Dk.json"
-  },
-  {
-   "em": 1796549287934,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/brfAfn39lUM.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/brfAfn39lUM.json"
-  },
-  {
-   "em": 1796498979513,
-   "tipo": "arquivo_novo",
-   "ramo": "eventos",
-   "caminho": "even3/2026-12-06.json",
-   "importante": false,
-   "texto": "Arquivo novo em eventos: even3/2026-12-06.json"
-  },
-  {
-   "em": 1796498979513,
-   "tipo": "arquivo_saiu",
-   "ramo": "eventos",
-   "caminho": "even3/2026-11-20.json",
-   "importante": false,
-   "texto": "Saiu de eventos: even3/2026-11-20.json"
-  },
-  {
-   "em": 1796498979513,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/dr43SfKEXtw.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/dr43SfKEXtw.json"
-  },
-  {
-   "em": 1796498979513,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/hL7s0pL5NzY.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/hL7s0pL5NzY.json"
-  },
-  {
-   "em": 1796498979513,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/xYpEBodXpzY.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/xYpEBodXpzY.json"
-  },
-  {
-   "em": 1796438405987,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/_dpqerCqY4A.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/_dpqerCqY4A.json"
-  },
-  {
-   "em": 1796438405987,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/bDvKv9R9kYI.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/bDvKv9R9kYI.json"
-  },
-  {
-   "em": 1796438405987,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/cDrqQTSyUL0.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/cDrqQTSyUL0.json"
-  },
-  {
-   "em": 1796438405987,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/rc2750822e8.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/rc2750822e8.json"
-  },
-  {
-   "em": 1796438405987,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/wv2YlkY-Dgs.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/wv2YlkY-Dgs.json"
-  },
-  {
-   "em": 1796414012397,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "config/bdm/2026-12-04.json",
-   "importante": false,
-   "texto": "Arquivo novo em main: config/bdm/2026-12-04.json"
-  },
-  {
-   "em": 1796382951797,
-   "tipo": "ramo_novo",
-   "ramo": "app-arquivos",
-   "importante": true,
-   "texto": "Ramo novo \"app-arquivos\" com 174 arquivos"
-  },
-  {
-   "em": 1796382951797,
-   "tipo": "arquivo_novo",
-   "ramo": "eventos",
-   "caminho": "even3/2026-12-05.json",
-   "importante": false,
-   "texto": "Arquivo novo em eventos: even3/2026-12-05.json"
-  },
-  {
-   "em": 1796382951797,
-   "tipo": "arquivo_saiu",
-   "ramo": "eventos",
-   "caminho": "even3/2026-11-19.json",
-   "importante": false,
-   "texto": "Saiu de eventos: even3/2026-11-19.json"
-  },
-  {
-   "em": 1796382951797,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/ByrVBDqJlsQ.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/ByrVBDqJlsQ.json"
-  },
-  {
-   "em": 1796382951797,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/ChyXvl49QFw.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/ChyXvl49QFw.json"
-  },
-  {
-   "em": 1796382951797,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/HaIrhtp0510.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/HaIrhtp0510.json"
-  },
-  {
-   "em": 1796382951797,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/ohst8_zXv_k.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/ohst8_zXv_k.json"
-  },
-  {
-   "em": 1796382951797,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/qOes0vXIEKI.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/qOes0vXIEKI.json"
-  },
-  {
-   "em": 1796382951797,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/re23273994b.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/re23273994b.json"
-  },
-  {
-   "em": 1796382951797,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/xFoy-OewEjU.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/xFoy-OewEjU.json"
-  },
-  {
-   "em": 1796334518062,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": ".github/workflows/app.yml",
-   "importante": true,
-   "texto": "Arquivo novo em main: .github/workflows/app.yml"
-  },
-  {
-   "em": 1796334518062,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "config/bdm/2026-12-03.json",
-   "importante": false,
-   "texto": "Arquivo novo em main: config/bdm/2026-12-03.json"
-  },
-  {
-   "em": 1796334518062,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "tools/papel/app.py",
-   "importante": true,
-   "texto": "Arquivo novo em main: tools/papel/app.py"
-  },
-  {
-   "em": 1796334518062,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "tools/papel/teste_app.py",
-   "importante": true,
-   "texto": "Arquivo novo em main: tools/papel/teste_app.py"
-  },
-  {
-   "em": 1796334518062,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "tools/papel/teste_app/entrada/papel/cofres.json",
-   "importante": true,
-   "texto": "Arquivo novo em main: tools/papel/teste_app/entrada/papel/cofres.json"
-  },
-  {
-   "em": 1796334518062,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "tools/papel/teste_app/entrada/papel/evolucao.json",
-   "importante": true,
-   "texto": "Arquivo novo em main: tools/papel/teste_app/entrada/papel/evolucao.json"
-  },
-  {
-   "em": 1796334518062,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "tools/papel/teste_app/entrada/papel/indice.json",
-   "importante": true,
-   "texto": "Arquivo novo em main: tools/papel/teste_app/entrada/papel/indice.json"
-  },
-  {
-   "em": 1796334518062,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "tools/papel/teste_app/entrada/papel/looping.json",
-   "importante": true,
-   "texto": "Arquivo novo em main: tools/papel/teste_app/entrada/papel/looping.json"
-  },
-  {
-   "em": 1796334518062,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "tools/papel/teste_app/entrada/papel/robos.json",
-   "importante": true,
-   "texto": "Arquivo novo em main: tools/papel/teste_app/entrada/papel/robos.json"
-  },
-  {
-   "em": 1796334518062,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "tools/papel/teste_app/entrada/resumo.json",
-   "importante": true,
-   "texto": "Arquivo novo em main: tools/papel/teste_app/entrada/resumo.json"
-  },
-  {
-   "em": 1796334518062,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "tools/papel/teste_app/esperado.json",
-   "importante": true,
-   "texto": "Arquivo novo em main: tools/papel/teste_app/esperado.json"
-  },
-  {
-   "em": 1796334518062,
-   "tipo": "ramo_novo",
-   "ramo": "app",
-   "importante": true,
-   "texto": "Ramo novo \"app\" com 1 arquivos"
-  },
-  {
-   "em": 1796334518062,
-   "tipo": "arquivo_novo",
-   "ramo": "eventos",
-   "caminho": "even3/2026-12-04.json",
-   "importante": false,
-   "texto": "Arquivo novo em eventos: even3/2026-12-04.json"
-  },
-  {
-   "em": 1796334518062,
-   "tipo": "arquivo_saiu",
-   "ramo": "eventos",
-   "caminho": "even3/2026-11-18.json",
-   "importante": false,
-   "texto": "Saiu de eventos: even3/2026-11-18.json"
-  },
-  {
-   "em": 1796334518062,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/F4CnBEkeqf0.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/F4CnBEkeqf0.json"
-  },
-  {
-   "em": 1796334518062,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/cs0GuhOnPjM.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/cs0GuhOnPjM.json"
-  },
-  {
-   "em": 1796334518062,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/jR47F637eg4.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/jR47F637eg4.json"
-  },
-  {
-   "em": 1796334518062,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/w5ByoFfe_8s.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/w5ByoFfe_8s.json"
-  },
-  {
-   "em": 1796334518062,
-   "tipo": "ramo_novo",
-   "ramo": "resumo-app",
-   "importante": true,
-   "texto": "Ramo novo \"resumo-app\" com 174 arquivos"
-  },
-  {
-   "em": 1796334518062,
-   "tipo": "fluxo_novo",
-   "caminho": ".github/workflows/app.yml",
-   "importante": true,
-   "texto": "Fluxo novo: Testes de mercado (resumo para o app)"
-  },
-  {
-   "em": 1796248833652,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "config/bdm/2026-12-02.json",
-   "importante": false,
-   "texto": "Arquivo novo em main: config/bdm/2026-12-02.json"
-  },
-  {
-   "em": 1796248833652,
-   "tipo": "arquivo_novo",
-   "ramo": "eventos",
-   "caminho": "even3/2026-12-03.json",
-   "importante": false,
-   "texto": "Arquivo novo em eventos: even3/2026-12-03.json"
-  },
-  {
-   "em": 1796248833652,
-   "tipo": "arquivo_saiu",
-   "ramo": "eventos",
-   "caminho": "even3/2026-11-17.json",
-   "importante": false,
-   "texto": "Saiu de eventos: even3/2026-11-17.json"
-  },
-  {
-   "em": 1796248833652,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/-NrbFrd2dL4.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/-NrbFrd2dL4.json"
-  },
-  {
-   "em": 1796248833652,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/0PvdNY29FnQ.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/0PvdNY29FnQ.json"
-  },
-  {
-   "em": 1796248833652,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/G3WFUlNWjmU.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/G3WFUlNWjmU.json"
-  },
-  {
-   "em": 1796248833652,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/OYqNaO_lRho.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/OYqNaO_lRho.json"
-  },
-  {
-   "em": 1796248833652,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/X9gfcAioLW8.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/X9gfcAioLW8.json"
-  },
-  {
-   "em": 1796248833652,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/fQRzyR1O7ew.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/fQRzyR1O7ew.json"
-  },
-  {
-   "em": 1796248833652,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/mfHIwrBg8nw.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/mfHIwrBg8nw.json"
-  },
-  {
-   "em": 1796248833652,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/r159b123d99.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/r159b123d99.json"
-  },
-  {
-   "em": 1796248833652,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/r955fe8c4f9.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/r955fe8c4f9.json"
-  },
-  {
-   "em": 1796248833652,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/r_82asnDclY.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/r_82asnDclY.json"
-  },
-  {
-   "em": 1796248833652,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/ra8bf5f6615.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/ra8bf5f6615.json"
-  },
-  {
-   "em": 1796248833652,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/zaJEBJQzh3s.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/zaJEBJQzh3s.json"
-  },
-  {
-   "em": 1796170801030,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "config/bdm/2026-12-01.json",
-   "importante": false,
-   "texto": "Arquivo novo em main: config/bdm/2026-12-01.json"
-  },
-  {
-   "em": 1796170801030,
-   "tipo": "arquivo_novo",
-   "ramo": "eventos",
-   "caminho": "even3/2026-12-02.json",
-   "importante": false,
-   "texto": "Arquivo novo em eventos: even3/2026-12-02.json"
-  },
-  {
-   "em": 1796170801030,
-   "tipo": "arquivo_saiu",
-   "ramo": "eventos",
-   "caminho": "even3/2026-11-16.json",
-   "importante": false,
-   "texto": "Saiu de eventos: even3/2026-11-16.json"
-  },
-  {
-   "em": 1796170801030,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/g2Tp8HUGZlk.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/g2Tp8HUGZlk.json"
-  },
-  {
-   "em": 1796170801030,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/r275b569cd7.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/r275b569cd7.json"
-  },
-  {
-   "em": 1796170801030,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/rcdceb78790.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/rcdceb78790.json"
-  },
-  {
-   "em": 1796084075182,
-   "tipo": "arquivo_novo",
-   "ramo": "eventos",
-   "caminho": "even3/2026-12-01.json",
-   "importante": false,
-   "texto": "Arquivo novo em eventos: even3/2026-12-01.json"
-  },
-  {
-   "em": 1796084075182,
-   "tipo": "arquivo_saiu",
-   "ramo": "eventos",
-   "caminho": "even3/2026-11-15.json",
-   "importante": false,
-   "texto": "Saiu de eventos: even3/2026-11-15.json"
-  },
-  {
-   "em": 1796084075182,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/NPXRzqMtcGM.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/NPXRzqMtcGM.json"
-  },
-  {
-   "em": 1796084075182,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/XO3BuVUfnS8.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/XO3BuVUfnS8.json"
-  },
-  {
-   "em": 1796084075182,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/Zgqp_uHWCzE.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/Zgqp_uHWCzE.json"
-  },
-  {
-   "em": 1796084075182,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/bwgRxlCCyUo.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/bwgRxlCCyUo.json"
-  },
-  {
-   "em": 1796084075182,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/e8Vzc2CyjVA.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/e8Vzc2CyjVA.json"
-  },
-  {
-   "em": 1796084075182,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/p35ZeLR0rGM.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/p35ZeLR0rGM.json"
-  },
-  {
-   "em": 1796084075182,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/rX_dW1tFknA.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/rX_dW1tFknA.json"
   }
  ],
- "agora": 1797906362109
+ "agora": 1797932104280
 }
