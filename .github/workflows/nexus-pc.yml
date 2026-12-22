@@ -1,0 +1,78 @@
+# Nexus: gera o programa do PC (22/12/2026, pedido do João: Finanças no computador). Monta o instalador do Windows a
+# partir do app/pc do repositório privado Engfy, testa o programa montado e publica na Release v<versão> do Engfy (nada
+# privado fica nos registros nem nos artefatos daqui). Só à mão: as versões novas das telas chegam sozinhas no programa
+# já instalado; o instalador só precisa ser refeito quando app/pc muda. Usa o ENGFY_TOKEN, como o APK.
+name: "Nexus: gerar programa do PC"
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nexus-pc
+  cancel-in-progress: false
+
+env:
+  APP_REPO: Kimijoao77/Engfy
+  GH_TOKEN: ${{ secrets.ENGFY_TOKEN }}
+
+jobs:
+  pc:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Código do app (repositório Engfy)
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ env.APP_REPO }}
+          token: ${{ secrets.ENGFY_TOKEN }}
+          persist-credentials: false
+          sparse-checkout: app
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Montar
+        working-directory: app/pc
+        run: |
+          V=$(node -p "require('../package.json').version"); echo "V=$V" >> "$GITHUB_ENV"
+          npm version "$V" --no-git-tag-version --allow-same-version >/dev/null
+          npm install --no-audit --no-fund --loglevel=error
+          env -u GH_TOKEN npx electron-builder --win --publish never > "$RUNNER_TEMP/montar.txt" 2>&1 || { tail -15 "$RUNNER_TEMP/montar.txt"; exit 1; }
+          ls -la saida/*.exe | awk '{print $5, $NF}'
+
+      - name: Abrir o programa montado e testar
+        working-directory: app/pc
+        shell: pwsh
+        run: |
+          $env:NEXUS_PC_TESTE = "$env:RUNNER_TEMP\pc"; New-Item -ItemType Directory -Force $env:NEXUS_PC_TESTE | Out-Null
+          $p = Start-Process -FilePath "saida\win-unpacked\Nexus.exe" -PassThru
+          if (-not $p.WaitForExit(180000)) { $p.Kill(); Write-Host "não terminou em 3 minutos" }
+          if (-not (Test-Path "$env:NEXUS_PC_TESTE\resultado.json")) { throw "o programa não abriu" }
+          $r = Get-Content -Raw -Encoding utf8 "$env:NEXUS_PC_TESTE\resultado.json" | ConvertFrom-Json
+          $r.itens | ForEach-Object { Write-Host $_ }
+          if (-not $r.ok) { throw "o teste do programa falhou" }
+
+      - name: Instalar e desinstalar
+        working-directory: app/pc
+        shell: pwsh
+        run: |
+          $i = Start-Process -FilePath (Get-ChildItem saida\Nexus-PC-*.exe)[0].FullName -ArgumentList "/S" -PassThru
+          if (-not $i.WaitForExit(120000)) { throw "o instalador não terminou" }
+          Start-Sleep 5
+          $exe = "$env:LOCALAPPDATA\Programs\nexus-pc\Nexus.exe"
+          if (-not (Test-Path $exe)) { Get-ChildItem "$env:LOCALAPPDATA\Programs" | Select-Object Name; throw "não instalou" }
+          Write-Host "instalou sem administrador"; Test-Path ([Environment]::GetFolderPath("Desktop") + "\Nexus.lnk")
+
+      - name: Publicar na Release do Engfy
+        working-directory: app/pc
+        run: |
+          TAG="v$V"
+          gh release view "$TAG" -R "$APP_REPO" >/dev/null 2>&1 || gh release create "$TAG" -R "$APP_REPO" --title "Nexus $V" --notes "Nexus $V" --target "$(git rev-parse HEAD)" --latest
+          gh release upload "$TAG" "saida/Nexus-PC-$V.exe" -R "$APP_REPO" --clobber >/dev/null && echo "publicado"

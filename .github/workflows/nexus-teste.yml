@@ -91,6 +91,13 @@ jobs:
           node app/testes/contas.mjs        # média da Unioeste e datas (sem dados)
           node app/testes/cheio.mjs "$RUNNER_TEMP/cheio" "$GITHUB_WORKSPACE"
 
+      # 1.54.0 (22/12): o Nexus de PC e a sincronização das Finanças entre celular e PC (só dados inventados)
+      - name: PC e celular juntos
+        id: teste3
+        if: steps.precisa.outputs.fazer == '1'
+        continue-on-error: true
+        run: "[ ! -f app/testes/pc.mjs ] || node app/testes/pc.mjs fotos/pc"
+
       - name: Fotos das telas
         if: steps.precisa.outputs.fazer == '1'
         uses: actions/upload-artifact@v4
@@ -109,7 +116,10 @@ jobs:
           else
             jq '. + {com_dados: {ok: false, erros: [{onde: "teste com dados", erro: "não rodou até o fim"}]}} | .ok = false' resultado.json > r2.json && mv r2.json resultado.json
           fi
-          jq -c '{versao, ok, telas, erros: (.erros | length), com_dados: (.com_dados | {ok, telas, toques, erros: (.erros | length), abertura_ms, memoria_mb})}' resultado.json
+          if [ -f fotos/pc/resultado-pc.json ]; then
+            jq --slurpfile p fotos/pc/resultado-pc.json '. + {pc: $p[0]} | .ok = (.ok and .pc.ok)' resultado.json > r2.json && mv r2.json resultado.json
+          fi
+          jq -c '{versao, ok, pc: .pc.ok, telas, erros: (.erros | length), com_dados: (.com_dados | {ok, telas, toques, erros: (.erros | length), abertura_ms, memoria_mb})}' resultado.json
           sha=$(gh api "repos/$APP_REPO/contents/progresso/app-teste.json" --jq .sha 2>/dev/null || true)
           ok=$(jq -r .ok resultado.json); v=$(jq -r .versao resultado.json)
           msg="Teste automático do Nexus $v: $([ "$ok" = true ] && echo passou || echo NÃO passou)"
@@ -118,13 +128,13 @@ jobs:
           gh api "${args[@]}" --jq .commit.sha || echo "não consegui gravar o resultado"
 
       - name: Liberar para o celular (branch app-liberado)
-        if: steps.precisa.outputs.fazer == '1' && steps.teste.outcome == 'success' && steps.teste2.outcome == 'success'
+        if: steps.precisa.outputs.fazer == '1' && steps.teste.outcome == 'success' && steps.teste2.outcome == 'success' && steps.teste3.outcome == 'success'
         run: |
           git push --force origin "HEAD:refs/heads/app-liberado"
           echo "Versão liberada: $(git rev-parse --short HEAD)"
 
       - name: Não passou
-        if: steps.precisa.outputs.fazer == '1' && (steps.teste.outcome != 'success' || steps.teste2.outcome != 'success')
+        if: steps.precisa.outputs.fazer == '1' && (steps.teste.outcome != 'success' || steps.teste2.outcome != 'success' || steps.teste3.outcome != 'success')
         run: |
           echo "::error::O teste do app achou erros; esta versão não vai para o celular. Veja progresso/app-teste.json."
           exit 1
