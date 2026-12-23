@@ -9,7 +9,7 @@
    "linhas": []
   },
   ".github/workflows/evolucao.yml": {
-   "sha": "752f44753d21d899dfa40f979cc226d41ccc6e4c",
+   "sha": "5ce413cdfd65927f4b1227fb5af0b74b60189634",
    "linhas": []
   },
   ".github/workflows/ideias.yml": {
@@ -33,7 +33,7 @@
    "linhas": []
   },
   ".github/workflows/papel.yml": {
-   "sha": "c4fad23723420da358c1dcdae4ca2e3d9fcd4a9d",
+   "sha": "7d5d81b328aaaf6d63f1c88cdc60b6406eb2a715",
    "linhas": []
   },
   ".github/workflows/sonda.yml": {
@@ -49,7 +49,7 @@
    "linhas": []
   },
   "CLAUDE.md": {
-   "sha": "b2ab7cadafa8d80474950e0f46873bdc77b973bf",
+   "sha": "38972f52e36df3dff0ce07357b6aa8de960c26cb",
    "linhas": []
   },
   "README.md": {
@@ -260,7 +260,7 @@
    "linhas": []
   },
   "docs/plano-rust.md": {
-   "sha": "ef6e081c70145a9819adc634520d1d2a449d0771",
+   "sha": "6fb3ebd1f655549d4f2d38cc28bf1b67cd4ac01b",
    "linhas": []
   },
   "config/bdm/2026-12-22.json": {
@@ -268,5 +268,5 @@
    "linhas": []
   }
  },
- "ultimaMsg": "Rust, bloco 9: as rodadas inteiras (papel, mercado e intervalo) (#24)"
+ "ultimaMsg": "Liga em Rust os Cofres, o Funding, os Robôs, o Looping, as Opções e a Evolução (#25)"
 }

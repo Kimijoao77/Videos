@@ -2,6 +2,28 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798023389594,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": ".github/actions/rust/action.yml",
+   "importante": true,
+   "texto": "Arquivo novo em main: .github/actions/rust/action.yml"
+  },
+  {
+   "em": 1798023389594,
+   "tipo": "ramo_novo",
+   "ramo": "claude/ligar-rust-2",
+   "importante": true,
+   "texto": "Ramo novo \"claude/ligar-rust-2\" com 391 arquivos"
+  },
+  {
+   "em": 1798023389594,
+   "tipo": "ramo_novo",
+   "ramo": "papel-antes-do-rust-23-12",
+   "importante": true,
+   "texto": "Ramo novo \"papel-antes-do-rust-23-12\" com 14 arquivos"
+  },
+  {
    "em": 1797994629779,
    "tipo": "arquivo_novo",
    "ramo": "ideias",
@@ -2353,31 +2375,7 @@
    "caminho": "videos/n_9hR6ChDUo.json",
    "importante": false,
    "texto": "Arquivo novo em ideias: videos/n_9hR6ChDUo.json"
-  },
-  {
-   "em": 1797403688836,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/r535260bbcd.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/r535260bbcd.json"
-  },
-  {
-   "em": 1797403688836,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/rb4a9941a69.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/rb4a9941a69.json"
-  },
-  {
-   "em": 1797403688836,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/uTvFs9nUeQk.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/uTvFs9nUeQk.json"
   }
  ],
- "agora": 1797994629779
+ "agora": 1798023389594
 }
