@@ -2,6 +2,22 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798083834663,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/1KsWEcKZEH8.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/1KsWEcKZEH8.json"
+  },
+  {
+   "em": 1798083834663,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r102f89543f.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r102f89543f.json"
+  },
+  {
    "em": 1798049677003,
    "tipo": "arquivo_novo",
    "ramo": "eventos",
@@ -2359,23 +2375,7 @@
    "caminho": "videos/pSspLlnDYrc.json",
    "importante": false,
    "texto": "Arquivo novo em ideias: videos/pSspLlnDYrc.json"
-  },
-  {
-   "em": 1797445471597,
-   "tipo": "arquivo_novo",
-   "ramo": "eventos",
-   "caminho": "even3/2026-12-17.json",
-   "importante": false,
-   "texto": "Arquivo novo em eventos: even3/2026-12-17.json"
-  },
-  {
-   "em": 1797445471597,
-   "tipo": "arquivo_saiu",
-   "ramo": "eventos",
-   "caminho": "even3/2026-12-01.json",
-   "importante": false,
-   "texto": "Saiu de eventos: even3/2026-12-01.json"
   }
  ],
- "agora": 1798068747703
+ "agora": 1798083834663
 }
