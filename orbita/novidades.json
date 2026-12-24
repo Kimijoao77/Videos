@@ -2,6 +2,56 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798113500674,
+   "tipo": "ramo_novo",
+   "ramo": "app-antes-do-rust-24-12",
+   "importante": true,
+   "texto": "Ramo novo \"app-antes-do-rust-24-12\" com 1 arquivos"
+  },
+  {
+   "em": 1798113500674,
+   "tipo": "ramo_novo",
+   "ramo": "claude/ligar-rust-3",
+   "importante": true,
+   "texto": "Ramo novo \"claude/ligar-rust-3\" com 391 arquivos"
+  },
+  {
+   "em": 1798113500674,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r763e3f8510.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r763e3f8510.json"
+  },
+  {
+   "em": 1798113500674,
+   "tipo": "ramo_novo",
+   "ramo": "ideias-antes-do-rust-24-12",
+   "importante": true,
+   "texto": "Ramo novo \"ideias-antes-do-rust-24-12\" com 486 arquivos"
+  },
+  {
+   "em": 1798113500674,
+   "tipo": "ramo_novo",
+   "ramo": "intervalo-antes-do-rust-24-12",
+   "importante": true,
+   "texto": "Ramo novo \"intervalo-antes-do-rust-24-12\" com 3 arquivos"
+  },
+  {
+   "em": 1798113500674,
+   "tipo": "ramo_novo",
+   "ramo": "mercado-antes-do-rust-24-12",
+   "importante": true,
+   "texto": "Ramo novo \"mercado-antes-do-rust-24-12\" com 3 arquivos"
+  },
+  {
+   "em": 1798113500674,
+   "tipo": "ramo_novo",
+   "ramo": "papel-antes-do-rust-24-12",
+   "importante": true,
+   "texto": "Ramo novo \"papel-antes-do-rust-24-12\" com 14 arquivos"
+  },
+  {
    "em": 1798083834663,
    "tipo": "arquivo_novo",
    "ramo": "ideias",
@@ -2319,63 +2369,7 @@
    "caminho": "even3/2026-12-18.json",
    "importante": false,
    "texto": "Arquivo novo em eventos: even3/2026-12-18.json"
-  },
-  {
-   "em": 1797535255360,
-   "tipo": "arquivo_saiu",
-   "ramo": "eventos",
-   "caminho": "even3/2026-12-02.json",
-   "importante": false,
-   "texto": "Saiu de eventos: even3/2026-12-02.json"
-  },
-  {
-   "em": 1797535255360,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/HnbktYzxt74.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/HnbktYzxt74.json"
-  },
-  {
-   "em": 1797535255360,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/r402ce6b21b.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/r402ce6b21b.json"
-  },
-  {
-   "em": 1797515396833,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "config/bdm/2026-12-17.json",
-   "importante": false,
-   "texto": "Arquivo novo em main: config/bdm/2026-12-17.json"
-  },
-  {
-   "em": 1797489620581,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/6uRIE1UsFA4.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/6uRIE1UsFA4.json"
-  },
-  {
-   "em": 1797489620581,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/aKMvX3B9ZoY.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/aKMvX3B9ZoY.json"
-  },
-  {
-   "em": 1797489620581,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/pSspLlnDYrc.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/pSspLlnDYrc.json"
   }
  ],
- "agora": 1798083834663
+ "agora": 1798113500674
 }

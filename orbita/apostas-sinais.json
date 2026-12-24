@@ -13,11 +13,11 @@
    "linhas": []
   },
   ".github/workflows/ideias.yml": {
-   "sha": "995bd1bcf9bc5a6f64dca043c3c10cbddb73931e",
+   "sha": "6b179222f84b527c620e7419eb6804f98518657f",
    "linhas": []
   },
   ".github/workflows/intervalo.yml": {
-   "sha": "18e39aa7af4dc5dcdaf105260cbf421493c42a19",
+   "sha": "eb553e3b63e04d4fbcdb670db62a3984687a5be3",
    "linhas": []
   },
   ".github/workflows/llama.yml": {
@@ -25,15 +25,15 @@
    "linhas": []
   },
   ".github/workflows/memes.yml": {
-   "sha": "7ea091212fd8fcaa04cb4c38572b0a3894f48ce0",
+   "sha": "c8cbd30c7cc84dc5689638acbc59020bb393ce43",
    "linhas": []
   },
   ".github/workflows/mercado.yml": {
-   "sha": "65a2131d3542b2f8d1eb9847dc43f3a411467ae4",
+   "sha": "fad3578be04deb52f73d8de7a0eab72556974955",
    "linhas": []
   },
   ".github/workflows/papel.yml": {
-   "sha": "7d5d81b328aaaf6d63f1c88cdc60b6406eb2a715",
+   "sha": "801eb065abf0f3e269ff5e0de0dd346d93500a80",
    "linhas": []
   },
   ".github/workflows/sonda.yml": {
@@ -49,7 +49,7 @@
    "linhas": []
   },
   "CLAUDE.md": {
-   "sha": "38972f52e36df3dff0ce07357b6aa8de960c26cb",
+   "sha": "b562cd9a7bae16bf3bb32ffbd30fb330029796df",
    "linhas": []
   },
   "README.md": {
@@ -188,7 +188,7 @@
    "linhas": []
   },
   ".github/workflows/app.yml": {
-   "sha": "b3dafbf492e269a5ee66712a8e9424203cd1e611",
+   "sha": "10bfeeb95c9346997d4b89d350bda66eb8fa09f4",
    "linhas": []
   },
   "config/bdm/2026-12-03.json": {
@@ -260,7 +260,7 @@
    "linhas": []
   },
   "docs/plano-rust.md": {
-   "sha": "6fb3ebd1f655549d4f2d38cc28bf1b67cd4ac01b",
+   "sha": "4ac7163bdc145944dd8f0a4bab3b8048280ef3e6",
    "linhas": []
   },
   "config/bdm/2026-12-22.json": {
@@ -268,5 +268,5 @@
    "linhas": []
   }
  },
- "ultimaMsg": "Liga em Rust os Cofres, o Funding, os Robôs, o Looping, as Opções e a Evolução (#25)"
+ "ultimaMsg": "Liga em Rust todas as outras formas (#26)"
 }
