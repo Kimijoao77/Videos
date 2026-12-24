@@ -2,6 +2,46 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798139763491,
+   "tipo": "arquivo_novo",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-25.json",
+   "importante": false,
+   "texto": "Arquivo novo em eventos: even3/2026-12-25.json"
+  },
+  {
+   "em": 1798139763491,
+   "tipo": "arquivo_saiu",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-09.json",
+   "importante": false,
+   "texto": "Saiu de eventos: even3/2026-12-09.json"
+  },
+  {
+   "em": 1798139763491,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r355273007a.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r355273007a.json"
+  },
+  {
+   "em": 1798139763491,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/rb843da2076.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/rb843da2076.json"
+  },
+  {
+   "em": 1798139763491,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/tj3g5ErFDXE.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/tj3g5ErFDXE.json"
+  },
+  {
    "em": 1798113500674,
    "tipo": "ramo_novo",
    "ramo": "app-antes-do-rust-24-12",
@@ -2329,47 +2369,7 @@
    "caminho": "videos/QmCbkymeEmQ.json",
    "importante": false,
    "texto": "Arquivo novo em ideias: videos/QmCbkymeEmQ.json"
-  },
-  {
-   "em": 1797561959933,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/DD-wkoV4IBY.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/DD-wkoV4IBY.json"
-  },
-  {
-   "em": 1797561959933,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/Plex9RD7uI0.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/Plex9RD7uI0.json"
-  },
-  {
-   "em": 1797561959933,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/WHfOQ7RncsU.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/WHfOQ7RncsU.json"
-  },
-  {
-   "em": 1797561959933,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/hQwRHj6Ze4s.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/hQwRHj6Ze4s.json"
-  },
-  {
-   "em": 1797535255360,
-   "tipo": "arquivo_novo",
-   "ramo": "eventos",
-   "caminho": "even3/2026-12-18.json",
-   "importante": false,
-   "texto": "Arquivo novo em eventos: even3/2026-12-18.json"
   }
  ],
- "agora": 1798113500674
+ "agora": 1798139763491
 }
