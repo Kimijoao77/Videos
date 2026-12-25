@@ -2,6 +2,14 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798232066961,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/XjMKmt033tM.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/XjMKmt033tM.json"
+  },
+  {
    "em": 1798211624497,
    "tipo": "arquivo_novo",
    "ramo": "main",
@@ -2392,15 +2400,7 @@
    "caminho": "tools/papel/intervalo.py",
    "importante": false,
    "texto": "Saiu de main: tools/papel/intervalo.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/keccak.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/keccak.py"
   }
  ],
- "agora": 1798211624497
+ "agora": 1798232066961
 }
