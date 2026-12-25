@@ -9,15 +9,15 @@
    "linhas": []
   },
   ".github/workflows/evolucao.yml": {
-   "sha": "5ce413cdfd65927f4b1227fb5af0b74b60189634",
+   "sha": "6bd02e19c72e5d217901caeace207f9f32902593",
    "linhas": []
   },
   ".github/workflows/ideias.yml": {
-   "sha": "6b179222f84b527c620e7419eb6804f98518657f",
+   "sha": "c3ef1b741240d973a9eebc1866182b3a9d9bd162",
    "linhas": []
   },
   ".github/workflows/intervalo.yml": {
-   "sha": "eb553e3b63e04d4fbcdb670db62a3984687a5be3",
+   "sha": "371d06489a07dacafef52a26ae4ae465d879c5ab",
    "linhas": []
   },
   ".github/workflows/llama.yml": {
@@ -25,15 +25,15 @@
    "linhas": []
   },
   ".github/workflows/memes.yml": {
-   "sha": "c8cbd30c7cc84dc5689638acbc59020bb393ce43",
+   "sha": "1e01fb90366360d3e920f64e35c16089d5ba89e5",
    "linhas": []
   },
   ".github/workflows/mercado.yml": {
-   "sha": "fad3578be04deb52f73d8de7a0eab72556974955",
+   "sha": "ac76e75b19a25a967d6612b8022fb1de729851a5",
    "linhas": []
   },
   ".github/workflows/papel.yml": {
-   "sha": "801eb065abf0f3e269ff5e0de0dd346d93500a80",
+   "sha": "1500744adbc20accb03592865aebce85eb6dee63",
    "linhas": []
   },
   ".github/workflows/sonda.yml": {
@@ -49,11 +49,11 @@
    "linhas": []
   },
   "CLAUDE.md": {
-   "sha": "b562cd9a7bae16bf3bb32ffbd30fb330029796df",
+   "sha": "2b1bbc31a0260726f08bc75360504c124baf452a",
    "linhas": []
   },
   "README.md": {
-   "sha": "8da15999b0b9d1de33e22acdfd710d6528f17a68",
+   "sha": "7be6c1274a8f792e944a9d771ed64772c6737e08",
    "linhas": []
   },
   "config/bdm/2026-11-20.json": {
@@ -188,7 +188,7 @@
    "linhas": []
   },
   ".github/workflows/app.yml": {
-   "sha": "10bfeeb95c9346997d4b89d350bda66eb8fa09f4",
+   "sha": "c399a093f684489c6027882bab1d44691c6868b5",
    "linhas": []
   },
   "config/bdm/2026-12-03.json": {
@@ -260,13 +260,221 @@
    "linhas": []
   },
   "docs/plano-rust.md": {
-   "sha": "4ac7163bdc145944dd8f0a4bab3b8048280ef3e6",
+   "sha": "09100d93bc293cea254543be8c2492cdeff72462",
    "linhas": []
   },
   "config/bdm/2026-12-22.json": {
    "sha": "d0eadb6936502bdb795e4c0118400b98ba842e76",
    "linhas": []
+  },
+  "config/publicar.json": {
+   "sha": "9a59402e3a153a17ccb49c3b5dc936889fb50394",
+   "linhas": []
+  },
+  "docs/FORMATO.md": {
+   "sha": "4dc33b2c5fb0486eecd99174e9f7af560f6f4246",
+   "linhas": []
+  },
+  "docs/copy-trading.md": {
+   "sha": "356583e12012e451381c9c75737ee0eb29ef6043",
+   "linhas": []
+  },
+  "docs/regras/agregadas.md": {
+   "sha": "95344131b04f9599f851a76d7289bb675b495f6f",
+   "linhas": []
+  },
+  "docs/regras/amanha.md": {
+   "sha": "724d6465073b72356d743f557b9dbbf823cd9340",
+   "linhas": []
+  },
+  "docs/regras/apostas.md": {
+   "sha": "58de067ee17ce9e82cc95637c0fef85400152f26",
+   "linhas": [
+    "Apostas de valor no futebol, NO PAPEL (formato: docs/FORMATO.md). Nenhuma aposta de verdade, nenhuma conta em"
+   ]
+  },
+  "docs/regras/apostas_evolucao.md": {
+   "sha": "a9f073f1f89cb3c439974cced19cc114c8a59647",
+   "linhas": []
+  },
+  "docs/regras/arrojadas.md": {
+   "sha": "16ca61efeef1348d4a4cacaeca319ab0fa10c951",
+   "linhas": []
+  },
+  "docs/regras/bolsa.md": {
+   "sha": "a5b70cc57d60ea7717da45ba603cf45d6f275298",
+   "linhas": []
+  },
+  "docs/regras/carteiras.md": {
+   "sha": "4746bba799a3d2a1cd665a12384327f71945befb",
+   "linhas": []
+  },
+  "docs/regras/cartoes.md": {
+   "sha": "d4494c3b99e7d9aa0397b54a562255c8bea2d94f",
+   "linhas": []
+  },
+  "docs/regras/cofres.md": {
+   "sha": "5651cdf9044839ea2e37e7b7cb52952a26814712",
+   "linhas": []
+  },
+  "docs/regras/cofres_evolucao.md": {
+   "sha": "73d14d5a59484be3e17514ecf9a9e9c1aec6c892",
+   "linhas": []
+  },
+  "docs/regras/cofres_lider.md": {
+   "sha": "9e9ffc98f5ce018e4225942a338be2d1febc73ba",
+   "linhas": []
+  },
+  "docs/regras/cofres_passado.md": {
+   "sha": "764b6e79a268bd27e8dc1dc47f9ff44d9e354033",
+   "linhas": []
+  },
+  "docs/regras/concurso.md": {
+   "sha": "fa6ac3d0694009635dd696b6efd9d390f38620b7",
+   "linhas": []
+  },
+  "docs/regras/contrario.md": {
+   "sha": "b002530902469cd90d31b0b4d9b1656cf2de33cc",
+   "linhas": []
+  },
+  "docs/regras/descobrir.md": {
+   "sha": "ff2cdf2d915208a02a047bd7cd341607e01391be",
+   "linhas": []
+  },
+  "docs/regras/evolucao.md": {
+   "sha": "fe982f1275e5320fa77b823675ac59f0a2f7aa64",
+   "linhas": []
+  },
+  "docs/regras/evolucao_copia.md": {
+   "sha": "cc01c8608a872dfa28a9c935f6387997c7dba4fe",
+   "linhas": []
+  },
+  "docs/regras/evolucao_series.md": {
+   "sha": "d61df2179ed5463dfda74a894683b66940702d27",
+   "linhas": []
+  },
+  "docs/regras/funding.md": {
+   "sha": "46bd694449068ab648ec036e5fd95735ff421477",
+   "linhas": []
+  },
+  "docs/regras/funding_evolucao.md": {
+   "sha": "0481c04443e5786fd887608c3145075e4b589ad3",
+   "linhas": []
+  },
+  "docs/regras/garantia.md": {
+   "sha": "ab8d20de0453bc534fd6d6ffcea2788ede308fca",
+   "linhas": []
+  },
+  "docs/regras/genetica.md": {
+   "sha": "ee53e7f27e1dcbc97f144c23960981b94191bc20",
+   "linhas": []
+  },
+  "docs/regras/hl.md": {
+   "sha": "439e73f5067e7f2fde944cea950b1d1242d12b13",
+   "linhas": []
+  },
+  "docs/regras/ideias.md": {
+   "sha": "0e551f32301f640243ed6e535621344d5dc8cb28",
+   "linhas": []
+  },
+  "docs/regras/imitador.md": {
+   "sha": "0c23931872da6a5564d00b4b4d504348c08364e0",
+   "linhas": []
+  },
+  "docs/regras/intervalo.md": {
+   "sha": "702f9ad02a98adbf2050f35aa3f0009e51af0f0d",
+   "linhas": [
+    "API-Football suspendeu a conta grátis). Só leitura: nenhuma aposta de verdade, nenhuma conta."
+   ]
+  },
+  "docs/regras/looping.md": {
+   "sha": "c45bf990e2fd43a395193475c7a58ff6c510bec4",
+   "linhas": []
+  },
+  "docs/regras/looping_evolucao.md": {
+   "sha": "38b3fcf6204e0cb4264b358e72af71048ab6a5b0",
+   "linhas": []
+  },
+  "docs/regras/memes.md": {
+   "sha": "415ed01d9d1f5eada4a37601c9a5911a7def4d57",
+   "linhas": []
+  },
+  "docs/regras/memes_evolucao.md": {
+   "sha": "bbde7e8a6e205e6b9fcee0324868f5e2d8677bb1",
+   "linhas": []
+  },
+  "docs/regras/mercado.md": {
+   "sha": "1d4213a87ac7f54bc16e2d8041678f1e905f82ba",
+   "linhas": []
+  },
+  "docs/regras/odds.md": {
+   "sha": "e6d7ba94e68bbe7dda71ad993c0c55be6c1d1b7a",
+   "linhas": []
+  },
+  "docs/regras/opcoes.md": {
+   "sha": "912c572bcc0a92c14c25e820102bb70b7f29db15",
+   "linhas": []
+  },
+  "docs/regras/opcoes_evolucao.md": {
+   "sha": "5609162f52b93cac8be1ecb75edf3deb9d7e4901",
+   "linhas": []
+  },
+  "docs/regras/partidas.md": {
+   "sha": "7fc270275836b4d52ab8ea866ea39db9ddd03314",
+   "linhas": []
+  },
+  "docs/regras/passado.md": {
+   "sha": "483da374d7ffcd3fcb25f4785e2b514b841ddea6",
+   "linhas": []
+  },
+  "docs/regras/perfil.md": {
+   "sha": "880dd073c7e7e15fb163beb38ca8dcfc7f1b0fa0",
+   "linhas": []
+  },
+  "docs/regras/perfis.md": {
+   "sha": "5f4b0548950e4402bec575a9d07ccda0ba89eb44",
+   "linhas": []
+  },
+  "docs/regras/pools.md": {
+   "sha": "e4906943419f0d18dc803e21b54af5cb9feda61f",
+   "linhas": []
+  },
+  "docs/regras/pools_evolucao.md": {
+   "sha": "34dfb6b7a8def653ac650f643784e8c3b4b2ce32",
+   "linhas": []
+  },
+  "docs/regras/previsao.md": {
+   "sha": "3e8d9d649332dc2e89fc23baa3148aadaa72f13a",
+   "linhas": []
+  },
+  "docs/regras/previsao_evolucao.md": {
+   "sha": "8883b7793ecfd3775ad3866e4ac2ff96e9beb630",
+   "linhas": []
+  },
+  "docs/regras/reais.md": {
+   "sha": "0d3db425d16e4d35f734b052be4b6d0cd271b3f5",
+   "linhas": []
+  },
+  "docs/regras/rede.md": {
+   "sha": "d458ad4b8013bd6aacd73e249c30ebf3d33ac664",
+   "linhas": []
+  },
+  "docs/regras/robos.md": {
+   "sha": "3e1d6b1d3cefcb66cc91722d79cb71191cb0ea5d",
+   "linhas": []
+  },
+  "docs/regras/seguir_placar.md": {
+   "sha": "c8017c2d36d2eb891f785edd3758c70683e1bf99",
+   "linhas": []
+  },
+  "docs/regras/sim.md": {
+   "sha": "3b2fb7a5d96885f1ea3011c3ab2112a08645267c",
+   "linhas": []
+  },
+  "docs/regras/theodds.md": {
+   "sha": "3f5921a777c0abdcf02aa1d855260b7c6c32acb1",
+   "linhas": []
   }
  },
- "ultimaMsg": "Liga em Rust todas as outras formas (#26)"
+ "ultimaMsg": "Quase lá e Pronto só com 10 operações (#35)"
 }
