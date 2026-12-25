@@ -2,6 +2,38 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798181986943,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/0N3RucPUF04.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/0N3RucPUF04.json"
+  },
+  {
+   "em": 1798181986943,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/A4z50ehW6P4.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/A4z50ehW6P4.json"
+  },
+  {
+   "em": 1798181986943,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r862f932f2e.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r862f932f2e.json"
+  },
+  {
+   "em": 1798181986943,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/reea1cfd0ef.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/reea1cfd0ef.json"
+  },
+  {
    "em": 1798139763491,
    "tipo": "arquivo_novo",
    "ramo": "eventos",
@@ -2337,39 +2369,7 @@
    "caminho": "config/bdm/2026-12-18.json",
    "importante": false,
    "texto": "Arquivo novo em main: config/bdm/2026-12-18.json"
-  },
-  {
-   "em": 1797611405487,
-   "tipo": "arquivo_novo",
-   "ramo": "eventos",
-   "caminho": "even3/2026-12-19.json",
-   "importante": false,
-   "texto": "Arquivo novo em eventos: even3/2026-12-19.json"
-  },
-  {
-   "em": 1797611405487,
-   "tipo": "arquivo_saiu",
-   "ramo": "eventos",
-   "caminho": "even3/2026-12-03.json",
-   "importante": false,
-   "texto": "Saiu de eventos: even3/2026-12-03.json"
-  },
-  {
-   "em": 1797611405487,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/9TW2y_DsPY8.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/9TW2y_DsPY8.json"
-  },
-  {
-   "em": 1797611405487,
-   "tipo": "arquivo_novo",
-   "ramo": "ideias",
-   "caminho": "videos/QmCbkymeEmQ.json",
-   "importante": false,
-   "texto": "Arquivo novo em ideias: videos/QmCbkymeEmQ.json"
   }
  ],
- "agora": 1798156060380
+ "agora": 1798181986943
 }
