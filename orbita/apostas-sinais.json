@@ -474,7 +474,11 @@
   "docs/regras/theodds.md": {
    "sha": "3f5921a777c0abdcf02aa1d855260b7c6c32acb1",
    "linhas": []
+  },
+  "config/bdm/2026-12-26.json": {
+   "sha": "e604c657b6001aeca987eb9ad421b68045685a0e",
+   "linhas": []
   }
  },
- "ultimaMsg": "Quase lá e Pronto só com 10 operações (#35)"
+ "ultimaMsg": "BDM: palpites de 26/12"
 }

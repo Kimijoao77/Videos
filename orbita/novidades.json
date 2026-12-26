@@ -2,6 +2,46 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798300516561,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "config/bdm/2026-12-26.json",
+   "importante": false,
+   "texto": "Arquivo novo em main: config/bdm/2026-12-26.json"
+  },
+  {
+   "em": 1798300516561,
+   "tipo": "arquivo_novo",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-27.json",
+   "importante": false,
+   "texto": "Arquivo novo em eventos: even3/2026-12-27.json"
+  },
+  {
+   "em": 1798300516561,
+   "tipo": "arquivo_saiu",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-11.json",
+   "importante": false,
+   "texto": "Saiu de eventos: even3/2026-12-11.json"
+  },
+  {
+   "em": 1798300516561,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/_R5IHo0KOzk.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/_R5IHo0KOzk.json"
+  },
+  {
+   "em": 1798300516561,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r2385243148.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r2385243148.json"
+  },
+  {
    "em": 1798249644910,
    "tipo": "arquivo_novo",
    "ramo": "ideias",
@@ -2360,47 +2400,7 @@
    "caminho": "tools/papel/falso_cofres.py",
    "importante": false,
    "texto": "Saiu de main: tools/papel/falso_cofres.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/falso_funding.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/falso_funding.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/falso_intervalo.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/falso_intervalo.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/falso_looping.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/falso_looping.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/falso_memes.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/falso_memes.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/falso_opcoes.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/falso_opcoes.py"
   }
  ],
- "agora": 1798276000979
+ "agora": 1798300516561
 }
