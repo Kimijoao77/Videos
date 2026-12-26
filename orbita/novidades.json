@@ -2,6 +2,94 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798249644910,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/4zoi23fgsWM.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/4zoi23fgsWM.json"
+  },
+  {
+   "em": 1798249644910,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/FbD8jMnLRhk.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/FbD8jMnLRhk.json"
+  },
+  {
+   "em": 1798249644910,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r073d9dd9af.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r073d9dd9af.json"
+  },
+  {
+   "em": 1798249644910,
+   "tipo": "teste_novo",
+   "ramo": "papel",
+   "caminho": "apostas.json",
+   "importante": true,
+   "texto": "Teste novo no Órbita: Apostas (12 versões)"
+  },
+  {
+   "em": 1798249644910,
+   "tipo": "teste_novo",
+   "ramo": "papel",
+   "caminho": "looping.json",
+   "importante": true,
+   "texto": "Teste novo no Órbita: Looping (16 versões)"
+  },
+  {
+   "em": 1798249644910,
+   "tipo": "teste_novo",
+   "ramo": "papel",
+   "caminho": "opcoes.json",
+   "importante": true,
+   "texto": "Teste novo no Órbita: Opções (18 versões)"
+  },
+  {
+   "em": 1798249644910,
+   "tipo": "teste_novo",
+   "ramo": "papel",
+   "caminho": "memes.json",
+   "importante": true,
+   "texto": "Teste novo no Órbita: Memecoins (8 versões)"
+  },
+  {
+   "em": 1798249644910,
+   "tipo": "teste_novo",
+   "ramo": "papel",
+   "caminho": "previsao.json",
+   "importante": true,
+   "texto": "Teste novo no Órbita: Previsão (6 versões)"
+  },
+  {
+   "em": 1798249644910,
+   "tipo": "teste_novo",
+   "ramo": "papel",
+   "caminho": "evolucao.json",
+   "importante": true,
+   "texto": "Teste novo no Órbita: Evolução (0 versões)"
+  },
+  {
+   "em": 1798249644910,
+   "tipo": "teste_novo",
+   "ramo": "papel",
+   "caminho": "bolsa.json",
+   "importante": true,
+   "texto": "Teste novo no Órbita: Bolsa (21 versões)"
+  },
+  {
+   "em": 1798249644910,
+   "tipo": "teste_novo",
+   "ramo": "papel",
+   "caminho": "amanha.json",
+   "importante": true,
+   "texto": "Teste novo no Órbita: Bitcoin amanhã (4 versões)"
+  },
+  {
    "em": 1798232066961,
    "tipo": "arquivo_novo",
    "ramo": "ideias",
@@ -2312,95 +2400,7 @@
    "caminho": "tools/papel/falso_opcoes.py",
    "importante": false,
    "texto": "Saiu de main: tools/papel/falso_opcoes.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/falso_pools.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/falso_pools.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/falso_previsao.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/falso_previsao.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/falso_robos.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/falso_robos.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/fita.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/fita.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/funding.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/funding.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/funding_evolucao.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/funding_evolucao.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/garantia.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/garantia.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/genetica.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/genetica.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/gravar_fitas.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/gravar_fitas.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/gravar_reais.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/gravar_reais.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/intervalo.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/intervalo.py"
   }
  ],
- "agora": 1798232066961
+ "agora": 1798249644910
 }
