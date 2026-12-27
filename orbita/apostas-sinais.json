@@ -5,7 +5,7 @@
    "linhas": []
   },
   ".github/workflows/even3.yml": {
-   "sha": "d9337a8792f5e79768b11d28ad0ed66bd540b06e",
+   "sha": "65b9819ff90b6af57f07774f6c959a1b25fc52b8",
    "linhas": []
   },
   ".github/workflows/evolucao.yml": {
@@ -484,5 +484,5 @@
    "linhas": []
   }
  },
- "ultimaMsg": "Merge pull request #37 from Alediov/claude/even3-proximas-semanas"
+ "ultimaMsg": "Merge pull request #39 from Alediov/claude/even3-nomes"
 }

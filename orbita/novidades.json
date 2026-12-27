@@ -2,6 +2,20 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798413440487,
+   "tipo": "ramo_novo",
+   "ramo": "claude/even3-nomes",
+   "importante": true,
+   "texto": "Ramo novo \"claude/even3-nomes\" com 468 arquivos"
+  },
+  {
+   "em": 1798413440487,
+   "tipo": "ramo_novo",
+   "ramo": "claude/even3-sem-horario",
+   "importante": true,
+   "texto": "Ramo novo \"claude/even3-sem-horario\" com 468 arquivos"
+  },
+  {
    "em": 1798398686931,
    "tipo": "ramo_novo",
    "ramo": "claude/even3-proximas-semanas",
@@ -2382,23 +2396,7 @@
    "caminho": "tools/papel/exemplos/evolucao.json",
    "importante": false,
    "texto": "Saiu de main: tools/papel/exemplos/evolucao.json"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/exemplos/funding.json",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/exemplos/funding.json"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/exemplos/indice.json",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/exemplos/indice.json"
   }
  ],
- "agora": 1798398686931
+ "agora": 1798413440487
 }
