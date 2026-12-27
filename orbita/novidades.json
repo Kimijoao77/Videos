@@ -2,6 +2,45 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798398686931,
+   "tipo": "ramo_novo",
+   "ramo": "claude/even3-proximas-semanas",
+   "importante": true,
+   "texto": "Ramo novo \"claude/even3-proximas-semanas\" com 468 arquivos"
+  },
+  {
+   "em": 1798398686931,
+   "tipo": "arquivo_novo",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-28.json",
+   "importante": false,
+   "texto": "Arquivo novo em eventos: even3/2026-12-28.json"
+  },
+  {
+   "em": 1798398686931,
+   "tipo": "arquivo_novo",
+   "ramo": "eventos",
+   "caminho": "even3/vistos.json",
+   "importante": false,
+   "texto": "Arquivo novo em eventos: even3/vistos.json"
+  },
+  {
+   "em": 1798398686931,
+   "tipo": "arquivo_saiu",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-12.json",
+   "importante": false,
+   "texto": "Saiu de eventos: even3/2026-12-12.json"
+  },
+  {
+   "em": 1798398686931,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/9496x2-Eqro.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/9496x2-Eqro.json"
+  },
+  {
    "em": 1798380029248,
    "tipo": "arquivo_novo",
    "ramo": "main",
@@ -2359,47 +2398,7 @@
    "caminho": "tools/papel/exemplos/indice.json",
    "importante": false,
    "texto": "Saiu de main: tools/papel/exemplos/indice.json"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/exemplos/looping.json",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/exemplos/looping.json"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/exemplos/memes.json",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/exemplos/memes.json"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/exemplos/opcoes.json",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/exemplos/opcoes.json"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/exemplos/pools.json",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/exemplos/pools.json"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/exemplos/previsao.json",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/exemplos/previsao.json"
   }
  ],
- "agora": 1798380029248
+ "agora": 1798398686931
 }

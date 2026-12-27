@@ -49,7 +49,7 @@
    "linhas": []
   },
   "CLAUDE.md": {
-   "sha": "2b1bbc31a0260726f08bc75360504c124baf452a",
+   "sha": "91d9ee80ab1a0c4259f5ad6881c7e105076a6c7f",
    "linhas": []
   },
   "README.md": {
@@ -484,5 +484,5 @@
    "linhas": []
   }
  },
- "ultimaMsg": "Apostas: palpite retirado antes do jogo sai do teste; correção do arquivo de 27/12 (#36)"
+ "ultimaMsg": "Merge pull request #37 from Alediov/claude/even3-proximas-semanas"
 }
