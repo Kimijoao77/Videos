@@ -2,6 +2,30 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798353400161,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/4rg9JXsyXRM.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/4rg9JXsyXRM.json"
+  },
+  {
+   "em": 1798353400161,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/re28e9876a1.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/re28e9876a1.json"
+  },
+  {
+   "em": 1798353400161,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/ttTBG-ky9gQ.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/ttTBG-ky9gQ.json"
+  },
+  {
    "em": 1798300516561,
    "tipo": "arquivo_novo",
    "ramo": "main",
@@ -2376,31 +2400,7 @@
    "caminho": "tools/papel/exemplos/theo.json",
    "importante": false,
    "texto": "Saiu de main: tools/papel/exemplos/theo.json"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/falso.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/falso.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/falso_apostas.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/falso_apostas.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/falso_cofres.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/falso_cofres.py"
   }
  ],
- "agora": 1798329961904
+ "agora": 1798353400161
 }
