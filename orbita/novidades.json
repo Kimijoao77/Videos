@@ -2,6 +2,21 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798380029248,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "config/bdm/2026-12-27.json",
+   "importante": false,
+   "texto": "Arquivo novo em main: config/bdm/2026-12-27.json"
+  },
+  {
+   "em": 1798380029248,
+   "tipo": "ramo_novo",
+   "ramo": "claude/palpite-retirado",
+   "importante": true,
+   "texto": "Ramo novo \"claude/palpite-retirado\" com 468 arquivos"
+  },
+  {
    "em": 1798353400161,
    "tipo": "arquivo_novo",
    "ramo": "ideias",
@@ -2384,23 +2399,7 @@
    "caminho": "tools/papel/exemplos/previsao.json",
    "importante": false,
    "texto": "Saiu de main: tools/papel/exemplos/previsao.json"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/exemplos/robos.json",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/exemplos/robos.json"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/exemplos/theo.json",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/exemplos/theo.json"
   }
  ],
- "agora": 1798353400161
+ "agora": 1798380029248
 }

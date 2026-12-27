@@ -272,7 +272,7 @@
    "linhas": []
   },
   "docs/FORMATO.md": {
-   "sha": "4dc33b2c5fb0486eecd99174e9f7af560f6f4246",
+   "sha": "7861aeb4c6a5ff4751366d91b2dea06a6acd9c40",
    "linhas": []
   },
   "docs/copy-trading.md": {
@@ -478,7 +478,11 @@
   "config/bdm/2026-12-26.json": {
    "sha": "e604c657b6001aeca987eb9ad421b68045685a0e",
    "linhas": []
+  },
+  "config/bdm/2026-12-27.json": {
+   "sha": "10a65d93c0e0359190a761169a9850af6312c5ee",
+   "linhas": []
   }
  },
- "ultimaMsg": "BDM: palpites de 26/12"
+ "ultimaMsg": "Apostas: palpite retirado antes do jogo sai do teste; correção do arquivo de 27/12 (#36)"
 }
