@@ -2,6 +2,46 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798498860843,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/Mvxs9ITrYfY.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/Mvxs9ITrYfY.json"
+  },
+  {
+   "em": 1798498860843,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/gr1kG5OMoX8.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/gr1kG5OMoX8.json"
+  },
+  {
+   "em": 1798498860843,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/iBQdXT-JoLA.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/iBQdXT-JoLA.json"
+  },
+  {
+   "em": 1798498860843,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r83ab514302.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r83ab514302.json"
+  },
+  {
+   "em": 1798498860843,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/vgqf0nXwHpA.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/vgqf0nXwHpA.json"
+  },
+  {
    "em": 1798461045584,
    "tipo": "arquivo_novo",
    "ramo": "main",
@@ -2349,47 +2389,7 @@
    "caminho": "tools/papel/apostas.py",
    "importante": false,
    "texto": "Saiu de main: tools/papel/apostas.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/apostas_evolucao.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/apostas_evolucao.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/app.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/app.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/arrojadas.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/arrojadas.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/cartoes.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/cartoes.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/cofres.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/cofres.py"
   }
  ],
- "agora": 1798461045584
+ "agora": 1798498860843
 }
