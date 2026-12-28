@@ -2,6 +2,57 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798428051259,
+   "tipo": "ramo_novo",
+   "ramo": "claude/even3-acompanhar",
+   "importante": true,
+   "texto": "Ramo novo \"claude/even3-acompanhar\" com 468 arquivos"
+  },
+  {
+   "em": 1798428051259,
+   "tipo": "ramo_novo",
+   "ramo": "claude/even3-crase",
+   "importante": true,
+   "texto": "Ramo novo \"claude/even3-crase\" com 468 arquivos"
+  },
+  {
+   "em": 1798428051259,
+   "tipo": "ramo_novo",
+   "ramo": "claude/even3-fuso",
+   "importante": true,
+   "texto": "Ramo novo \"claude/even3-fuso\" com 468 arquivos"
+  },
+  {
+   "em": 1798428051259,
+   "tipo": "ramo_novo",
+   "ramo": "claude/even3-programacao",
+   "importante": true,
+   "texto": "Ramo novo \"claude/even3-programacao\" com 468 arquivos"
+  },
+  {
+   "em": 1798428051259,
+   "tipo": "ramo_novo",
+   "ramo": "claude/even3-romanos",
+   "importante": true,
+   "texto": "Ramo novo \"claude/even3-romanos\" com 468 arquivos"
+  },
+  {
+   "em": 1798428051259,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/afjyVd2B0lc.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/afjyVd2B0lc.json"
+  },
+  {
+   "em": 1798428051259,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/jZ15vTOOnuY.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/jZ15vTOOnuY.json"
+  },
+  {
    "em": 1798413440487,
    "tipo": "ramo_novo",
    "ramo": "claude/even3-nomes",
@@ -2340,63 +2391,7 @@
    "caminho": "tools/papel/conferir_cliente.py",
    "importante": false,
    "texto": "Saiu de main: tools/papel/conferir_cliente.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/conferir_volta.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/conferir_volta.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/conta.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/conta.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/evolucao.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/evolucao.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/evolucao_series.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/evolucao_series.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/exemplos/apostas.json",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/exemplos/apostas.json"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/exemplos/cofres.json",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/exemplos/cofres.json"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/exemplos/evolucao.json",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/exemplos/evolucao.json"
   }
  ],
- "agora": 1798413440487
+ "agora": 1798428051259
 }
