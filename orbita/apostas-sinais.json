@@ -482,7 +482,11 @@
   "config/bdm/2026-12-27.json": {
    "sha": "10a65d93c0e0359190a761169a9850af6312c5ee",
    "linhas": []
+  },
+  "config/bdm/2026-12-28.json": {
+   "sha": "d3f82208d9dc69b29b4a59e6f866bd874f089fdd",
+   "linhas": []
   }
  },
- "ultimaMsg": "Merge pull request #44 from Alediov/claude/even3-crase"
+ "ultimaMsg": "BDM: palpites de 28/12"
 }

@@ -2,6 +2,44 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798461045584,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "config/bdm/2026-12-28.json",
+   "importante": false,
+   "texto": "Arquivo novo em main: config/bdm/2026-12-28.json"
+  },
+  {
+   "em": 1798461045584,
+   "tipo": "ramo_novo",
+   "ramo": "claude/ligacao-sozinha",
+   "importante": true,
+   "texto": "Ramo novo \"claude/ligacao-sozinha\" com 468 arquivos"
+  },
+  {
+   "em": 1798461045584,
+   "tipo": "ramo_novo",
+   "ramo": "claude/nomes-e-cortes",
+   "importante": true,
+   "texto": "Ramo novo \"claude/nomes-e-cortes\" com 468 arquivos"
+  },
+  {
+   "em": 1798461045584,
+   "tipo": "arquivo_novo",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-29.json",
+   "importante": false,
+   "texto": "Arquivo novo em eventos: even3/2026-12-29.json"
+  },
+  {
+   "em": 1798461045584,
+   "tipo": "arquivo_saiu",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-13.json",
+   "importante": false,
+   "texto": "Saiu de eventos: even3/2026-12-13.json"
+  },
+  {
    "em": 1798428051259,
    "tipo": "ramo_novo",
    "ramo": "claude/even3-acompanhar",
@@ -2351,47 +2389,7 @@
    "caminho": "tools/papel/cofres.py",
    "importante": false,
    "texto": "Saiu de main: tools/papel/cofres.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/cofres_evolucao.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/cofres_evolucao.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/cofres_lider.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/cofres_lider.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/cofres_passado.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/cofres_passado.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/concurso.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/concurso.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/conferir_cliente.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/conferir_cliente.py"
   }
  ],
- "agora": 1798428051259
+ "agora": 1798461045584
 }
