@@ -2,6 +2,37 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798552792556,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "config/bdm/2026-12-29.json",
+   "importante": false,
+   "texto": "Arquivo novo em main: config/bdm/2026-12-29.json"
+  },
+  {
+   "em": 1798552792556,
+   "tipo": "ramo_novo",
+   "ramo": "claude/retirar-29-12",
+   "importante": true,
+   "texto": "Ramo novo \"claude/retirar-29-12\" com 470 arquivos"
+  },
+  {
+   "em": 1798552792556,
+   "tipo": "arquivo_novo",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-30.json",
+   "importante": false,
+   "texto": "Arquivo novo em eventos: even3/2026-12-30.json"
+  },
+  {
+   "em": 1798552792556,
+   "tipo": "arquivo_saiu",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-14.json",
+   "importante": false,
+   "texto": "Saiu de eventos: even3/2026-12-14.json"
+  },
+  {
    "em": 1798498860843,
    "tipo": "arquivo_novo",
    "ramo": "ideias",
@@ -2357,39 +2388,7 @@
    "caminho": "tools/mercado/sim.py",
    "importante": false,
    "texto": "Saiu de main: tools/mercado/sim.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/teste_evolucao_copia.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/teste_evolucao_copia.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/teste_mercado.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/teste_mercado.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/FORMATO.md",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/FORMATO.md"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/papel/apostas.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/papel/apostas.py"
   }
  ],
- "agora": 1798520330673
+ "agora": 1798552792556
 }

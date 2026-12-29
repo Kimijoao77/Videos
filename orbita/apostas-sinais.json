@@ -486,7 +486,11 @@
   "config/bdm/2026-12-28.json": {
    "sha": "d3f82208d9dc69b29b4a59e6f866bd874f089fdd",
    "linhas": []
+  },
+  "config/bdm/2026-12-29.json": {
+   "sha": "5ba40d0f9b3f11c06304bb94a2898ec48a184314",
+   "linhas": []
   }
  },
- "ultimaMsg": "BDM: palpites de 28/12"
+ "ultimaMsg": "Apostas: três palpites de 29/12 retirados (extração errada) (#47)"
 }
