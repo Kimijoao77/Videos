@@ -2,6 +2,138 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798580178914,
+   "tipo": "ramo_novo",
+   "ramo": "busca-concursos",
+   "importante": true,
+   "texto": "Ramo novo \"busca-concursos\" com 476 arquivos"
+  },
+  {
+   "em": 1798580178914,
+   "tipo": "ramo_novo",
+   "ramo": "concursos-sonda",
+   "importante": true,
+   "texto": "Ramo novo \"concursos-sonda\" com 476 arquivos"
+  },
+  {
+   "em": 1798580178914,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/6fA8Zmir08I.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/6fA8Zmir08I.json"
+  },
+  {
+   "em": 1798580178914,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/6gueybzBINc.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/6gueybzBINc.json"
+  },
+  {
+   "em": 1798580178914,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/_-TH_Ovx5Wk.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/_-TH_Ovx5Wk.json"
+  },
+  {
+   "em": 1798580178914,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/eg6kpgedUaw.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/eg6kpgedUaw.json"
+  },
+  {
+   "em": 1798580178914,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/gzXEq3NGVYw.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/gzXEq3NGVYw.json"
+  },
+  {
+   "em": 1798580178914,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/lKMERCVtWEs.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/lKMERCVtWEs.json"
+  },
+  {
+   "em": 1798580178914,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r13e8f30328.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r13e8f30328.json"
+  },
+  {
+   "em": 1798580178914,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r189ecc3bc4.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r189ecc3bc4.json"
+  },
+  {
+   "em": 1798580178914,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r8e1e3dabf7.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r8e1e3dabf7.json"
+  },
+  {
+   "em": 1798580178914,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/rc0273ebf2a.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/rc0273ebf2a.json"
+  },
+  {
+   "em": 1798580178914,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/tUIkVQVxBlc.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/tUIkVQVxBlc.json"
+  },
+  {
+   "em": 1798580178914,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/u6rTTPCm0Zs.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/u6rTTPCm0Zs.json"
+  },
+  {
+   "em": 1798580178914,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/yhsbGlT9k-Q.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/yhsbGlT9k-Q.json"
+  },
+  {
+   "em": 1798580178914,
+   "tipo": "fluxo_novo",
+   "caminho": ".github/workflows/concursos-sonda.yml",
+   "importante": true,
+   "texto": "Fluxo novo: Sonda das fontes de concursos (temporário)"
+  },
+  {
+   "em": 1798580178914,
+   "tipo": "fluxo_novo",
+   "caminho": ".github/workflows/concursos.yml",
+   "importante": true,
+   "texto": "Fluxo novo: Concursos de Cascavel"
+  },
+  {
    "em": 1798552792556,
    "tipo": "arquivo_novo",
    "ramo": "main",
@@ -2252,143 +2384,7 @@
    "caminho": "tools/mercado/exemplos/candleSnapshot.json",
    "importante": false,
    "texto": "Saiu de main: tools/mercado/exemplos/candleSnapshot.json"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/exemplos/clearinghouseState.json",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/exemplos/clearinghouseState.json"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/exemplos/fundingHistory.json",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/exemplos/fundingHistory.json"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/exemplos/leaderboard.json",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/exemplos/leaderboard.json"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/exemplos/meta.json",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/exemplos/meta.json"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/exemplos/portfolio.json",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/exemplos/portfolio.json"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/exemplos/resumo.json",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/exemplos/resumo.json"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/exemplos/userFills.json",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/exemplos/userFills.json"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/exemplos/userRole.json",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/exemplos/userRole.json"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/falso.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/falso.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/gravar_fitas.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/gravar_fitas.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/gravar_reais.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/gravar_reais.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/hl.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/hl.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/imitador.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/imitador.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/mercado.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/mercado.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/passado.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/passado.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/perfil.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/perfil.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/sim.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/sim.py"
   }
  ],
- "agora": 1798552792556
+ "agora": 1798580178914
 }
