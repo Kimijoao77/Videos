@@ -2,6 +2,122 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798597030172,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": ".github/workflows/concursos.yml",
+   "importante": true,
+   "texto": "Arquivo novo em main: .github/workflows/concursos.yml"
+  },
+  {
+   "em": 1798597030172,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "espelho/tools/concursos/concursos.py",
+   "importante": true,
+   "texto": "Arquivo novo em main: espelho/tools/concursos/concursos.py"
+  },
+  {
+   "em": 1798597030172,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "espelho/tools/concursos/materiais/LEIA-ME.md",
+   "importante": true,
+   "texto": "Arquivo novo em main: espelho/tools/concursos/materiais/LEIA-ME.md"
+  },
+  {
+   "em": 1798597030172,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "espelho/tools/concursos/materiais/cro-pr-2027.json",
+   "importante": true,
+   "texto": "Arquivo novo em main: espelho/tools/concursos/materiais/cro-pr-2027.json"
+  },
+  {
+   "em": 1798597030172,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "espelho/tools/concursos/materiais/prefeitura-de-cascavel-2027.json",
+   "importante": true,
+   "texto": "Arquivo novo em main: espelho/tools/concursos/materiais/prefeitura-de-cascavel-2027.json"
+  },
+  {
+   "em": 1798597030172,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "espelho/tools/concursos/teste_concursos.py",
+   "importante": true,
+   "texto": "Arquivo novo em main: espelho/tools/concursos/teste_concursos.py"
+  },
+  {
+   "em": 1798597030172,
+   "tipo": "ramo_novo",
+   "ramo": "concursos",
+   "importante": true,
+   "texto": "Ramo novo \"concursos\" com 3 arquivos"
+  },
+  {
+   "em": 1798597030172,
+   "tipo": "ramo_novo",
+   "ramo": "conteudo-programatico",
+   "importante": true,
+   "texto": "Ramo novo \"conteudo-programatico\" com 476 arquivos"
+  },
+  {
+   "em": 1798597030172,
+   "tipo": "ramo_novo",
+   "ramo": "cue-concursos",
+   "importante": true,
+   "texto": "Ramo novo \"cue-concursos\" com 476 arquivos"
+  },
+  {
+   "em": 1798597030172,
+   "tipo": "ramo_novo",
+   "ramo": "cue-pastas",
+   "importante": true,
+   "texto": "Ramo novo \"cue-pastas\" com 476 arquivos"
+  },
+  {
+   "em": 1798597030172,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/AdvfpwjoYbU.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/AdvfpwjoYbU.json"
+  },
+  {
+   "em": 1798597030172,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/WGmFPUrTdI8.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/WGmFPUrTdI8.json"
+  },
+  {
+   "em": 1798597030172,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/q__zvqX6YLY.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/q__zvqX6YLY.json"
+  },
+  {
+   "em": 1798597030172,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/rb4da2c701b.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/rb4da2c701b.json"
+  },
+  {
+   "em": 1798597030172,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/rf3ebc1179c.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/rf3ebc1179c.json"
+  },
+  {
    "em": 1798580178914,
    "tipo": "ramo_novo",
    "ramo": "busca-concursos",
@@ -2264,127 +2380,7 @@
    "caminho": "rust/src/bin/forma.rs",
    "importante": false,
    "texto": "Saiu de main: rust/src/bin/forma.rs"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "rust/src/previsao/casas.rs",
-   "importante": false,
-   "texto": "Saiu de main: rust/src/previsao/casas.rs"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/ideias/descobrir.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/ideias/descobrir.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/ideias/falso_ideias.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/ideias/falso_ideias.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/ideias/gravar_fita.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/ideias/gravar_fita.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/ideias/ideias.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/ideias/ideias.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/ideias/perfis.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/ideias/perfis.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/ideias/teste_descobrir.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/ideias/teste_descobrir.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/ideias/teste_ideias.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/ideias/teste_ideias.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/ideias/teste_perfis.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/ideias/teste_perfis.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/LEIA-ME.md",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/LEIA-ME.md"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/agregadas.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/agregadas.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/carteiras.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/carteiras.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/contrario.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/contrario.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/evolucao_copia.py",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/evolucao_copia.py"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "tools/mercado/exemplos/candleSnapshot.json",
-   "importante": false,
-   "texto": "Saiu de main: tools/mercado/exemplos/candleSnapshot.json"
   }
  ],
- "agora": 1798580178914
+ "agora": 1798597030172
 }
