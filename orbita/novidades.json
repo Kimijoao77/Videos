@@ -2,6 +2,22 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798624505517,
+   "tipo": "arquivo_novo",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-31.json",
+   "importante": false,
+   "texto": "Arquivo novo em eventos: even3/2026-12-31.json"
+  },
+  {
+   "em": 1798624505517,
+   "tipo": "arquivo_saiu",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-15.json",
+   "importante": false,
+   "texto": "Saiu de eventos: even3/2026-12-15.json"
+  },
+  {
    "em": 1798597030172,
    "tipo": "arquivo_novo",
    "ramo": "main",
@@ -2364,23 +2380,7 @@
    "caminho": ".github/workflows/sonda.yml",
    "importante": false,
    "texto": "Saiu de main: .github/workflows/sonda.yml"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": ".github/workflows/sonda_gamma.yml",
-   "importante": false,
-   "texto": "Saiu de main: .github/workflows/sonda_gamma.yml"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": "rust/src/bin/forma.rs",
-   "importante": false,
-   "texto": "Saiu de main: rust/src/bin/forma.rs"
   }
  ],
- "agora": 1798597030172
+ "agora": 1798624505517
 }
