@@ -494,7 +494,11 @@
   ".github/workflows/concursos.yml": {
    "sha": "b6c18189937b0b10d8868d26440e646f456515ab",
    "linhas": []
+  },
+  "config/bdm/2026-12-30.json": {
+   "sha": "a6dcc35b462aa6bf431d62dae8e6eaff310b81b8",
+   "linhas": []
   }
  },
- "ultimaMsg": "Merge pull request #50 from Alediov/cue-pastas"
+ "ultimaMsg": "BDM: palpites de 30/12"
 }

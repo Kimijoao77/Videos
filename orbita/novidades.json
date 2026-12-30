@@ -2,6 +2,77 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798653944273,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "config/bdm/2026-12-30.json",
+   "importante": false,
+   "texto": "Arquivo novo em main: config/bdm/2026-12-30.json"
+  },
+  {
+   "em": 1798653944273,
+   "tipo": "ramo_novo",
+   "ramo": "cue-laboratorio",
+   "importante": true,
+   "texto": "Ramo novo \"cue-laboratorio\" com 478 arquivos"
+  },
+  {
+   "em": 1798653944273,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/4Abg0tViYd4.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/4Abg0tViYd4.json"
+  },
+  {
+   "em": 1798653944273,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/mJ1zR5tjML8.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/mJ1zR5tjML8.json"
+  },
+  {
+   "em": 1798653944273,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r1726aa1de3.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r1726aa1de3.json"
+  },
+  {
+   "em": 1798653944273,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r5e31b0e0db.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r5e31b0e0db.json"
+  },
+  {
+   "em": 1798653944273,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/rbfde7a0b33.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/rbfde7a0b33.json"
+  },
+  {
+   "em": 1798653944273,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/re01264f21d.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/re01264f21d.json"
+  },
+  {
+   "em": 1798653944273,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/reee4efd4d2.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/reee4efd4d2.json"
+  },
+  {
    "em": 1798624505517,
    "tipo": "arquivo_novo",
    "ramo": "eventos",
@@ -2308,79 +2379,7 @@
    "caminho": "rust/src/app/seguir.rs",
    "importante": true,
    "texto": "Arquivo novo em main: rust/src/app/seguir.rs"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "rust/src/bolsa/mercados.rs",
-   "importante": true,
-   "texto": "Arquivo novo em main: rust/src/bolsa/mercados.rs"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "rust/src/bolsa/mistura.rs",
-   "importante": true,
-   "texto": "Arquivo novo em main: rust/src/bolsa/mistura.rs"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "rust/src/bolsa/mod.rs",
-   "importante": true,
-   "texto": "Arquivo novo em main: rust/src/bolsa/mod.rs"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "rust/src/bolsa/textos.rs",
-   "importante": true,
-   "texto": "Arquivo novo em main: rust/src/bolsa/textos.rs"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "rust/src/opcoes/chance.rs",
-   "importante": true,
-   "texto": "Arquivo novo em main: rust/src/opcoes/chance.rs"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "rust/src/partidas.rs",
-   "importante": true,
-   "texto": "Arquivo novo em main: rust/src/partidas.rs"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "rust/tests/ouro.rs",
-   "importante": true,
-   "texto": "Arquivo novo em main: rust/tests/ouro.rs"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": ".github/workflows/rust.yml",
-   "importante": false,
-   "texto": "Saiu de main: .github/workflows/rust.yml"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_saiu",
-   "ramo": "main",
-   "caminho": ".github/workflows/sonda.yml",
-   "importante": false,
-   "texto": "Saiu de main: .github/workflows/sonda.yml"
   }
  ],
- "agora": 1798624505517
+ "agora": 1798653944273
 }
