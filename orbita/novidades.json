@@ -2,6 +2,62 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798701926694,
+   "tipo": "arquivo_novo",
+   "ramo": "eventos",
+   "caminho": "even3/2027-01-01.json",
+   "importante": false,
+   "texto": "Arquivo novo em eventos: even3/2027-01-01.json"
+  },
+  {
+   "em": 1798701926694,
+   "tipo": "arquivo_saiu",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-16.json",
+   "importante": false,
+   "texto": "Saiu de eventos: even3/2026-12-16.json"
+  },
+  {
+   "em": 1798701926694,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/4GfEX7J_890.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/4GfEX7J_890.json"
+  },
+  {
+   "em": 1798701926694,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/JdCCfli2xgM.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/JdCCfli2xgM.json"
+  },
+  {
+   "em": 1798701926694,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/qX2b_mUoynM.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/qX2b_mUoynM.json"
+  },
+  {
+   "em": 1798701926694,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r653a131b6d.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r653a131b6d.json"
+  },
+  {
+   "em": 1798701926694,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r7417310d48.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r7417310d48.json"
+  },
+  {
    "em": 1798675510373,
    "tipo": "arquivo_novo",
    "ramo": "main",
@@ -2322,63 +2378,7 @@
    "caminho": "ouro/opcoes/sumico-003/opcoes.json.gz",
    "importante": true,
    "texto": "Arquivo novo em main: ouro/opcoes/sumico-003/opcoes.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/pools/buracos-007/pools.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/pools/buracos-007/pools.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/pools/extremos-059/pools.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/pools/extremos-059/pools.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/pools/falhas-068/papel-rodada.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/pools/falhas-068/papel-rodada.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/pools/falhas-068/pools.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/pools/falhas-068/pools.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/pools/falhas-069/papel-rodada.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/pools/falhas-069/papel-rodada.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/pools/pouco-tempo-029/pools.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/pools/pouco-tempo-029/pools.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/previsao/buracos-007/previsao.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/previsao/buracos-007/previsao.json.gz"
   }
  ],
- "agora": 1798675510373
+ "agora": 1798701926694
 }
