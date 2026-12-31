@@ -2,6 +2,38 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798731988548,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/CJAnjNIUsGQ.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/CJAnjNIUsGQ.json"
+  },
+  {
+   "em": 1798731988548,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/TUncmoNoLWk.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/TUncmoNoLWk.json"
+  },
+  {
+   "em": 1798731988548,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/WnuuSNZeffQ.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/WnuuSNZeffQ.json"
+  },
+  {
+   "em": 1798731988548,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/iVv5zEX2XBA.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/iVv5zEX2XBA.json"
+  },
+  {
    "em": 1798701926694,
    "tipo": "arquivo_novo",
    "ramo": "eventos",
@@ -2346,39 +2378,7 @@
    "caminho": "ouro/opcoes/inteira-026/opcoes.json.gz",
    "importante": true,
    "texto": "Arquivo novo em main: ouro/opcoes/inteira-026/opcoes.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/opcoes/inteira-026/papel-rodada.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/opcoes/inteira-026/papel-rodada.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/opcoes/pouco-tempo-029/opcoes.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/opcoes/pouco-tempo-029/opcoes.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/opcoes/primeira-000/opcoes.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/opcoes/primeira-000/opcoes.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/opcoes/sumico-003/opcoes.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/opcoes/sumico-003/opcoes.json.gz"
   }
  ],
- "agora": 1798701926694
+ "agora": 1798731988548
 }
