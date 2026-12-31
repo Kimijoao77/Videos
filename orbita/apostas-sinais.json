@@ -5,7 +5,7 @@
    "linhas": []
   },
   ".github/workflows/even3.yml": {
-   "sha": "65b9819ff90b6af57f07774f6c959a1b25fc52b8",
+   "sha": "4c1f58ca80e3e843802a824f82b77cf19e800cfa",
    "linhas": []
   },
   ".github/workflows/evolucao.yml": {
@@ -49,7 +49,7 @@
    "linhas": []
   },
   "CLAUDE.md": {
-   "sha": "291ba2722bcc00c7fed0288e256c11fc7e8364c8",
+   "sha": "af37f80bc23132ec83e3a5193036d35cae15800d",
    "linhas": []
   },
   "README.md": {
@@ -492,13 +492,21 @@
    "linhas": []
   },
   ".github/workflows/concursos.yml": {
-   "sha": "b6c18189937b0b10d8868d26440e646f456515ab",
+   "sha": "698e1976403c4083c33d458980a1552b4964e2cd",
    "linhas": []
   },
   "config/bdm/2026-12-30.json": {
    "sha": "a6dcc35b462aa6bf431d62dae8e6eaff310b81b8",
    "linhas": []
+  },
+  "docs/regras/concursos.md": {
+   "sha": "79e8839451e890a008e932e4c07698122b248993",
+   "linhas": []
+  },
+  "docs/regras/even3.md": {
+   "sha": "98eebfe79cfabf451bd3a29c001f4526cb1491f8",
+   "linhas": []
   }
  },
- "ultimaMsg": "BDM: palpites de 30/12"
+ "ultimaMsg": "Merge pull request #51 from Alediov/claude/buscas-em-rust"
 }

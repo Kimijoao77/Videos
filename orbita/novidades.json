@@ -2,6 +2,197 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798675510373,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "docs/regras/concursos.md",
+   "importante": true,
+   "texto": "Arquivo novo em main: docs/regras/concursos.md"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "docs/regras/even3.md",
+   "importante": true,
+   "texto": "Arquivo novo em main: docs/regras/even3.md"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/bin/concursos.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/bin/concursos.rs"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/bin/even3.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/bin/even3.rs"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/concursos.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/concursos.rs"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/concursos/testes.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/concursos/testes.rs"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/even3/analisar.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/even3/analisar.rs"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/even3/certificado.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/even3/certificado.rs"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/even3/indice.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/even3/indice.rs"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/even3/inscricao.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/even3/inscricao.rs"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/even3/mod.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/even3/mod.rs"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/even3/navegador.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/even3/navegador.rs"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/even3/nomes.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/even3/nomes.rs"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/even3/odonto.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/even3/odonto.rs"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/even3/quando.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/even3/quando.rs"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/even3/rodada.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/even3/rodada.rs"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/even3/testes.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/even3/testes.rs"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "rust/src/even3/texto.rs",
+   "importante": true,
+   "texto": "Arquivo novo em main: rust/src/even3/texto.rs"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "arquivo_saiu",
+   "ramo": "main",
+   "caminho": "espelho/tools/concursos/concursos.py",
+   "importante": false,
+   "texto": "Saiu de main: espelho/tools/concursos/concursos.py"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "arquivo_saiu",
+   "ramo": "main",
+   "caminho": "espelho/tools/concursos/teste_concursos.py",
+   "importante": false,
+   "texto": "Saiu de main: espelho/tools/concursos/teste_concursos.py"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "arquivo_saiu",
+   "ramo": "main",
+   "caminho": "espelho/tools/eventos/classificar.py",
+   "importante": false,
+   "texto": "Saiu de main: espelho/tools/eventos/classificar.py"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "arquivo_saiu",
+   "ramo": "main",
+   "caminho": "espelho/tools/eventos/even3.py",
+   "importante": false,
+   "texto": "Saiu de main: espelho/tools/eventos/even3.py"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "arquivo_saiu",
+   "ramo": "main",
+   "caminho": "espelho/tools/eventos/teste_even3.py",
+   "importante": false,
+   "texto": "Saiu de main: espelho/tools/eventos/teste_even3.py"
+  },
+  {
+   "em": 1798675510373,
+   "tipo": "ramo_novo",
+   "ramo": "claude/buscas-em-rust",
+   "importante": true,
+   "texto": "Ramo novo \"claude/buscas-em-rust\" com 490 arquivos"
+  },
+  {
    "em": 1798653944273,
    "tipo": "arquivo_novo",
    "ramo": "main",
@@ -2187,199 +2378,7 @@
    "caminho": "ouro/previsao/buracos-007/previsao.json.gz",
    "importante": true,
    "texto": "Arquivo novo em main: ouro/previsao/buracos-007/previsao.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/previsao/extremos-030/previsao.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/previsao/extremos-030/previsao.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/previsao/extremos-059/previsao.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/previsao/extremos-059/previsao.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/previsao/falhas-069/papel-rodada.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/previsao/falhas-069/papel-rodada.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/previsao/falhas-069/previsao.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/previsao/falhas-069/previsao.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/previsao/inteira-013/previsao.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/previsao/inteira-013/previsao.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/previsao/inteira-026/papel-rodada.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/previsao/inteira-026/papel-rodada.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/previsao/inteira-026/previsao.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/previsao/inteira-026/previsao.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/previsao/pouco-tempo-029/previsao.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/previsao/pouco-tempo-029/previsao.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/previsao/sumico-003/previsao.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/previsao/sumico-003/previsao.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/robos/buracos-007/robos.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/robos/buracos-007/robos.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/robos/extremos-030/robos.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/robos/extremos-030/robos.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/robos/extremos-059/robos.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/robos/extremos-059/robos.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/robos/falhas-069/papel-rodada.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/robos/falhas-069/papel-rodada.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/robos/falhas-069/robos.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/robos/falhas-069/robos.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/robos/inteira-013/robos.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/robos/inteira-013/robos.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/robos/inteira-026/papel-rodada.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/robos/inteira-026/papel-rodada.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/robos/inteira-026/robos.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/robos/inteira-026/robos.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/robos/pouco-tempo-029/robos.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/robos/pouco-tempo-029/robos.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/robos/primeira-000/robos.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/robos/primeira-000/robos.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/robos/sumico-003/robos.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/robos/sumico-003/robos.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "rust/src/amanha/mod.rs",
-   "importante": true,
-   "texto": "Arquivo novo em main: rust/src/amanha/mod.rs"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "rust/src/amanha/textos.rs",
-   "importante": true,
-   "texto": "Arquivo novo em main: rust/src/amanha/textos.rs"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "rust/src/app/reais.rs",
-   "importante": true,
-   "texto": "Arquivo novo em main: rust/src/app/reais.rs"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "rust/src/app/seguir.rs",
-   "importante": true,
-   "texto": "Arquivo novo em main: rust/src/app/seguir.rs"
   }
  ],
- "agora": 1798653944273
+ "agora": 1798675510373
 }
