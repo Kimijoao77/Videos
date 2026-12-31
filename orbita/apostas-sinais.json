@@ -272,7 +272,7 @@
    "linhas": []
   },
   "docs/FORMATO.md": {
-   "sha": "7861aeb4c6a5ff4751366d91b2dea06a6acd9c40",
+   "sha": "23aa2306f804394cc11110cf94a08bc4f1a4471d",
    "linhas": []
   },
   "docs/copy-trading.md": {
@@ -476,19 +476,19 @@
    "linhas": []
   },
   "config/bdm/2026-12-26.json": {
-   "sha": "e604c657b6001aeca987eb9ad421b68045685a0e",
+   "sha": "2547a6a83d0ce94ef09b73264caa7dab183d275d",
    "linhas": []
   },
   "config/bdm/2026-12-27.json": {
-   "sha": "10a65d93c0e0359190a761169a9850af6312c5ee",
+   "sha": "769a0f9671663b7504f24a539de296c8031711d9",
    "linhas": []
   },
   "config/bdm/2026-12-28.json": {
-   "sha": "d3f82208d9dc69b29b4a59e6f866bd874f089fdd",
+   "sha": "351c43c8020d780643d6d84482e8a5ab18fa87c0",
    "linhas": []
   },
   "config/bdm/2026-12-29.json": {
-   "sha": "5ba40d0f9b3f11c06304bb94a2898ec48a184314",
+   "sha": "f6b421eef3bfaaf7f1959755fbb1277eaeb1582b",
    "linhas": []
   },
   ".github/workflows/concursos.yml": {
@@ -496,7 +496,7 @@
    "linhas": []
   },
   "config/bdm/2026-12-30.json": {
-   "sha": "a6dcc35b462aa6bf431d62dae8e6eaff310b81b8",
+   "sha": "f2ce0610f883feef16fab96afd0dd1267ad4eb32",
    "linhas": []
   },
   "docs/regras/concursos.md": {
@@ -508,5 +508,5 @@
    "linhas": []
   }
  },
- "ultimaMsg": "Merge pull request #51 from Alediov/claude/buscas-em-rust"
+ "ultimaMsg": "Apostas: quem leu cada palpite do Theo, com o resultado separado (#52)"
 }

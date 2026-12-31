@@ -2,6 +2,21 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798755345819,
+   "tipo": "ramo_novo",
+   "ramo": "claude/leitura-dupla",
+   "importante": true,
+   "texto": "Ramo novo \"claude/leitura-dupla\" com 490 arquivos"
+  },
+  {
+   "em": 1798755345819,
+   "tipo": "arquivo_novo",
+   "ramo": "cue-laboratorio",
+   "caminho": "laboratorio/diario-iris.md",
+   "importante": false,
+   "texto": "Arquivo novo em cue-laboratorio: laboratorio/diario-iris.md"
+  },
+  {
    "em": 1798731988548,
    "tipo": "arquivo_novo",
    "ramo": "ideias",
@@ -2362,23 +2377,7 @@
    "caminho": "ouro/opcoes/falhas-069/papel-rodada.json.gz",
    "importante": true,
    "texto": "Arquivo novo em main: ouro/opcoes/falhas-069/papel-rodada.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/opcoes/inteira-013/opcoes.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/opcoes/inteira-013/opcoes.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/opcoes/inteira-026/opcoes.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/opcoes/inteira-026/opcoes.json.gz"
   }
  ],
- "agora": 1798731988548
+ "agora": 1798755345819
 }
