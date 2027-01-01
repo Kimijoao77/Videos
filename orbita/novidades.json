@@ -2,6 +2,54 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798835542578,
+   "tipo": "arquivo_novo",
+   "ramo": "cue-laboratorio",
+   "caminho": "cripto-br/2027-01.md",
+   "importante": true,
+   "texto": "Arquivo novo em cue-laboratorio: cripto-br/2027-01.md"
+  },
+  {
+   "em": 1798835542578,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/FPNuPS_e_h0.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/FPNuPS_e_h0.json"
+  },
+  {
+   "em": 1798835542578,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/Y4bofvWWXzg.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/Y4bofvWWXzg.json"
+  },
+  {
+   "em": 1798835542578,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/nkwA9LCQxms.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/nkwA9LCQxms.json"
+  },
+  {
+   "em": 1798835542578,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r160c4a77f0.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r160c4a77f0.json"
+  },
+  {
+   "em": 1798835542578,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/r47222aae56.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/r47222aae56.json"
+  },
+  {
    "em": 1798804369549,
    "tipo": "arquivo_novo",
    "ramo": "main",
@@ -2328,55 +2376,7 @@
    "caminho": "ouro/mercado/antigas-000/mercado-rodada.json.gz",
    "importante": true,
    "texto": "Arquivo novo em main: ouro/mercado/antigas-000/mercado-rodada.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/mercado/antigas-000/mercado.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/mercado/antigas-000/mercado.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/mercado/antigas-008/mercado-rodada.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/mercado/antigas-008/mercado-rodada.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/mercado/antigas-008/mercado.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/mercado/antigas-008/mercado.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/mercado/extremos-069/mercado.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/mercado/extremos-069/mercado.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/mercado/falhas-010/mercado-rodada.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/mercado/falhas-010/mercado-rodada.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/mercado/falhas-010/mercado.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/mercado/falhas-010/mercado.json.gz"
   }
  ],
- "agora": 1798804369549
+ "agora": 1798835542578
 }
