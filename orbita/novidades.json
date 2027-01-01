@@ -2,6 +2,37 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798804369549,
+   "tipo": "arquivo_novo",
+   "ramo": "main",
+   "caminho": "config/bdm/2027-01-01.json",
+   "importante": false,
+   "texto": "Arquivo novo em main: config/bdm/2027-01-01.json"
+  },
+  {
+   "em": 1798804369549,
+   "tipo": "ramo_novo",
+   "ramo": "claude/theo-01-01",
+   "importante": true,
+   "texto": "Ramo novo \"claude/theo-01-01\" com 491 arquivos"
+  },
+  {
+   "em": 1798804369549,
+   "tipo": "arquivo_novo",
+   "ramo": "eventos",
+   "caminho": "even3/2027-01-02.json",
+   "importante": false,
+   "texto": "Arquivo novo em eventos: even3/2027-01-02.json"
+  },
+  {
+   "em": 1798804369549,
+   "tipo": "arquivo_saiu",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-17.json",
+   "importante": false,
+   "texto": "Saiu de eventos: even3/2026-12-17.json"
+  },
+  {
    "em": 1798773408924,
    "tipo": "arquivo_novo",
    "ramo": "ideias",
@@ -2345,39 +2376,7 @@
    "caminho": "ouro/mercado/falhas-010/mercado.json.gz",
    "importante": true,
    "texto": "Arquivo novo em main: ouro/mercado/falhas-010/mercado.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/mercado/falhas-030/mercado-rodada.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/mercado/falhas-030/mercado-rodada.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/mercado/falhas-030/mercado.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/mercado/falhas-030/mercado.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/mercado/falhas-089/mercado-rodada.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/mercado/falhas-089/mercado-rodada.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/mercado/falhas-089/mercado.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/mercado/falhas-089/mercado.json.gz"
   }
  ],
- "agora": 1798773408924
+ "agora": 1798804369549
 }

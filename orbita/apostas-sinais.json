@@ -506,7 +506,11 @@
   "docs/regras/even3.md": {
    "sha": "98eebfe79cfabf451bd3a29c001f4526cb1491f8",
    "linhas": []
+  },
+  "config/bdm/2027-01-01.json": {
+   "sha": "16d7acfc80e87c34c183c78271241da378f327c2",
+   "linhas": []
   }
  },
- "ultimaMsg": "Apostas: quem leu cada palpite do Theo, com o resultado separado (#52)"
+ "ultimaMsg": "Apostas: palpites do Theo de 01/01 (#53)"
 }
