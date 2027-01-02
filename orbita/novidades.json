@@ -2,6 +2,38 @@
  "v": 1,
  "eventos": [
   {
+   "em": 1798882670423,
+   "tipo": "arquivo_novo",
+   "ramo": "eventos",
+   "caminho": "even3/2027-01-03.json",
+   "importante": false,
+   "texto": "Arquivo novo em eventos: even3/2027-01-03.json"
+  },
+  {
+   "em": 1798882670423,
+   "tipo": "arquivo_saiu",
+   "ramo": "eventos",
+   "caminho": "even3/2026-12-18.json",
+   "importante": false,
+   "texto": "Saiu de eventos: even3/2026-12-18.json"
+  },
+  {
+   "em": 1798882670423,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/CpKR600wXXE.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/CpKR600wXXE.json"
+  },
+  {
+   "em": 1798882670423,
+   "tipo": "arquivo_novo",
+   "ramo": "ideias",
+   "caminho": "videos/DhuyHm-EHKA.json",
+   "importante": false,
+   "texto": "Arquivo novo em ideias: videos/DhuyHm-EHKA.json"
+  },
+  {
    "em": 1798835542578,
    "tipo": "arquivo_novo",
    "ramo": "cue-laboratorio",
@@ -2344,39 +2376,7 @@
    "caminho": "ouro/memes/falhas-020/papel-rodada.json.gz",
    "importante": true,
    "texto": "Arquivo novo em main: ouro/memes/falhas-020/papel-rodada.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/memes/inteira-013/memes.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/memes/inteira-013/memes.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/memes/pouco-tempo-029/memes.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/memes/pouco-tempo-029/memes.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/memes/sumico-003/memes.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/memes/sumico-003/memes.json.gz"
-  },
-  {
-   "em": 1798211624497,
-   "tipo": "arquivo_novo",
-   "ramo": "main",
-   "caminho": "ouro/mercado/antigas-000/mercado-rodada.json.gz",
-   "importante": true,
-   "texto": "Arquivo novo em main: ouro/mercado/antigas-000/mercado-rodada.json.gz"
   }
  ],
- "agora": 1798854148029
+ "agora": 1798882670423
 }
